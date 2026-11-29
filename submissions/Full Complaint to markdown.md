@@ -1354,12 +1354,9 @@ Contact: `iain.m.fergusson@gmail.com`
 
 239. Had the Ministry identified the unequal protection in the law and included it in its reports, it would have been rectified earlier, protecting boys from sexual abuse. This is especially true in the Friel case. Before the incidents, Friel looked at the law to see whether it was legal for her to have sex with the boy.[^342] Furthermore, news reports since 2005[^343] show that several women have been charged with sexually assaulting boys, confirming the need for the law change.
 
-     > ::: center
-     >
      > ------------------------------------------------------------------------
-     > :::
      >
-     > [Sex offence law changes]{.smallcaps}
+     > **Sex offence law changes**
      >
      > By Helen Tunnah, New Zealand Herald, 18 June 2003
      >
@@ -1379,10 +1376,8 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > Ms Dalziel told Parliament yesterday that the new law would also introduce time limits for prosecutions for sexual offences against 12 to 16-year-olds.
      >
-     > ::: center
-     >
      > ------------------------------------------------------------------------
-     > :::
+
 
 240. Additionally, the Crimes Amendment Act 2005 allowed male victims of female-perpetrated sexual abuse to receive ACC funding for psychotherapy. Before the amendment, funding was denied to these men because they were not victims of offences in the Crimes Act. Had the gap in the Crimes Act been identified and reported on earlier, these male victims would have been eligible for funding.
 
@@ -1430,11 +1425,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 253. The Ministry may argue that the disadvantages faced by men and boys are caused by other factors, not the contents of the Ministry's reports. However, the purpose of monitoring and reporting is for human rights issues to be identified and addressed. While omitting men's human rights issues from reports is not the cause of these issues, including them in reports is part of the solution. Men and boys are entitled to have their human rights treated on equal terms with women and girls. Indeed, the definition of discrimination used by the Human Rights Committee and referenced in *Atkinson* includes "nullifying or impairing the recognition ...on an equal footing, of all rights and freedoms."[^352] It is predictable that omitting human rights violations from reports means they will continue. Denying men and boys the same solution-finding process is a material disadvantage.
 
-254. The Ministry may argue that even if it included every men's human rights issue, there is no guarantee that the issue would have been addressed, so the Ministry is not the source of the disadvantage.
-     Perhaps the Human Rights Treaty Bodies would not make recommendations, Parliament would not amend legislation, or public servants would not change policies.
-     Monitoring and reporting alone may not be sufficient to address human rights issues; however, it is a necessary step.
-     Likewise, identifying an illness is a necessary but not sufficient part of medical treatment.
-     The Ministry cannot renege on its responsibility for this part of the process, after all, it says "the process of reporting is as important as the outcome."[^353] Omitting men and boys from the identification step creates a material disadvantage by preventing the next step: addressing the issues.
+254. The Ministry may argue that even if it included every men's human rights issue, there is no guarantee that the issue would have been addressed, so the Ministry is not the source of the disadvantage.  Perhaps the Human Rights Treaty Bodies would not make recommendations, Parliament would not amend legislation, or public servants would not change policies. Monitoring and reporting alone may not be sufficient to address human rights issues; however, it is a necessary step.  Likewise, identifying an illness is a necessary but not sufficient part of medical treatment.  The Ministry cannot renege on its responsibility for this part of the process, after all, it says "the process of reporting is as important as the outcome."[^353] Omitting men and boys from the identification step creates a material disadvantage by preventing the next step: addressing the issues.
 
 255. Moreover, the Ministry states that "\[h\]uman rights monitoring and reporting enables New Zealand to meet its commitments to the core human rights treaties we have ratified, and delivers concrete benefits for New Zealand".[^354] Indeed, the Ministry is aware that the purpose of monitoring and reporting is to identify and address human rights issues and the when a conflict with the ICCPR and ICESCR is identified, Parliament and public servants are bound to resolve the issue. It would be contradictory for the Ministry to argue that there is no guarantee of benefits from the reporting process while holding that the purpose of reporting meet human rights commitments and bring concrete benefits to New Zealanders.
 
@@ -1488,11 +1479,11 @@ Contact: `iain.m.fergusson@gmail.com`
 
 269. In the present case, for the Ministry to receive deference, it must demonstrate that the omission of men's human rights issues was a rational choice, not the result of other factors such as ignorance or negligence. Specifically, the Ministry must show it followed a "good process" at the time of writing reports and that:
 
-     -   It understood Article 3 includes men's human rights issues, and that Article 3 obligations apply to other Covenant rights;
+   -   It understood Article 3 includes men's human rights issues, and that Article 3 obligations apply to other Covenant rights;
 
-     -   It was aware of the relevant human rights issues affecting men and boys;
+   -   It was aware of the relevant human rights issues affecting men and boys;
 
-     -   It rationally considered the inclusion or exclusion of the issues, including the potential impact of each choice.
+   -   It rationally considered the inclusion or exclusion of the issues, including the potential impact of each choice.
 
 ### Expertise
 
@@ -1502,13 +1493,13 @@ Contact: `iain.m.fergusson@gmail.com`
 
 271. *Hansen* established the procedure for justifying a limit to BORA rights:[^372]
 
-     1.  does the limiting measure serve a purpose sufficiently important to justify curtailment of the right or freedom?
+>    A.  does the limiting measure serve a purpose sufficiently important to justify curtailment of the right or freedom?
 
-     2.  1.  is the limiting measure rationally connected with its purpose?
+>    B. 	(i) is the limiting measure rationally connected with its purpose?
 
-         2.  does the limiting measure impair the right or freedom no more than is reasonably necessary for sufficient achievement of its purpose?
+ >>    (ii)  does the limiting measure impair the right or freedom no more than is reasonably necessary for sufficient achievement of its purpose?
 
-         3.  is the limit in due proportion to the importance of the objective?
+ >>    (iii)  is the limit in due proportion to the importance of the objective?
 
 ## Sufficient Importance
 
@@ -1532,15 +1523,15 @@ Contact: `iain.m.fergusson@gmail.com`
 
 279. The Ministry omitted several important issues from its reports. It must show that omitting each of them meets a sufficiently important goal and the harm done is outweighed by the benefit in each case. These issues include:
 
-     -   Men's inequalities under Article 3;
+   -   Men's inequalities under Article 3;
 
-     -   Sexual abuse of boys by female perpetrators;
+   -   Sexual abuse of boys by female perpetrators;
 
-     -   Non-therapeutic circumcision;
+   -   Non-therapeutic circumcision;
 
-     -   Men's inequality under the law;
+   -   Men's inequality under the law;
 
-     -   Male suicide and other health issues.
+   -   Male suicide and other health issues.
 
 ### Word limit
 
@@ -1562,10 +1553,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 286. The Ministry identified secondary purposes for monitoring and reporting: []
 
-     > ::: center
-     >
      > ------------------------------------------------------------------------
-     > :::
      >
      > "A consistent and coordinated approach to human rights reporting and implementation, as set out in these Guidelines, will help to fully realise the value of these processes. The Guidelines have five key goals:
      >
@@ -1579,20 +1567,16 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > -   **Human rights are embedded in our public service culture:** A solid understanding of human rights is built into our public service. Monitoring and reporting are seen not as a compliance exercise but as an important tool for quality policy work and service delivery."[^384]
      >
-     > ::: center
-     >
      > ------------------------------------------------------------------------
-     > :::
+
 
 287. Omitting men from the human rights monitoring and reporting process is not rationally connected to these goals. It is not inclusive, it lowers the quality of the reports, it undermines accountability, and it does not contribute to a better understanding of human rights in the public service. Specifically, omitting men from Article 3 reporting means that section will be incomplete and fail meet the goal of having an accurate, high-quality report.
 
 ### Connected to purpose of limiting word count
 
-288. [] One of the Ministry's explanations for omitting men's human rights issues is to keep reports within word-count limits.
-     However, omitting issues based on protected characteristics, such as sex, is not rationally connected to the goal of improving "the human rights situation for rights holders".
-     Nor is it rationally connected to producing an inclusive, high-quality report.
+288. One of the Ministry's explanations for omitting men's human rights issues is to keep reports within word-count limits.  However, omitting issues based on protected characteristics, such as sex, is not rationally connected to the goal of improving "the human rights situation for rights holders".  Nor is it rationally connected to producing an inclusive, high-quality report.
 
-289. []If the goal is a high-quality report that improves the situation for rights holders, then "rationally connected" criteria for what to leave out include factors such as the importance of the issue, the severity or impact of the issue, the number of people affected, and whether the issues are addressed elsewhere. For instance, to meet a word-count limit, it is rational to leave out or minimise the discussion of issues that are addressed in other reports or forums. In this case, women's rights issues are "comprehensively covered" by New Zealand's CEDAW reports, but men lack a comparable venue to address their issues. Therefore, to meet word-count limits, it would be rational to include men's rights issues and minimise the discussion of women's rights by referring readers to the CEDAW reports.
+289. If the goal is a high-quality report that improves the situation for rights holders, then "rationally connected" criteria for what to leave out include factors such as the importance of the issue, the severity or impact of the issue, the number of people affected, and whether the issues are addressed elsewhere. For instance, to meet a word-count limit, it is rational to leave out or minimise the discussion of issues that are addressed in other reports or forums. In this case, women's rights issues are "comprehensively covered" by New Zealand's CEDAW reports, but men lack a comparable venue to address their issues. Therefore, to meet word-count limits, it would be rational to include men's rights issues and minimise the discussion of women's rights by referring readers to the CEDAW reports.
 
 ### Responding to the Human Rights Treaty Bodies' comments
 
@@ -1621,17 +1605,17 @@ Contact: `iain.m.fergusson@gmail.com`
 296. The number of options available to the decision-maker affects the justification under s5.
      In *Moncrief-Spittle*,[^387] the Supreme Court held that RFAL's actions, which limited free expression by cancelling an event, were justified because RFAL had limited options. The option to delay publicity of the venue was unavailable at the time of the decision to cancel, and the Court reasoned that cancellation became "almost inevitable". However, in circumstances where a range of options exists, the Ministry's choice must fall "within a range of reasonable alternatives"[^388] that minimally impair men's right to non-discrimination.
 
-297. []In the present case, the Ministry has considerable discretion to ensure its reports minimally impair men's right to non-discrimination. Even with a word limit and an undertaking to respond to Human Rights Treaty Bodies' comments, it is not necessary to omit men's human rights issues from reports. The Ministry has a range of alternatives; it can include men's human rights issues with a few words or with many words. Most people with basic editing ability can include a few extra words without exceeding a word limit. Here are some examples that use only a few words:
+297. In the present case, the Ministry has considerable discretion to ensure its reports minimally impair men's right to non-discrimination. Even with a word limit and an undertaking to respond to Human Rights Treaty Bodies' comments, it is not necessary to omit men's human rights issues from reports. The Ministry has a range of alternatives; it can include men's human rights issues with a few words or with many words. Most people with basic editing ability can include a few extra words without exceeding a word limit. Here are some examples that use only a few words:
 
-     -   "A number of laws were amended to remove discrimination against men." (11 words)
+   -   "A number of laws were amended to remove discrimination against men." (11 words)
 
-     -   "Boys currently lack the same legal protection as girls from sexual assault." (12 words)
+   -   "Boys currently lack the same legal protection as girls from sexual assault." (12 words)
 
-     -   "Prohibition of non-therapeutic circumcision of boys was raised during the consultation on the \[Female Genital Mutilation\] Bill, but it was not included in the Act." (22 words)
+   -   "Prohibition of non-therapeutic circumcision of boys was raised during the consultation on the \[Female Genital Mutilation\] Bill, but it was not included in the Act." (22 words)
 
-     -   "The Crimes Amendment Act 2005 closed some gaps in the protection of boys from sexual assault." (16 words)
+   -   "The Crimes Amendment Act 2005 closed some gaps in the protection of boys from sexual assault." (16 words)
 
-     If the Committee was not satisfied with the lack of detail, then it would ask for clarification and subsequent reports could provide details. Additionally, the Ministry notes that detailed data can be included in an appendix if necessary.[^389]
+   If the Committee was not satisfied with the lack of detail, then it would ask for clarification and subsequent reports could provide details. Additionally, the Ministry notes that detailed data can be included in an appendix if necessary.[^389]
 
 298. Thus, the Ministry's omission of men's issues does not fall within a range of reasonable alternatives that minimally impair men's right to be free from discrimination.
 
@@ -1649,13 +1633,13 @@ Contact: `iain.m.fergusson@gmail.com`
 
 302. The Ministry's omission of men's human rights issues from its reports is a long-term, systemic problem. The remedy must address this and ensure it does not reoccur. This requires a policy to ensure men's and boys' human rights are included in future monitoring and reporting. The policy must address shortcomings in the current system, such as:
 
-     -   There is no 'Ministry for Women' or CEDAW-equivalent for men. These mechanisms provide valuable information about women's rights which is unavailable for men's rights.
+   -   There is no 'Ministry for Women' or CEDAW-equivalent for men. These mechanisms provide valuable information about women's rights which is unavailable for men's rights.
 
-     -   The monitoring website does not have categories for men or boys.
+   -   The monitoring website does not have categories for men or boys.
 
-     -   Lack of knowledge of men's rights issues among public servants, including Ministry staff.
+   -   Lack of knowledge of men's rights issues among public servants, including Ministry staff.
 
-     -   Potential prejudice and bias against men and boys among public servants staff.
+   -   Potential prejudice and bias against men and boys among public servants staff.
 
 ### Temporary special measures
 
@@ -1673,57 +1657,57 @@ Contact: `iain.m.fergusson@gmail.com`
 
 ### Example policy
 
-     ------------------------------------------------------------------------
+   ------------------------------------------------------------------------
 
-     **Policy to include men's human rights in monitoring and reporting:**
+   **Policy to include men's human rights in monitoring and reporting:**
 
-     1.  Preparation: Prior to monitoring and reporting, staff should ensure that men's and boys' human rights issues are captured and included in the process. Monitoring human rights must be gender-sensitive and capable of detecting issues that uniquely or predominately affect men and boys. Staff should:
+   1.  Preparation: Prior to monitoring and reporting, staff should ensure that men's and boys' human rights issues are captured and included in the process. Monitoring human rights must be gender-sensitive and capable of detecting issues that uniquely or predominately affect men and boys. Staff should:
 
-         1.  Identify human rights issues that uniquely or disproportionately affect men and boys.
+       1.  Identify human rights issues that uniquely or disproportionately affect men and boys.
 
-         2.  Identify obstacles to monitoring men's human rights issues and plan to minimise or overcome them. (for example, gaps in information on men's rights).
+       2.  Identify obstacles to monitoring men's human rights issues and plan to minimise or overcome them. (for example, gaps in information on men's rights).
 
-         3.  Locate sources of information on men's human rights issues, such as men's groups and men's advocates (Note: the Ministry for Women provides sources of information on women's issues).
+       3.  Locate sources of information on men's human rights issues, such as men's groups and men's advocates (Note: the Ministry for Women provides sources of information on women's issues).
 
-         4.  Be proactive in identifying issues affecting men and boys.
+       4.  Be proactive in identifying issues affecting men and boys.
 
-     2.  Information gathering: When gathering information to include in reports, staff should:
+   2.  Information gathering: When gathering information to include in reports, staff should:
 
-         1.  Explicitly ask agencies about men's human rights issues.
+       1.  Explicitly ask agencies about men's human rights issues.
 
-             1.  Ask whether any issues disproportionately affect men and boys; and
+           1.  Ask whether any issues disproportionately affect men and boys; and
 
-             2.  Ask how agency-specific issues affect men and boys;
+           2.  Ask how agency-specific issues affect men and boys;
 
-         2.  During engagement with civil society and the public, staff should explicitly ask whether any issues disproportionately affect men and boys and how specific issues affect men and boys.
+       2.  During engagement with civil society and the public, staff should explicitly ask whether any issues disproportionately affect men and boys and how specific issues affect men and boys.
 
-         3.  Men's groups and men's advocates should be made aware of any consultation and encouraged to participate.
+       3.  Men's groups and men's advocates should be made aware of any consultation and encouraged to participate.
 
-         4.  Men are not a homogeneous group, and issues affecting subgroups of men should be considered, identified, and captured. For example, issues that uniquely or disproportionately affect Māori men, poor men, rural men, disabled men.
+       4.  Men are not a homogeneous group, and issues affecting subgroups of men should be considered, identified, and captured. For example, issues that uniquely or disproportionately affect Māori men, poor men, rural men, disabled men.
 
-         5.  Sex-disaggregated data should be collected. However, sometimes this lacks the resolution to identify gender-specific issues affecting men and boys. For example, the average score for boys and girls for science in the PISA 2022 assessment was about the same. However, boys were over-represented in the lowest and highest achievement groups. Relying on averages masks the issue of low-performing boys.
+       5.  Sex-disaggregated data should be collected. However, sometimes this lacks the resolution to identify gender-specific issues affecting men and boys. For example, the average score for boys and girls for science in the PISA 2022 assessment was about the same. However, boys were over-represented in the lowest and highest achievement groups. Relying on averages masks the issue of low-performing boys.
 
-         6.  Monitoring should include any adverse effects from special measures for women that negatively affect men. It should identify temporary special measures for women that are no longer required and constitute discrimination against men.
+       6.  Monitoring should include any adverse effects from special measures for women that negatively affect men. It should identify temporary special measures for women that are no longer required and constitute discrimination against men.
 
-     3.  Report contents: Previously, reports have omitted significant issues affecting men and boys. Staff should ensure they are included. Reports must include human rights issues affecting both men and boys, and women and girls.
+   3.  Report contents: Previously, reports have omitted significant issues affecting men and boys. Staff should ensure they are included. Reports must include human rights issues affecting both men and boys, and women and girls.
 
-         1.  Disparities that affect men and boys should be identified and reported. Simply reporting sex-disaggregated data is insufficient. For example, men's shorter life expectancy should be identified as a disadvantage for men, not just a statistical fact. Article 3 of both the ICCPR and ICESCR requires equal enjoyment of rights for both men and women, so reporting on Article 3 should include information about men and boys as well as women and girls.
+       1.  Disparities that affect men and boys should be identified and reported. Simply reporting sex-disaggregated data is insufficient. For example, men's shorter life expectancy should be identified as a disadvantage for men, not just a statistical fact. Article 3 of both the ICCPR and ICESCR requires equal enjoyment of rights for both men and women, so reporting on Article 3 should include information about men and boys as well as women and girls.
 
-         2.  Article 3 of both the ICCPR and ICESCR apply to all of Covenant rights so when discussing issues that predominantly affect men, note that men are disproportionately affected. For example, discussion of the treatment of prisoners should mention men are over 90% of those affected.
+       2.  Article 3 of both the ICCPR and ICESCR apply to all of Covenant rights so when discussing issues that predominantly affect men, note that men are disproportionately affected. For example, discussion of the treatment of prisoners should mention men are over 90% of those affected.
 
-         3.  Wherever possible, sex- and gender-disaggregated data should be collected and used in reports. If unavailable, this should be noted.
+       3.  Wherever possible, sex- and gender-disaggregated data should be collected and used in reports. If unavailable, this should be noted.
 
-         4.  The language used in reports should be carefully chosen. Poor word choice can reinforce harmful stereotypes or minimise disparities affecting men and boys. For example, "Men are the majority of suicide deaths, *however*, women are the majority of self-harm hospitalisations."[^395] This undermines the seriousness of men's deaths.
+       4.  The language used in reports should be carefully chosen. Poor word choice can reinforce harmful stereotypes or minimise disparities affecting men and boys. For example, "Men are the majority of suicide deaths, *however*, women are the majority of self-harm hospitalisations."[^395] This undermines the seriousness of men's deaths.
 
-         5.  Where there are no policies or programmes to address men's disparities, it should be noted.
+       5.  Where there are no policies or programmes to address men's disparities, it should be noted.
 
-         6.  The causes of disparities affecting men and boys should be explained, where possible.
+       6.  The causes of disparities affecting men and boys should be explained, where possible.
 
-         7.  Issues for subgroups of men and boys should be included in reports. For example, Māori men, disabled men, young men, older men.
+       7.  Issues for subgroups of men and boys should be included in reports. For example, Māori men, disabled men, young men, older men.
 
-     4.  Maintaining institutional knowledge: Institutional knowledge of men's human rights should be maintained in an easily searchable and accessible database of men's human rights issues. This is essential for monitoring progressive realisation of rights.
+   4.  Maintaining institutional knowledge: Institutional knowledge of men's human rights should be maintained in an easily searchable and accessible database of men's human rights issues. This is essential for monitoring progressive realisation of rights.
 
-     ------------------------------------------------------------------------
+   ------------------------------------------------------------------------
 
 ## Website
 
@@ -1746,13 +1730,11 @@ Contact: `iain.m.fergusson@gmail.com`
 
 309. A ruling by the Human Rights Review Tribunal that the Ministry discriminated against men would be relevant for inclusion in the Ministry's reports as it affects the protection of human rights in New Zealand. This resolves the Ministry's problem on how to elegantly include men's issues in future reports.
 
-     <figure>
 
-     </figure>
 # Court Cases
 
-::: {#tab:court_cases}
-  ------------------------- ----------------------------------------------------------------------------------------
+
+
   CPAG                      Child Poverty Action Group Inc (CPAG) v The Attorney-General \[2013\] NZCA 402
 
   Adoption Action           Adoption Action Inc v Attorney-General \[2016\] NZHRRT 9
@@ -1776,8 +1758,7 @@ Contact: `iain.m.fergusson@gmail.com`
   Smith v Air New Zealand   Valerie Joan Smith v Air New Zealand Ltd \[2011\] NZCA 20
   ------------------------- ----------------------------------------------------------------------------------------
 
-  : Court Cases
-:::
+
 
 [^1]: Article 3 of both treaties may be referred to collectively as "Article 3" for simplicity.
 
@@ -1791,7 +1772,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^6]: Email from Dagny Baltakmens, at 8.
 
-[^7]: Further discussion of the Ministry's obligations to men and boys starts at paragraph [\[para:obligation_to_report\]](#para:obligation_to_report){reference-type="ref" reference="para:obligation_to_report"} above.
+[^7]: Further discussion of the Ministry's obligations to men and boys starts at paragraph 33 above.
 
 [^8]: ICCPR General Comment 28, at 3 -- *Emphasis added*.
 
@@ -1799,7 +1780,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^10]: CCPR/C/66/GUI at C.6
 
-[^11]: See paragraph [\[para:guidelines_for_reporting\]](#para:guidelines_for_reporting){reference-type="ref" reference="para:guidelines_for_reporting"} above.
+[^11]: See paragraph 39 above.
 
 [^12]: ICESCR General Comment 16, at 41
 
@@ -1809,7 +1790,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^15]: Email from Dagny Baltakmens (Deputy Chief Legal Counsel, Ministry of Justice) to Maria Hansen (Mediator, Human Rights Commission) regarding Mr Fergusson's complaint (18 May 2026), at 8.
 
-[^16]: See paragraph [\[para:monitoring_website\]](#para:monitoring_website){reference-type="ref" reference="para:monitoring_website"} and following.
+[^16]: See paragraph 207 and following.
 
 [^17]: Siddiqi, Aman. *A Clinical Guide to Discussing Prejudice Against Men.* The Chicago School of Professional Psychology, 2022
 
@@ -1945,7 +1926,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^83]: At 5.
 
-[^84]: Some of these laws were later identified as discriminatory by the Human Rights Commission (see paragraph [\[para:consistency_2000\]](#para:consistency_2000){reference-type="ref" reference="para:consistency_2000"} for more about the *Consistency 2000* report) and the Human Rights Review Tribunal (e.g. *Adoption Action*), and were described as unfair during legislative development (e.g. the Crimes Amendment Act 2005).
+[^84]: Some of these laws were later identified as discriminatory by the Human Rights Commission (see paragraph 126 for more about the *Consistency 2000* report) and the Human Rights Review Tribunal (e.g. *Adoption Action*), and were described as unfair during legislative development (e.g. the Crimes Amendment Act 2005).
 
 [^85]: At 303.
 
@@ -2097,7 +2078,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^159]: At 5.
 
-[^160]: See [4.5.4](#ICCPR_94_law){reference-type="ref+label" reference="ICCPR_94_law"} '' on page .
+[^160]: See Section 4.5.4, Equality under the law --- Article 26.
 
 [^161]: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html).
 
@@ -2125,7 +2106,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^173]: CCPR/C/66/GUI/Rev.1, at C.7
 
-[^174]: See [4.5.4](#ICCPR_94_law){reference-type="ref+label" reference="ICCPR_94_law"} '' on page for background information.
+[^174]: See section 4.5.4 ‘Equality under the Law — Article 26’ for background information.
 
 [^175]: [Crimes Amendment Bill (No 2) 2003 (104-1)](https://www.nzlii.org/cgi-bin/viewdb//nz/legis/hist_bill/cab220031041199/), General proposals contained in the Bill, page 2.
 
@@ -2185,7 +2166,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^203]: General Guidelines Regarding the Form and Contents of Reports to Be Submitted by States Parties Under Articles 16 and 17 of the ICESCR, 1986, E/C.12/1987/2, at 5(d), 32(d) and 52(d).
 
-[^204]: See above at [4.3.4](#ICCPR_82_no_protection){reference-type="ref+label" reference="ICCPR_82_no_protection"} on page and [4.4.3](#ICCPR_88_law){reference-type="ref+label" reference="ICCPR_88_law"} on page for discussion.
+[^204]: See above at section 4.3.4  and section 4.4.3 for discussion.
 
 [^205]: New Zealand Mortality Collection.
 
@@ -2225,7 +2206,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^223]: [*New Zealand suicide trends: mortality 1921-2003: hospitalisations for intentional self-harm 1978-2004*](https://ndhadeliver.natlib.govt.nz/delivery/DeliveryManagerServlet?dps_pid=IE970654), Ministry of Health, 2006.
 
-[^224]: See [4.5.4](#ICCPR_94_law){reference-type="ref+label" reference="ICCPR_94_law"} on page .
+[^224]: See section 4.5.4.
 
 [^225]: At 398(c).
 
@@ -2265,7 +2246,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^243]: ICESCR General Comment 14, at 20.
 
-[^244]: See [4.7.2](#ICCPR_07_law){reference-type="ref+label" reference="ICCPR_07_law"} above, on page , for discussion.
+[^244]: See section 4.7.2 above for discussion.
 
 [^245]: From 332.
 
@@ -2283,7 +2264,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^252]: From 214.
 
-[^253]: See [4](#tab:c2000_discrimiantion){reference-type="ref+label" reference="tab:c2000_discrimiantion"}, .
+[^253]: See Table 4.
 
 [^254]: At 292.
 
@@ -2303,7 +2284,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^262]: At 274.
 
-[^263]: See at [4](#tab:c2000_discrimiantion){reference-type="ref+label" reference="tab:c2000_discrimiantion"}.
+[^263]: See at table 4.
 
 [^264]: From 327.
 
@@ -2399,7 +2380,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^310]: For example, *Atkinson* at 133.
 
-[^311]: See paragraph [\[quote:ministry_goals\]](#quote:ministry_goals){reference-type="ref" reference="quote:ministry_goals"}.
+[^311]: See paragraph 286.
 
 [^312]: Cabinet Paper. State Services Commission. Proposed Strategic Approach to Guide the Crown Engagement with and Response to, The Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-Based Institutions. 2019. (text in brackets omitted).
 
@@ -2537,5 +2518,5 @@ Contact: `iain.m.fergusson@gmail.com`
 
 [^379]: *Hansen* at 270 per Anderson J, *emphasis in original*.
 
-[^380]: see [3.2](#step_1_reporting_obligations){reference-type="ref+label" reference="step_1_reporting_obligations"}
+[^380]: See section 3.2.
 
