@@ -637,43 +637,34 @@ Contact: `iain.m.fergusson@gmail.com`
 
 131. The issue of male circumcision was raised during the the Bill's passage through Parliament. Submissions recommended prohibiting non-therapeutic circumcision alongside female genital mutilation. In the course of parliamentary debates, non-therapeutic circumcision was described as male genital mutilation:
 
+#### Excerpts on circumcision from Parliamentary Debates
 
-      [Excerpts on circumcision from Parliamentary Debates:]{.smallcaps}
-     > :::
-     >
-     > [Lianne Dalziel]{.smallcaps}: I am pleased that the language is now female genital mutilation. I think there has been a tendency to use softer language to describe what has occurred ...the Queensland Law Reform Commission ...states: "Any definitive and irremediable removal of a healthy organ is a mutilation. When normal, there is absolutely no reason---medical, moral, or aesthetic---to suppress all or any part of these exterior genital organs." I think that is the case we are talking about: a definitive and irremediable removal of a healthy organ; *that is mutilation*.
-     >
-     > *I have to say that male circumcision fits into that category as well* and I think that during the course of the debate on this issue we need to look at whether some of the other practices that have been accepted in our culture are appropriate, as well.[^165]
+   > **Lianne Dalziel:** I am pleased that the language is now female genital mutilation. I think there has been a tendency to use softer language to describe what has occurred ...the Queensland Law Reform Commission ...states: "Any definitive and irremediable removal of a healthy organ is a mutilation. When normal, there is absolutely no reason---medical, moral, or aesthetic---to suppress all or any part of these exterior genital organs." I think that is the case we are talking about: a definitive and irremediable removal of a healthy organ; *that is mutilation*.
+   > 
+   > *I have to say that male circumcision fits into that category as well* and I think that during the course of the debate on this issue we need to look at whether some of the other practices that have been accepted in our culture are appropriate, as well.[^165]
      > *Emphasis added*
 
-     ::: center
 
-     ------------------------------------------------------------------------
-     :::
 
-     > [Judith Tizard]{.smallcaps}: There are four disparate pieces of change to the law. Many other areas were brought to the committee's attention by submissioners, and they asked why we were not doing them. For example, we had a very good submission by Kenneth McGrath of the Department of Anatomy in the School of Medicine at the University of Auckland. *He wanted to know why we were so concerned about female genital mutilation while we completely ignored the issue of male genital mutilation, commonly called circumcision.* He said that only one rigorous study has ever been made of the consequences of circumcision to baby boys, and it was found that there was an astounding rate of 24 percent of serious complications. If the Government is seriously concerned about these sorts of practices on young people, then it is beyond me why it allows baby boys to be routinely mutilated, often without anaesthetic, for no provable medical or other reason. *I really wonder whether the human rights legislation should not be brought in to apply in this area as well.* I recognise that religious reasons are quoted for male circumcision, but the effect of that operation on baby boys is just as awful as some forms of female circumcision on baby girls.[^166] *Emphasis added*
+   ------------------------------------------------------------------------
 
-     ::: center
 
-     ------------------------------------------------------------------------
-     :::
+   > **Judith Tizard:** There are four disparate pieces of change to the law. Many other areas were brought to the committee's attention by submissioners, and they asked why we were not doing them. For example, we had a very good submission by Kenneth McGrath of the Department of Anatomy in the School of Medicine at the University of Auckland. *He wanted to know why we were so concerned about female genital mutilation while we completely ignored the issue of male genital mutilation, commonly called circumcision.* He said that only one rigorous study has ever been made of the consequences of circumcision to baby boys, and it was found that there was an astounding rate of 24 percent of serious complications. If the Government is seriously concerned about these sorts of practices on young people, then it is beyond me why it allows baby boys to be routinely mutilated, often without anaesthetic, for no provable medical or other reason. *I really wonder whether the human rights legislation should not be brought in to apply in this area as well.* I recognise that religious reasons are quoted for male circumcision, but the effect of that operation on baby boys is just as awful as some forms of female circumcision on baby girls.[^166] 
+   > *Emphasis added*
+------------------------------------------------------------------------
 
-     > [Jill White]{.smallcaps} (Manawatu): Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.
+
+   > **Jill White (Manawatu):** Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.
      > *Emphasis added*
 
-     ::: center
+ ------------------------------------------------------------------------
 
-     ------------------------------------------------------------------------
-     :::
 
-     > [Jill White]{.smallcaps} (Manawatu): I also want to bring to notice that some very important submissions were made. One, for example,was from a member of the department of anatomy in Auckland who said that *there is no medical justification for male genital mutilation in the absence of unequivocal clinical indications*, which are rare and which are normally treated by non-surgical methods in the first instance. In the eyes of a number of people this is an infliction of unnecessary pain on children who are in no position to say: "No thank you, I do not want this to happen to my body." Some would say that both female and male genital mutilations are forms of child abuse. It is important that that aspect be mentioned in this third reading debate. It is an issue that should be discussed and debated in our society.[^167]
+   > **Jill White (Manawatu):**: I also want to bring to notice that some very important submissions were made. One, for example,was from a member of the department of anatomy in Auckland who said that *there is no medical justification for male genital mutilation in the absence of unequivocal clinical indications*, which are rare and which are normally treated by non-surgical methods in the first instance. In the eyes of a number of people this is an infliction of unnecessary pain on children who are in no position to say: "No thank you, I do not want this to happen to my body." Some would say that both female and male genital mutilations are forms of child abuse. It is important that that aspect be mentioned in this third reading debate. It is an issue that should be discussed and debated in our society.[^167]
      >
      > *Emphasis added*
-     >
-     > ::: center
-     >
-     > ------------------------------------------------------------------------
-     > :::
+------------------------------------------------------------------------
+
 
 132. The Human Rights Committee says: "In States parties where the practice of genital mutilation exists information on its extent and on measures to eliminate it should be provided",[^168] and the "obligation of States parties to protect children (art. 24) should be carried out equally for boys and girls. States parties should report on measures taken to ensure that girls are treated equally to boys ...in health care, and provide the Committee with disaggregated data in this respect."[^169]
      Despite the obligation to report on male genital mutilation (non-therapeutic circumcision), the public debate, and high prevalence rate compared to female genital mutilation, the Ministry failed to include it in its report.
@@ -708,27 +699,24 @@ Contact: `iain.m.fergusson@gmail.com`
 
 141. The report covers discrimination against various groups in a table covering 2000--2006. Data for men were only included in 2006. 30% of respondents think men face a great deal or some discrimination, compared to 38% for women.[^182]
 
-142. There was no mention of laws that discriminate against men, as discussed above in paragraph [\[ICCPR_4th_laws\]](#ICCPR_4th_laws){reference-type="ref" reference="ICCPR_4th_laws"}.
+142. There was no mention of laws that discriminate against men, as discussed above in paragraph 124.
 
 ### Right to life --- Article 6
 
-143. There were positive developments regarding men's right to life during the reporting period. Men's life expectancy gap decreased, and while the report provides sex-disaggregated life expectancy statistics,[^183] there is no discussion of the decrease in the disparity for men (see [1](#fig:life_expectancy_52-19){reference-type="ref+label" reference="fig:life_expectancy_52-19"}). In contrast, the report highlights women's life expectancy[^184], and Māori life expectancy[^185] in other sections. Additionally, the male suicide rate declined from its peak in the 1990s (see [4](#fig:suicide_rate_50-21){reference-type="ref+label" reference="fig:suicide_rate_50-21"}), however, this is not mentioned in the report.
+143. There were positive developments regarding men's right to life during the reporting period. Men's life expectancy gap decreased, and while the report provides sex-disaggregated life expectancy statistics,[^183] there is no discussion of the decrease in the disparity for men (see figure[1](#fig:life_expectancy_52-19)). In contrast, the report highlights women's life expectancy[^184], and Māori life expectancy[^185] in other sections. Additionally, the male suicide rate declined from its peak in the 1990s (see figure [4](#fig:suicide_rate_50-21)), however, this is not mentioned in the report.
 
 ### Justice system --- Articles 9 and 10
 
 144. In 1999, the Ministry released an analysis of sentencing in New Zealand that found that males receive harsher treatment than females in the justice system:
 
-     > 
-     >
-     > ------------------------------------------------------------------------
-     >
-     > **11.3.4 Effects of gender**
-     >
-     > Gender "is not in and of itself a justification for discriminating between offenders". Yet, the results of the multivariate modelling show that females are more likely than males to receive community service, community programme or no sentence and less likely to receive a prison sentence, periodic detention or a monetary penalty. Thus, gender differences in sentencing persist even after taking account of differences in the type and seriousness of the offence committed (e.g. the average seriousness of offences committed by women is lower than for men) and in the extent of previous offending (e.g. women have fewer previous convictions on average; section 3.1). Indeed, gender is the amongst the most significant variables influencing the probability of receiving a community service sentence or a monetary penalty.[^186]
-     >
-     > ------------------------------------------------------------------------
+------------------------------------------------------------------------
+   > **11.3.4 Effects of gender**
+   >
+   > Gender "is not in and of itself a justification for discriminating between offenders". Yet, the results of the multivariate modelling show that females are more likely than males to receive community service, community programme or no sentence and less likely to receive a prison sentence, periodic detention or a monetary penalty. Thus, gender differences in sentencing persist even after taking account of differences in the type and seriousness of the offence committed (e.g. the average seriousness of offences committed by women is lower than for men) and in the extent of previous offending (e.g. women have fewer previous convictions on average; section 3.1). Indeed, gender is the amongst the most significant variables influencing the probability of receiving a community service sentence or a monetary penalty.[^186]
+  
+   ------------------------------------------------------------------------
 
-     Arbitrary factors like gender affecting sentencing decisions violates Article 9 of the ICCPR. Nevertheless, this demonstrable disparity for men was omitted from the report.
+   Arbitrary factors like gender affecting sentencing decisions violates Article 9 of the ICCPR. Nevertheless, this demonstrable disparity for men was omitted from the report.
 
 ### Equal rights between men and women --- Article 3
 
@@ -761,7 +749,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
      However, the Ministry's report failed to identify several laws that discriminate against men and that are inconsistent with the right to be free from discrimination in the Bill of Rights Act. Additionally, the report omitted other relevant developments regarding men's right to equality under the law.
 
-152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see [4](#tab:c2000_discrimiantion){reference-type="ref+label" reference="tab:c2000_discrimiantion"}). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
+152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see table [4](#tab:c2000_discrimiantion)). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
 
 153. As previously discussed, the male--assaults--female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male--assaults--female after its review of offences against the person.[^194] The Law Commission raised several issues with male--assaults--female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male--assaults--female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."
 
@@ -809,7 +797,9 @@ Contact: `iain.m.fergusson@gmail.com`
 
      > Developments in the equal rights of men and women to the enjoyment of all civil and political rights during the report period in Tokelau are covered by Appendix Three of New Zealand's Seventh Periodic Report to the Committee on the Elimination of Discrimination against Women (CEDAW/C/NZ/7).[^200]
 
-## General Comment 1
+
+## ICESCR reports
+### General Comment 1
 
 162. In 1989, the Committee on Economic, Social and Cultural Rights issued General Comment 1, which covers States' reporting obligations. "The Committee considers that it would be incorrect to assume that reporting is essentially only a procedural matter designed solely to satisfy each State party's formal obligation to report to the appropriate international monitoring body."[^201] The Committee identifies seven objectives of reporting:
 
@@ -835,13 +825,13 @@ Contact: `iain.m.fergusson@gmail.com`
 
 164. In 1990, boys lacked legal protection from female-perpetrated sexual abuse.[^204] This significant gap is not mentioned in the section on the protection of children.
 
-165. Important information about men's life and health was omitted from the report. For instance, in 1989, men's all-cause mortality rate had risen to 1.6 times women's rate from 1.2 times in 1949 (see [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). Furthermore, the male suicide rate doubled between 1971 (11.5 per 100,000) and 1988 (22.4 per 100,000). For females, the rate dropped from 6.5 to 5.7 per 100,000 (see [4](#fig:suicide_rate_50-21){reference-type="ref+label" reference="fig:suicide_rate_50-21"}). Additionally, men's relative risk for motor vehicle deaths fell from over 5 times in 1954, to 2.4 times in 1989.[^205] In 1985, men were over-represented in all fatal injury categories except falls (see [8](#tab:deaths-1985){reference-type="ref+label" reference="tab:deaths-1985"}); however, the New Zealand Year Book explains the reason fewer men than women die from falls is "the higher life expectancy of females ensures that more elderly women than elderly men are exposed to the risk of fatal falls".[^206] Essentially, many men die from other causes before they are at risk of fatal falls .
+165. Important information about men's life and health was omitted from the report. For instance, in 1989, men's all-cause mortality rate had risen to 1.6 times women's rate from 1.2 times in 1949 (see figure [2](#fig:all_cause_48-22)). Furthermore, the male suicide rate doubled between 1971 (11.5 per 100,000) and 1988 (22.4 per 100,000). For females, the rate dropped from 6.5 to 5.7 per 100,000 (see figure [4](#fig:suicide_rate_50-21)). Additionally, men's relative risk for motor vehicle deaths fell from over 5 times in 1954, to 2.4 times in 1989.[^205] In 1985, men were over-represented in all fatal injury categories except falls (see table [8](#tab:deaths-1985)); however, the New Zealand Year Book explains the reason fewer men than women die from falls is "the higher life expectancy of females ensures that more elderly women than elderly men are exposed to the risk of fatal falls".[^206] Essentially, many men die from other causes before they are at risk of fatal falls .
 
 166. The report minimises the issue of men's shorter life expectancy:
 
      > Figures indicating life expectancy levels at selected ages over the period 1975 to 1988 are given in the accompanying table (table 7), for Māori and for the total population (males and females). It will be noted that the figures for Māori are less favourable than for the population taken as a whole, indicating the vulnerability of this sector of the population, and their overall lower standard of living.[^207]
 
-     Only the disparity for Māori is highlighted even though the difference between Māori males and the total male population is approximately the same as the difference between males and females. Table 7 (reproduced here as [7](#tab:ICESCR90_7){reference-type="ref+label" reference="tab:ICESCR90_7"}) shows life expectancy for Māori males and for the total population (males and females).
+     Only the disparity for Māori is highlighted even though the difference between Māori males and the total male population is approximately the same as the difference between males and females. Table 7 (reproduced here as table [7](#tab:ICESCR90_7)) shows life expectancy for Māori males and for the total population (males and females).
 
      ::: {#tab:ICESCR90_7}
        Life expectancy (years)                                                           
@@ -900,10 +890,7 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > Men are more accident prone, especially in early adulthood. This is evidenced in the statistics relating to young men in motor vehicle accidents, but is also a reflection of men's exposure to danger in the workplace, as well as risk-taking activity (for example, in recreation) and a high level of interpersonal violence.[^211]
 
-170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]
-     This claim --- that there is no discrimination --- is contradicted by contemporaneous reports.
-     For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]
-     Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see [4](#tab:c2000_discrimiantion){reference-type="ref+label" reference="tab:c2000_discrimiantion"}).
+170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]  This claim --- that there is no discrimination --- is contradicted by contemporaneous reports.  For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]  Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see table [4](#tab:c2000_discrimiantion)).
 
 171. The report omits the issue of boys falling behind girls in education. The New Zealand Year Book 1985 describes the situation:
 
@@ -915,11 +902,11 @@ Contact: `iain.m.fergusson@gmail.com`
 
 172. Some inequalities affecting men were mentioned obliquely:
 
-     -   The end of compulsory military service in 1973 is noted, but not that it applied only to males.[^216]
+ -   The end of compulsory military service in 1973 is noted, but not that it applied only to males.[^216]
 
-     -   Paternity leave is mentioned, but only in the context of support for working mothers: "Up to two weeks unpaid leave for a male partner about the time of the birth or adoption of a child".[^217] Paternity leave was shorter than maternity leave, but this was not identified as discrimination.
+ -   Paternity leave is mentioned, but only in the context of support for working mothers: "Up to two weeks unpaid leave for a male partner about the time of the birth or adoption of a child".[^217] Paternity leave was shorter than maternity leave, but this was not identified as discrimination.
 
-     -   "Free immunization \[for Hepatitis B\] is also offered to the household contacts and sexual partners of women identified as carriers during ante-natal screening."[^218]
+-   "Free immunization \[for Hepatitis B\] is also offered to the household contacts and sexual partners of women identified as carriers during ante-natal screening."[^218]
 
 ### Issues for women and girls:
 
@@ -931,30 +918,25 @@ Contact: `iain.m.fergusson@gmail.com`
 
 174. The guidelines used for the report require the following:[^220]
 
-     -   Indicate whether any groups do not enjoy the right to social security to a lesser extent, and provide particulars of these differences;
+ -   Indicate whether any groups do not enjoy the right to social security to a lesser extent, and provide particulars of these differences;
 
-     -   Indicate whether there are any groups of children that receive different levels of protection as other children;
+ -   Indicate whether there are any groups of children that receive different levels of protection as other children;
 
-     -   Precisely identify any groups with poorer health outcomes;
+ -   Precisely identify any groups with poorer health outcomes;
 
-     -   Provide sex-disaggregated data on educational outcomes and the measures taken to ensure equal enjoyment of the right to education.
+ -   Provide sex-disaggregated data on educational outcomes and the measures taken to ensure equal enjoyment of the right to education.
 
 ### Issues affecting men and boys
 
-175. Although the report claims relevant information about Article 3 (equal rights between men and women) is included throughout,[^221] information on men's inequalities is absent from the report.
-     For example, men's over-representation in suicide deaths is omitted from the section on mental health and youth suicide.[^222]
-     Significantly, "\[t\]he youth (15--24 years) \[rate\] increased throughout the late 1980s to a peak in 1991--1993 of 6.6 male deaths for every female death".[^223]
-     Furthermore, gaps in legislation protecting boys from sexual assault are not mentioned in the sections on child abuse or protecting children.
-     In 2001, male victims of female-perpetrated sexual abuse were denied ACC compensation[^224] for "\[m\]ental injury arising from sexual assault or abuse". This fact is omitted from the section describing ACC.[^225]
-     Additionally, men's over-representation in industrial injuries and deaths is not mentioned in the section on occupational health and safety.[^226]
+175. Although the report claims relevant information about Article 3 (equal rights between men and women) is included throughout,[^221] information on men's inequalities is absent from the report.  For example, men's over-representation in suicide deaths is omitted from the section on mental health and youth suicide.[^222]  Significantly, "\[t\]he youth (15--24 years) \[rate\] increased throughout the late 1980s to a peak in 1991--1993 of 6.6 male deaths for every female death".[^223]   Furthermore, gaps in legislation protecting boys from sexual assault are not mentioned in the sections on child abuse or protecting children.  In 2001, male victims of female-perpetrated sexual abuse were denied ACC compensation[^224] for "\[m\]ental injury arising from sexual assault or abuse". This fact is omitted from the section describing ACC.[^225]   Additionally, men's over-representation in industrial injuries and deaths is not mentioned in the section on occupational health and safety.[^226]
 
-176. In 1998, the [Human Rights Commission](#tab:c2000_discrimiantion) identified several social security laws that discriminated against men, however, this is not mentioned either in the report's section on social security[^227] or in the section discussing groups being denied social security.[^228] While the report mentions widows' benefits[^229] and the Domestic Purposes Benefit for a 'woman alone', it fails to identify this as discrimination against men.[^230]
+176. In 1998, the Human Rights Commission identified several social security laws that discriminated against men (see table 4), however, this is not mentioned either in the report's section on social security[^227] or in the section discussing groups being denied social security.[^228] While the report mentions widows' benefits[^229] and the Domestic Purposes Benefit for a 'woman alone', it fails to identify this as discrimination against men.[^230]
 
 177. Additionally, men's shorter life expectancy of 5.3 years is downplayed, while the 6 years gap between Māori and non-Māori is highlighted:
 
      > Life expectancy for the years 1995--97 was 74.3 years for males and 79.6 years for females. Māori life expectancy, however, is approximately six years less for both males and females, although this differential has decreased considerably over the last 40 years.[^231]
 
-178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see [9](#tab:deaths-1996){reference-type="ref+label" reference="tab:deaths-1996"}).
+178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see table [9](#tab:deaths-1996)).
 
      ::: {#tab:deaths-1996}
                                              Male   Female  Relative risk for males
@@ -983,8 +965,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
      > Statistics, published during the reporting period, show that girls are more likely now than in the past to remain in school to senior levels. They tend to leave school more highly qualified than their male counterparts. More women are participating in post-compulsory education and training, and the number of women enrolling at universities is now higher than that of men. But this success is undermined by girls' continuing predominance in traditional subjects and lesser involvement in graduate studies.[^234]
 
-180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. [7](#fig:edu_87-97){reference-type="ref+Label" reference="fig:edu_87-97"} shows the trend from 1987--1997.
-     The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
+180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. Figure [7](#fig:edu_87-97) shows the trend from 1987--1997.  The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
 
      > During the end of the reporting period 34 per cent of students left school without upper secondary qualifications (that is, less than a Sixth Form Certificate). These young people are subsequently disadvantaged in the labour market. Low educational achievement has an impact on the health of the society and economy.[^235]
 
@@ -1010,32 +991,28 @@ Contact: `iain.m.fergusson@gmail.com`
 
 184. The report covers the period from January 1998 to December 2007. The guidelines used for the report state that it should:[^241]
 
-     -   Indicate whether any groups enjoy the right to social security to a lesser degree, and provide details of the difference;
+-   Indicate whether any groups enjoy the right to social security to a lesser degree, and provide details of the difference;
 
-     -   Indicate whether there are any groups of children who do not enjoy the same measures of protection as other children;
+ -   Indicate whether there are any groups of children who do not enjoy the same measures of protection as other children;
 
-     -   Precisely identify any groups experiencing poorer health outcomes;
+ -   Precisely identify any groups experiencing poorer health outcomes;
 
-     -   Provide sex-disaggregated data on educational outcomes and the measures taken to ensure everyone can enjoy the right to education.
+  -   Provide sex-disaggregated data on educational outcomes and the measures taken to ensure everyone can enjoy the right to education.
 
 185. In 2000, the Committee on Economic, Social and Cultural Rights released General Comment 14 on the right to the highest attainable standard of health. The Comment was written to "\[assist\] States parties' implementation of the Covenant and the fulfilment of their reporting obligations".[^242] Paragraphs 18--20 emphasise New Zealand's obligations for equality and non-discrimination in health-related matters for women and men. Paragraph 20 highlights the importance of identifying and remedying health inequalities between women and men:
 
-     > 
-     >
-     > ------------------------------------------------------------------------
-     >
-     > **Gender perspective**
-     >
-     > The Committee recommends that States integrate a gender perspective in their health-related policies, planning, programmes and research in order to promote better health for both women and men. A gender-based approach recognizes that biological and sociocultural factors play a significant role in influencing the health of men and women. The disaggregation of health and socio-economic data according to sex is essential for identifying and remedying inequalities in health.[^243]
-     >
-     > ------------------------------------------------------------------------
+   ------------------------------------------------------------------------
+  > **Gender perspective**
+   >
+   > The Committee recommends that States integrate a gender perspective in their health-related policies, planning, programmes and research in order to promote better health for both women and men. A gender-based approach recognizes that biological and sociocultural factors play a significant role in influencing the health of men and women. The disaggregation of health and socio-economic data according to sex is essential for identifying and remedying inequalities in health.[^243]
+ ------------------------------------------------------------------------
 
 ### Issues affecting men and boys
 
 186. Important issues affecting men and boys were omitted from the report.
      The gaps in boys' protection from female-perpetrated sexual abuse were closed by the Crimes Amendment Act 2005.[^244] This significant law change was not mentioned in the section on the protection of children and young persons.[^245] Similarly, the section on ACC failed to mention that the Act now allowed male victims of female-perpetrated sexual abuse to receive ACC funding for psychotherapy.[^246]
 
-187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] [8](#fig:fatal_work_injuries){reference-type="ref+Label" reference="fig:fatal_work_injuries"} and [9](#fig:serious_injuries){reference-type="ref" reference="fig:serious_injuries"} also underscore the disparity in fatal and serious workplace injuries.
+187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] Figure [8](#fig:fatal_work_injuries) and [9](#fig:serious_injuries) also underscore the disparity in fatal and serious workplace injuries.
 
      <figure id="fig:fatal_work_injuries">
      <p><span>
@@ -1048,8 +1025,7 @@ Contact: `iain.m.fergusson@gmail.com`
      <figcaption>Serious non-fatal work injuries</figcaption>
      </figure>
 
-188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed.
-     For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see [10](#tab:Independent_Life_Expectancy_2006){reference-type="ref+label" reference="tab:Independent_Life_Expectancy_2006"}).
+188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed. For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see table [10](#tab:Independent_Life_Expectancy_2006)).
 
      ::: {#tab:Independent_Life_Expectancy_2006}
                                   Males   Females
@@ -1065,7 +1041,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
      Source: Ministry of Health and Statistics New Zealand (2009). Longer life, better health? Trends in health expectancy in New Zealand 1996--2006. Wellington: Statistics New Zealand
 
-189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. [10](#fig:combined_all_cause){reference-type="ref+Label" reference="fig:combined_all_cause"} combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
+189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure [10](#fig:combined_all_cause) combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
 
      <figure id="fig:combined_all_cause">
      <p><span>
@@ -1073,7 +1049,7 @@ Contact: `iain.m.fergusson@gmail.com`
      <figcaption>All-cause mortality rates combined chart</figcaption>
      </figure>
 
-190. []While males' higher suicide rate was included in the report, it minimises the disparity. The report implies that male suicide deaths are less important than female self-harm hospitalisations:
+190. While males' higher suicide rate was included in the report, it minimises the disparity. The report implies that male suicide deaths are less important than female self-harm hospitalisations:
 
      > Males consistently have a higher rate of suicide than females, with approximately three male suicides to every female suicide. *However*, females have a higher rate of hospitalisation for intentional self-harm than males, with twice as many female hospitalisations to every male hospitalisation.[^250]
      >
@@ -1081,21 +1057,17 @@ Contact: `iain.m.fergusson@gmail.com`
 
 191. Boys' poorer educational attainment is discussed under the heading *'Young women'*. This categorisation is inappropriate; boys' educational inequalities should be recognised as important in their own right and should not be reported under a section on young women.
 
-     > ::: center
-     >
-     > ------------------------------------------------------------------------
-     > :::
-     >
+
+
+  >------------------------------------------------------------------------
      > **9. Vulnerable and disadvantaged groups**
      >
      > **(a) Young women**
      >
      > Young women are, on average, achieving higher qualification levels in secondary education than young men. In 2006, 64.5 percent of all female school leavers had qualifications higher than NCEA level one, compared with 55.8 percent of all male school leavers. Young women are more likely to hold a tertiary qualification than young men. In 2004, 22.8 percent of women in the 25 to 34 age group held a tertiary qualification (bachelor degree or higher) compared with 20 percent of men. The Ministry of Education is undertaking work to redress this imbalance and lower levels of achievement of boys and young men and has established a reference group, Boys' Educational Achievement Reference Group.[^251]
-     >
-     > ::: center
-     >
-     > ------------------------------------------------------------------------
-     > :::
+  >
+   > ------------------------------------------------------------------------
+
 
 192. The section on social security[^252] omits the findings of the Human Rights Commission that several social security laws discriminate against men.[^253]
 
@@ -1132,29 +1104,19 @@ Contact: `iain.m.fergusson@gmail.com`
 201. The Ministry's fourth ICESCR report used the simplified reporting procedure. It covers the period from January 2011 to May 2017.
 
 202. The List of Issues for the fourth ICESCR report requested information about obstacles to gender equality:
-
-     > ::: center
-     >
-     > ------------------------------------------------------------------------
-     > :::
-     >
-     > **Article 3 --- Equal rights of men and women**
-     >
-     > Please indicate whether the implementation of the Gender Equality Declaration has helped to accelerate women's access to decision-making positions in the public and private sectors. Please provide an assessment of the remaining obstacles to the achievement of gender equality.[^269]
-     >
-     > ::: center
-     >
-     > ------------------------------------------------------------------------
-     > :::
+	   > -----------------------------------------------------------------------
+	   > **Article 3 --- Equal rights of men and women**
+	   >
+	   > Please indicate whether the implementation of the Gender Equality Declaration has helped to accelerate women's access to decision-making positions in the public and private sectors. Please provide an assessment of the remaining obstacles to the achievement of gender equality.[^269]
+	   > 
+	   > ------------------------------------------------------------------------
 
 203. During consultations on New Zealand's draft report, I provided feedback addressing this part of the LOIPR. I argued that gender inequalities affecting men and boys should be included in order to fully respond to the LOIPR:
 
-     > ::: center
-     >
+
      > ------------------------------------------------------------------------
-     > :::
      >
-     > [Response to the draft Implementation of the International Covenant on Economic, Social and Cultural Rights]{.smallcaps}
+     > **Response to the draft Implementation of the International Covenant on Economic, Social and Cultural Rights**
      >
      > With regards to the request to provide an assessment of the remaining obstacles to the achievement of gender equality. Paragraph 146 contains only issues of inequalities that women face. For completeness, the report should also contain relevant details of the inequalities men face.
      >
@@ -1164,24 +1126,24 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > Please add these to the report.
      >
-     > [Suicide rate]{.smallcaps}
+     > **Suicide rate**
      >
      > For the 2015/2016 year there were 409 males suicides and 170 female suicides giving a ratio of 2.41:1[^271] Traditionally the ratio is approximately 3:1
-     > [Workplace health and safety]{.smallcaps}
+     
+     > **Workplace health and safety**
      >
      > Men bear the burden of most of the workplace injury and fatalities. ACC and Statistics New Zealand report that men make up approximately three-quarters of injury claims. Incidents rates for injury claims have fallen slightly between 2002 and 2014. In 2014 men made up 94% of workplace fatalities.[^272]
      >
-     > [Circumcision]{.smallcaps}
+     > **Circumcision**
      >
      > In New Zealand female genital mutilation was prohibited by law in 1996. No such protection exists for male children despite it being a 'harmful traditional practice' that violates a child's right to be 'free from interference' and 'non-consensual medical treatment'.
-     > The United Nations Office of the High Commissioner for Human Rights condemns unnecessary surgery on the genitals of intersex children, and most of the criticisms apply to all children,
-     > including boys.
+     > The United Nations Office of the High Commissioner for Human Rights condemns unnecessary surgery on the genitals of intersex children, and most of the criticisms apply to all children, including boys.
      >
      > > These ...irreversible procedures ...\[are\] regularly performed without the full, free and informed consent of the person concerned, who is frequently too young to be part of the decision-making, these procedures may violate their rights to physical integrity, to be free from torture and ill-treatment, and to live free from harmful practices.
      > >
      > > Given their irreversible nature and impact on physical integrity and autonomy, such medically unnecessary, unsolicited surgery or treatment should be prohibited.[^273]
      >
-     > [Education]{.smallcaps}
+     > **Education**
      >
      > New's Zealand's Education for All 2015 National Review[^274] found that while participation is roughly equal for girls and boys, "some disparities are evident mainly related to lower average achievement of boys in literacy (especially writing)".
      >
@@ -1195,7 +1157,7 @@ Contact: `iain.m.fergusson@gmail.com`
      > >
      > > -   boys are over-represented in the lower end of the literacy results distribution."
      >
-     > [Domestic Violence]{.smallcaps}
+     > **Domestic Violence**
      >
      > General comment 16 requires states to "provide victims of domestic violence ...with access to safe housing, remedies and redress for physical, mental and emotional damage" and "States parties must take appropriate measures to eliminate violence against men and women and act with due diligence to prevent, investigate, mediate, punish and redress acts of violence against them by private actors."
      >
@@ -1211,18 +1173,17 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > > Male victims and relevant services is at its core a human rights issue. We are discriminating as a society deciding that men are not offered relevant services wholly because of their gender. While this is a clear human rights issue there is no response that this author is aware of by the New Zealand Human Rights Commission despite numerous groups bringing this to their attention.[^275]
      >
-     > [One more thing]{.smallcaps}
+     > **One more thing**
      >
      > A positive note on equality for boys. Since the 1st of January 2017 both boys and girls are eligible for free Human papillomavirus (HPV) vaccinations. Girls have had them since 2008.
      >
-     > ::: center
      >
      > ------------------------------------------------------------------------
-     > :::
+
 
 204. Despite providing details on the inequalities facing men and the LOIPR explicitly requesting information on obstacles to gender equality, these issues were are not included in the report.
 
-205. While the report does include sex-disaggregated data for educational attainment showing a disparity affecting boys, this is limited to children from disadvantaged and marginalised households.[^276] Discussion of Māori education does not include sex-disaggregated data,[^277] obscuring the disparity for Māori boys. [11](#tab:highest_qual_215){reference-type="ref+Label" reference="tab:highest_qual_215"} shows the disparity for boys in school leavers highest qualifications in 2015.
+205. While the report does include sex-disaggregated data for educational attainment showing a disparity affecting boys, this is limited to children from disadvantaged and marginalised households.[^276] Discussion of Māori education does not include sex-disaggregated data,[^277] obscuring the disparity for Māori boys. Table [11](#tab:highest_qual_215) shows the disparity for boys in school leavers highest qualifications in 2015.
 
      ::: {#tab:highest_qual_215}
                               Female   Male
@@ -1242,8 +1203,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 ## Current monitoring 
 
-207. []
-     The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
+207.    The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
 
 208. The monitoring website allows sorting recommendations by various categories such as "Affected persons" [^282] and "Human rights issues".[^283] Examples of affected persons include: children and young people; Māori; persons deprived of their liberty; persons with disabilities; and women and girls. Examples of human rights issues include: equality and non-discrimination; human rights and criminal justice; indigenous rights and rights of ethnic minorities; right to a remedy; rights of persons with disabilities; and rights of women and girls.
 
@@ -1271,19 +1231,19 @@ Contact: `iain.m.fergusson@gmail.com`
 
 214. Various United Nations bodies have identified several purposes of reporting:
 
-     -   To review legislation and policy to ensure conformity with human rights obligations;[^291]
+   -   To review legislation and policy to ensure conformity with human rights obligations;[^291]
 
-     -   To monitor, diagnose, and understand the existing human rights situation, including by identifying disadvantaged groups;[^292]
+   -   To monitor, diagnose, and understand the existing human rights situation, including by identifying disadvantaged groups;[^292]
 
-     -   To use gathered information for informed and principled policy decisions that address human rights issues;[^293]
+   -   To use gathered information for informed and principled policy decisions that address human rights issues;[^293]
 
-     -   To allow public scrutiny and constructive engagement with civil society;[^294]
+   -   To allow public scrutiny and constructive engagement with civil society;[^294]
 
-     -   To evaluate progress in addressing human rights issues;[^295]
+   -   To evaluate progress in addressing human rights issues;[^295]
 
-     -   To understand factors and difficulties in implementing human rights obligations;[^296]
+   -   To understand factors and difficulties in implementing human rights obligations;[^296]
 
-     -   To facilitate international co-operation.[^297]
+   -   To facilitate international co-operation.[^297]
 
 215. Thus, the purpose of reporting is to provide human rights benefits to right-holders. If men's human rights issues are omitted from the monitoring and reporting process, they are denied these benefits.
 
@@ -1293,7 +1253,7 @@ Contact: `iain.m.fergusson@gmail.com`
 
 ### Leads to improvement in human rights
 
-217. The monitoring and reporting process has led to changes in the realisation of human rights. [12](#tab:changes_from_reporting){reference-type="ref+Label" reference="tab:changes_from_reporting"} lists some of the changes resulting from engagement with the Human Rights Committee. Indeed, the Ministry emphasises that the monitoring and reporting process should lead to substantive changes: "Implementation is just as important as the reporting and examination steps of the cycle. This is the step where we consider and implement recommendations and make substantive changes that impact the human rights of New Zealanders."[^300]
+217. The monitoring and reporting process has led to changes in the realisation of human rights. Table [12](#tab:changes_from_reporting) lists some of the changes resulting from engagement with the Human Rights Committee. Indeed, the Ministry emphasises that the monitoring and reporting process should lead to substantive changes: "Implementation is just as important as the reporting and examination steps of the cycle. This is the step where we consider and implement recommendations and make substantive changes that impact the human rights of New Zealanders."[^300]
 
      ::: {#tab:changes_from_reporting}
        Report              Paragraph  
@@ -1316,8 +1276,8 @@ Contact: `iain.m.fergusson@gmail.com`
        5th ICCPR report       31      Responded to the Committee's concerns about Security Council resolution 1373
                               259     The New Zealand Defence Force has conducted a comprehensive review of the military justice system to ensure that it complied with Article 14.
 
-       : Changes resulting from the reporting process.
-     :::
+
+
 
 ### Deepens our understanding of the human rights situation & our obligations
 
@@ -1354,10 +1314,8 @@ Contact: `iain.m.fergusson@gmail.com`
 
 229. Furthermore, men and boys are denied the normative benefits of the monitoring and reporting process when their issues are omitted. Contrary to the Ministry's goal,[^311] the omission means that public servants do not understand, and consequently have not internalised, their human rights obligations to men and boys because it is not part of their organisational culture. Policy-makers are more likely to address men's human rights issues when they are able to recognise them. This lack of recognition is demonstrated by an excerpt from a 2019 cabinet paper on abuse in state care. Although men are the majority of victims, the "gender implications statement" from the paper focuses on women. The paper's authors are unaware of New Zealand's human rights obligations to men and boys, yet they refer to our human rights obligations to women.
 
-     > ::: center
-     >
+
      > ------------------------------------------------------------------------
-     > :::
      >
      > **Gender implications**
      >
@@ -1367,10 +1325,8 @@ Contact: `iain.m.fergusson@gmail.com`
      >
      > 89. The reasons for the under-representation of women in the survivor community is not known, but this is one of the issues that will be examined as part of the research and analysis that will be done to build a detailed narrative picture of what happened in each sector.[^312]
      >
-     > ::: center
-     >
      > ------------------------------------------------------------------------
-     > :::
+
 
 230. Had the Ministry monitored and reported on men's human rights since 1982, it would have supported a deeper understanding of these issues and established a normative expectation that men's rights are an important consideration for public servants.
 
