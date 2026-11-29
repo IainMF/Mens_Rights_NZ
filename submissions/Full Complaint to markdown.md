@@ -808,7 +808,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 |† Abridged life table, 1986-88 (provisional).
 |\+ Figures unavailable.
 
-     #### Table 8: Deaths From Leading External Causes by Sex, 1985
+#### Table 8: Deaths From Leading External Causes by Sex, 1985
 
 |                                        |Male   |Female|Relative risk for males|
 | ---------------------------------------|  ----:| ----:| ---------------------:|
