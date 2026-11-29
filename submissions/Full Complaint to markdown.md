@@ -1,8 +1,8 @@
----
+–-
 title: Complaint regarding New Zealand Ministry of Justice reporting to UN Treaty Bodies
-description: My complaint that the New Zealand Ministry of Justice discriminated against men and boys by failing to report their human rights issues under the ICCPR and ICECSR. This resulted in significant disadvantages such as delaying boys legal protection from female perpetrated until 2005.
+description: My complaint that the New Zealand Ministry of Justice discriminated against men and boys by failing to report their human rights issues under the ICCPR and ICECSR. This resulted in significant disadvantages for them, such as delaying boys legal protection from female perpetrated until 2005.
 date: 2026-11-25
----
+–-
 # Complaint regarding New Zealand Ministry of Justice reporting to UN Treaty Bodies
 
 # Introduction
@@ -64,12 +64,12 @@ date: 2026-11-25
 19. The Ministry's assumptions are not unexpected. Academics describe the phenomenon as the gender disparity illusion.[^17] The illusion refers to a distorted perspective on sex-based inequalities, stemming from the gendered nature of men's issues being obscured or ignored. Specifically, the illusion is caused by 'male gender blindness' and the 'male gender empathy gap'. Male gender blindness occurs when men are uniquely or disproportionately affected, and their gender is not acknowledged. For example, an ungendered alternative to 'men', such as 'workers', is used. The male gender empathy gap is a reduced level of concern for male suffering, resulting in, for example, fewer media reports, less public discussion, and inadequate funding. For further research, see paragraphs 236 and 237.
 
 20. Third, even if sex- or gender-based inequalities primarily disadvantages women, there are still important and relevant inequalities affecting men and boys that should be reported. Issues for inclusion should be evaluated on their own merit, not based on protected characteristics or assumptions about historical disadvantage. Furthermore, women's gender-based disadvantages are counterbalanced by specific mechanisms to address them, such as CEDAW, whereas men rely on the ICCPR and ICESCR.
-# Bill of Rights Act s 19 -- freedom from discrimination
+# Bill of Rights Act s 19 – freedom from discrimination
 
 21. Section 19 of the Bill of Rights Act 1990 (BORA) affirms the right to be free from discrimination. In *Atkinson*, the Court of Appeal established a two-step process for determining whether there has been a breach of s 19:
 
     > \[T\]he first step in the analysis under s 19 is to ask whether there is differential treatment or effects as between persons or groups in analogous or comparable situations on the basis of a prohibited ground of discrimination.[^18] The second step is directed to whether that treatment has a discriminatory impact.[^19]
-# Step 1 -- Differential treatment on a prohibited ground
+# Step 1 – Differential treatment on a prohibited ground
 
 22. The first step in establishing discrimination is identifying differential treatment on a prohibited ground, in this case, sex. Establishing this does not, in itself, make the action unlawful; it is simply the first step to determine if an action was unlawful.[^20] Here, the Ministry has the same obligation to monitor and report on men's and women's human rights, but significant and relevant issues affecting men and boys were omitted from its reports, while issues affecting women and girls were included.
 ## General obligations to men and boys, and women and girls
@@ -232,7 +232,7 @@ date: 2026-11-25
 ### Importance of including men and boys in the initial report
 
 61. It was critical for the initial report to include issues affecting men and boys. This is because the Human Rights Committee bases its questions on the report, and then New Zealand's subsequent reports answer these questions. Omitting men and boys from the outset makes it harder for them to be included in the following reporting cycle.
-## 1st ICCPR report -- CCPR/C/10/Add. 6 -- 11 January 1982
+## 1st ICCPR report – CCPR/C/10/Add. 6 – 11 January 1982
 ### Background to the initial report
 
 62. In 1977, the General Assembly released guidelines for States' initial reports.[^80] In July 1981, the Human Rights Committee released General Comment No. 2 on reporting requirements. This Comment emphasises that reports should include "relevant facts which are likely to show the degree of the actual implementation and enjoyment of the rights recognized in the Covenant, the progress achieved and factors and difficulties in implementing the obligations under the Covenant."[^81] In 1981, the Human Rights Committee released General Comment No. 3 on States' obligations under Article 3. It highlighted that Article 3 "has been insufficiently dealt with" in State reports and suggested a review of laws that distinguish between men and women.[^82]
@@ -285,7 +285,7 @@ date: 2026-11-25
 79. Some laws imposed health and safety requirements on women, for example, by prohibiting women from doing dangerous work. This discriminated against women by restricting their employment opportunities, and against men by placing the burden of dangerous work on them. For example, the Factories Act 1946 prohibited women from melting, casting, or doing other work with lead. Additionally, the International Labour Organisation Underground Work (Women) Convention prohibited women from working underground in mines. Consequently, several laws enforced this prohibition, such as the Mining Act 1971, and the Quarries and Tunnels Act 1982. New Zealand denounced the convention on 23 June 1987.
 ### Right to life — Article 6
 
-80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975--77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
+80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
 
     <figure id="fig:life_expectancy_52-19">
     <p>Source: <a href="https://www.stats.govt.nz/topics/life-expectancy/" class="uri">https://www.stats.govt.nz/topics/life-expectancy/</a></p>
@@ -304,7 +304,7 @@ date: 2026-11-25
 
     ::: {#tab:external_deaths_1978}
                                                   Male   Female   m/f
-      ——————————————- —— ——-- —--
+      ——————————————- —— ——– —–
       Motor Vehicle Accidents                     481    207      2.3
       Accidental Drownings                        135    26       5.2
       Accidental Poisonings                       33     15       2.2
@@ -339,7 +339,7 @@ date: 2026-11-25
 
 86. Women's issues discussed in other parts of the report include a vocational training scheme for young women,[^107] the prohibition on sentencing pregnant women to death,[^108] the treatment of female prisoners,[^109] and the Matrimonial Property Act 1976, which "affirm\[ed\] the legal capacity of married women".[^110]
 
-## 2nd ICCPR report -- CCPR/C/37/Add.8 -- 22 June 1988
+## 2nd ICCPR report – CCPR/C/37/Add.8 – 22 June 1988
 
 ### Background to the second report
 
@@ -362,11 +362,11 @@ date: 2026-11-25
 92. Furthermore, the report omitted several other laws that discriminated against men. These omissions include the offences that impose more severe penalties on men (such as 'male-assaults-female' and 'infanticide') the additional restrictions on men who wished to adopt a child, and discrimination against men in social security law.
 ### Right to life — Article 6
 
-93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table [2](#tab:deaths_external_1985)). Data from 1971--1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure [4](#fig:suicide_rate_50-21)). Additionally, "\[d\]uring the years 1984--86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950--52 (See figure [1](#fig:life_expectancy_52-19)).
+93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table [2](#tab:deaths_external_1985)). Data from 1971–1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure [4](#fig:suicide_rate_50-21)). Additionally, "\[d\]uring the years 1984–86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950–52 (See figure [1](#fig:life_expectancy_52-19)).
 
     ::: {#tab:deaths_external_1985}
                                                   Male   Female   m/f
-      —————————————-- —— ——-- —--
+      —————————————– —— ——– —–
       Motor vehicle accidents                      516      231   2.2
       Accidental drownings                         115       18   6.4
       Accidental poisonings                         11        5   2.2
@@ -380,7 +380,7 @@ date: 2026-11-25
 
     Includes causes other than those shown in table.
 
-    Source: [New Zealand Official Year Book 1988--89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
+    Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
 ### Freedom from torture and ill-treatment — Article 7
 
 94. While Article 7 prohibits torture and ill-treatment, it does not define it. The gap is addressed by the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (UNCAT) which New Zealand signed in 1986. Non-therapeutic circumcision of boys meets this definition of torture, but is not mentioned in the report under Article 7.
@@ -401,7 +401,7 @@ date: 2026-11-25
 
 100. Later, the report describes changes in the management and treatment of female prisoners.[^128]
 
-## 3rd ICCPR report -- CCPR/C/64/Add.10 -- 30 May 1994
+## 3rd ICCPR report – CCPR/C/64/Add.10 – 30 May 1994
 
 ### Background
 
@@ -434,7 +434,7 @@ date: 2026-11-25
      ::: {#tab:1989_sex_crimes1}
        ————————————————————————————————————————————-
        **Crimes Act 1961**                                                 **Crimes Bill 1989 (proposed)**
-       ——————————————————————- —————————————————————--
+       ——————————————————————- —————————————————————–
        131\. Sexual intercourse with girl under care or protection         143\. Sexual intercourse with person living as member of family
 
        132\. Sexual intercourse with girl under 12                         
@@ -505,7 +505,7 @@ date: 2026-11-25
 
 113. Both UNCAT and the Crimes of Torture Act 1989 define the four elements of torture: intention, purpose, pain and suffering, and consent or acquiescence of State officials. Non-therapeutic circumcision of boys meets the criteria for torture because it is intentionally inflicted (i.e. not by accident or negligence); the purpose is discriminatory because it is done to boys *because they are boys*; it causes severe pain or suffering; and it is carried out with the acquiescence of government officials. That is, the government regulates the doctors that perform circumcision, and there is no law prohibiting non-therapeutic circumcision.
 
-114. Even if, for the sake of argument, non-therapeutic circumcision does not meet the criteria for torture, it certainly meets the criteria for "other cruel, inhuman or degrading treatment or punishment" (ill-treatment). Ill-treatment described in the report includes corporal punishment in schools, parents disciplining their children, and the Children's Commissioner's report *Re Strip Search at Hastings Boys High School \[1990--92\]*, which found the treatment failed to meet the standards of the Bill of Rights Act 1990.[^139] Non-therapeutic circumcision, which irreversibly amputates part of a boy's penis when he cannot consent, is fundamentally more severe than these examples of ill-treatment.
+114. Even if, for the sake of argument, non-therapeutic circumcision does not meet the criteria for torture, it certainly meets the criteria for "other cruel, inhuman or degrading treatment or punishment" (ill-treatment). Ill-treatment described in the report includes corporal punishment in schools, parents disciplining their children, and the Children's Commissioner's report *Re Strip Search at Hastings Boys High School \[1990–92\]*, which found the treatment failed to meet the standards of the Bill of Rights Act 1990.[^139] Non-therapeutic circumcision, which irreversibly amputates part of a boy's penis when he cannot consent, is fundamentally more severe than these examples of ill-treatment.
 
 115. The Human Rights Committee emphasises that Article 7 protects children in particular[^140] and that "every possible economic and social measure should be taken ...to prevent \[children\] from being subjected to acts of violence and cruel and inhuman treatment".[^141] Furthermore, the Committee states that New Zealand's reports should "provide detailed information on safeguards for the special protection of particularly vulnerable persons"[^142]—such as infant boys— and that they should "indicate how their legal system effectively guarantees the immediate termination of all the acts prohibited by article 7".
 
@@ -513,7 +513,7 @@ date: 2026-11-25
 
 ### Right to life — Article 6
 
-117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure [4](#fig:suicide_rate_50-21)). Alarmingly, the suicide rate among young men (aged 15--24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15--24 year-olds, the number of male suicides was 6.9 times that of females (see figure [5](#fig:youth_suicide_83-03)). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure [3](#fig:assault_50-21)).
+117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure [4](#fig:suicide_rate_50-21)). Alarmingly, the suicide rate among young men (aged 15–24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15–24 year-olds, the number of male suicides was 6.9 times that of females (see figure [5](#fig:youth_suicide_83-03)). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure [3](#fig:assault_50-21)).
 
      <figure id="fig:suicide_rate_50-21">
 
@@ -527,7 +527,7 @@ date: 2026-11-25
 
 118. Life expectancy is included in the report, but men's shorter life expectancy compared to women is not identified as an unequal enjoyment of rights:
 
-     > \[f\]or the population as a whole, life expectancy at birth is 72.9 years for men and 78.7 years for women (1990--1992 figures). For the non--Maori population, life expectancy at birth was 73.4 years for males and 79.2 years for females, while for Maori it was 68 and 72.9 years respectively.[^144]
+     > \[f\]or the population as a whole, life expectancy at birth is 72.9 years for men and 78.7 years for women (1990–1992 figures). For the non–Maori population, life expectancy at birth was 73.4 years for males and 79.2 years for females, while for Maori it was 68 and 72.9 years respectively.[^144]
 
 ### Article 3 — equal rights between men and women
 
@@ -537,7 +537,7 @@ date: 2026-11-25
 
 120. The report includes "\[m\]ajor legislative changes since 1988 with a significance for women".[^146] That is, the Employment Contracts Act 1991, the Child Support Act 1991, the Films, Videos, and Publications Classification Act 1993 and the Human Rights Act 1993. It also includes a discussion of female prisoners[^147] and notes that 1993 "marks the 100th anniversary of New Zealand women gaining the right to vote."[^148]
 
-## 4th ICCPR report -- CCPR/C/NZL/2001/4 -- 7 March 2001
+## 4th ICCPR report – CCPR/C/NZL/2001/4 – 7 March 2001
 
 ### Background
 
@@ -571,14 +571,14 @@ date: 2026-11-25
 
 125. General Comment 28 specifies that discrimination in social security laws and laws that impose more severe penalties on basis of sex violate Article 26. It recommended that States should review their legislation in order to eliminate discrimination.[^154]
 
-126. The Ministry's report discusses the Human Rights Commission's *Consistency 2000* project. The project assessed the "legislation, regulations, and policy and practices administered by six government departments"[^155] to determine if there was "conflict with Part II \[of the Human Rights Act\], or the spirit and intention of the Act".[^156] The Ministry's report notes that "the Human Rights Commission identified some areas (for example, same--sex relationships, age of responsibility, retirement, family and dependants, language) which should be addressed systematically to avoid discrimination in that area."[^157] Crucially, the *Consistency 2000* project identified several instances of discrimination against men (see table [4](#tab:c2000_discrimiantion)) that were not mentioned in the report. While the Ministry's report references the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987, it fails to mention they discriminate against men.[^158]
+126. The Ministry's report discusses the Human Rights Commission's *Consistency 2000* project. The project assessed the "legislation, regulations, and policy and practices administered by six government departments"[^155] to determine if there was "conflict with Part II \[of the Human Rights Act\], or the spirit and intention of the Act".[^156] The Ministry's report notes that "the Human Rights Commission identified some areas (for example, same–sex relationships, age of responsibility, retirement, family and dependants, language) which should be addressed systematically to avoid discrimination in that area."[^157] Crucially, the *Consistency 2000* project identified several instances of discrimination against men (see table [4](#tab:c2000_discrimiantion)) that were not mentioned in the report. While the Ministry's report references the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987, it fails to mention they discriminate against men.[^158]
 
 127. The report notes that some "important Amendment Acts have also addressed gaps or uncertainties in the criminal law protecting vulnerable members of society—notably in relation to female genital mutilation and the protection of children abroad."[^159] However, the report omits the gap in protection for boys from female-perpetrated sexual abuse.[^160]
 
      ::: {#tab:c2000_discrimiantion}
        ——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
        Equal Pay Act 1972                                  This Act measures female against male pay rates. It does not provide for the reverse ...this difference is a conflict \[with the HRA\] by omission.
-       ————————————————— ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————--
+       ————————————————— ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————–
        Parental Leave and Employment Protection Act 1987   The provision of 2 weeks of paternity leave for men is significantly less than the 14 weeks provided for women ...\[The\] Commission has submitted that the Bill be amended so that the primary caregiver is entitled to the longer leave period in his ...own right, without discrimination as to sex.
 
        Adoption Act 1955                                   The Commission's determination is that this provision constitutes sex discrimination because an unrelated male applicant wishing to adopt a female child is treated less favourably than a female applicant.
@@ -605,11 +605,11 @@ date: 2026-11-25
 
 ### Right to life — Article 6
 
-128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see [5](#tab:external_deaths_1996){reference-type="ref+label" reference="tab:external_deaths_1996"}). Data showed males had a shorter life expectancy than females: "According to the 1995--97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15--24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15--24 years) \[rate\] increased throughout the late 1980s to a peak in 1991--1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25--34 age group, and 6.8 male suicides for every female suicide in the 55--64 age group (see [6](#fig:Suicide_1996){reference-type="ref+label" reference="fig:Suicide_1996"}).
+128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see [5](#tab:external_deaths_1996){reference-type="ref+label" reference="tab:external_deaths_1996"}). Data showed males had a shorter life expectancy than females: "According to the 1995–97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15–24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25–34 age group, and 6.8 male suicides for every female suicide in the 55–64 age group (see [6](#fig:Suicide_1996){reference-type="ref+label" reference="fig:Suicide_1996"}).
 
      ::: {#tab:external_deaths_1996}
                                              Male   Female    m/f
-       ———————————-- —— ——-- ——
+       ———————————– —— ——– ——
        Motor vehicle accidents                381      156   2.44
        Accidental drownings                    40       20   2.00
        Accidental poisonings                   16       10   1.60
@@ -679,7 +679,7 @@ date: 2026-11-25
 
 134. The section on Article 3 covers several topics: the representation of women in parliament, legislation to protect women from discrimination, including the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987 and judicial decisions relating to discrimination and sexual harassment against women. It also includes the gender pay gap, equal employment opportunities for women, non-legislative initiatives to support women in the workforce, and women's experience and treatment in the justice system.
 
-## 5th ICCPR report -- CCPR/C/NZL/5 -- 24 December 2007
+## 5th ICCPR report – CCPR/C/NZL/5 – 24 December 2007
 
 135. This report covers the period from January 1997 to December 2007 and was submitted in December 2007.
 
@@ -697,7 +697,7 @@ date: 2026-11-25
 
 140. This significant improvement in the equal rights of men and boys was omitted from the fifth report despite the Justice Minister highlighted its importance and the Human Rights Committee asked about measures to prevent child abuse.[^179] It is absent from the section on equality under the law or the section on children's rights.[^180] The omission is particularly striking because the section on children's rights does include another modification to the Crimes Act 1961 — a provision that prohibits parents' use of unreasonable force when disciplining their children.[^181]
 
-141. The report covers discrimination against various groups in a table covering 2000--2006. Data for men were only included in 2006. 30% of respondents think men face a great deal or some discrimination, compared to 38% for women.[^182]
+141. The report covers discrimination against various groups in a table covering 2000–2006. Data for men were only included in 2006. 30% of respondents think men face a great deal or some discrimination, compared to 38% for women.[^182]
 
 142. There was no mention of laws that discriminate against men, as discussed above in paragraph 124.
 
@@ -720,7 +720,7 @@ date: 2026-11-25
 
 ### Equal rights between men and women — Article 3
 
-145. The report covers Article 3 of the ICCPR (equal rights between men and women) in paragraphs 89--130. The majority of the content focuses on women's rights covering topics such as the Action Plan for New Zealand Women, women in leadership, legislative and non-legislative measures to ensure Equal Employment Opportunities for women, parental leave, the gender pay gap, women in Parliament and the Judiciary, and reservations to CEDAW. The report only obliquely mentions men's educational outcomes and paternity leave, and only within the context of women's rights:
+145. The report covers Article 3 of the ICCPR (equal rights between men and women) in paragraphs 89–130. The majority of the content focuses on women's rights covering topics such as the Action Plan for New Zealand Women, women in leadership, legislative and non-legislative measures to ensure Equal Employment Opportunities for women, parental leave, the gender pay gap, women in Parliament and the Judiciary, and reservations to CEDAW. The report only obliquely mentions men's educational outcomes and paternity leave, and only within the context of women's rights:
 
      > Generally, women achieve better outcomes than men in education, including university undergraduate qualifications. Paid parental leave ...help\[s\] women and their partners to balance participation in the paid workforce with family commitments. Indicators also show a steady improvement in women's life expectancy. However, gender and ethnic analysis shows that inequalities still exist between men and women, and between different groups of women, across a wide range of indicators.[^187]
 
@@ -732,7 +732,7 @@ date: 2026-11-25
 
      > Truncating the data at the equality benchmarks for each variable translates to assigning the same score to a country that has reached parity between women and men and one where women have surpassed men.[^190]
 
-## 6th ICCPR report -- CCPR/C/NZL/6 -- 8 May 2015
+## 6th ICCPR report – CCPR/C/NZL/6 – 8 May 2015
 
 148. The report covered the period from January 2008 to March 2015 and was prepared in accordance with the guidelines, CCPR/C/66/GUI/Rev.2. Notably, the guidelines say all reports should address "\[t\]he situation regarding the equal enjoyment of Covenant rights by men and women".
 
@@ -751,13 +751,13 @@ date: 2026-11-25
 
 152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see table [4](#tab:c2000_discrimiantion)). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
 
-153. As previously discussed, the male--assaults--female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male--assaults--female after its review of offences against the person.[^194] The Law Commission raised several issues with male--assaults--female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male--assaults--female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."[^194]
+153. As previously discussed, the male–assaults–female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male–assaults–female after its review of offences against the person.[^194] The Law Commission raised several issues with male–assaults–female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male–assaults–female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."[^194]
 
 154. Several of the Ministry's reports[^195] and supplemental information submitted to the United Nations provide statistics for *male-assaults-female*. The Ministry's reporting of these statistics shows that it was not ignorant of this discriminatory law; rather, it failed to identify it as a violation of men's right to equality under the law.
 
-155. Additionally, the Criminal Investigations (Bodily Samples) Amendment Act 2009 added male--assaults--female to the offences permitting Police to take bodily samples to aid in their investigations (for example, a DNA sample to determine whether a suspect is relevant to the investigation). The gender--neutral equivalent, "common assault", is not included in the Act. This is another way a man charged with male--assaults--female is treated less favourably than a woman in the same situation.
+155. Additionally, the Criminal Investigations (Bodily Samples) Amendment Act 2009 added male–assaults–female to the offences permitting Police to take bodily samples to aid in their investigations (for example, a DNA sample to determine whether a suspect is relevant to the investigation). The gender–neutral equivalent, "common assault", is not included in the Act. This is another way a man charged with male–assaults–female is treated less favourably than a woman in the same situation.
 
-156. The report omitted the recommendations from the Law Commission and the law change. While the report does mention male--assaults--female, it is as a proxy measure for domestic violence.[^196] and it fails identify the law as discrimination against men.
+156. The report omitted the recommendations from the Law Commission and the law change. While the report does mention male–assaults–female, it is as a proxy measure for domestic violence.[^196] and it fails identify the law as discrimination against men.
 
 157. Other laws that discriminate against men were omitted from the report. For example, infanticide, adoption law, and prohibiting female genital mutilation, but not male genital mutilation (non-therapeutic circumcision).
 
@@ -773,21 +773,21 @@ date: 2026-11-25
 
 ### Over-representation in prison
 
-160. Paragraphs 207--217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).
+160. Paragraphs 207–217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).
 
      ::: {#tab:prison_2013}
-       ——————————-- ———- ——- ———- ——-
+       ——————————– ———- ——- ———- ——-
                                            Male              Female   
                                          European   Māori   European   Māori
        Percent of sentenced prisoners      33%       58%       3%       6%
        Percent of general population       36%       7%       38%       8%
        Over-representation                0.93x     8.04x    0.08x     0.82x
-       ——————————-- ———- ——- ———- ——-
+       ——————————– ———- ——- ———- ——-
 
        : Prison over-representation, 2013
      :::
 
-     Source: Stats NZ -- Annual Sentenced Prisoner Population & Census 2013
+     Source: Stats NZ – Annual Sentenced Prisoner Population & Census 2013
 
      Figures indicative only
 
@@ -817,7 +817,7 @@ date: 2026-11-25
 
      7.  To facilitate the exchange of information concerning Covenant rights between States.
 
-## 1st ICESCR Report -- E/1990/5/Add.5 -- 9 October 1990
+## 1st ICESCR Report – E/1990/5/Add.5 – 9 October 1990
 
 163. New Zealand's first ICESCR report states that New Zealand "is committed to ensuring the equal right of women and men to the enjoyment of the rights set out in the Covenant, (art. 3)", and reporting guidelines[^202] require the report "to give full attention to ...\[m\]easures taken, difficulties encountered and progress achieved, under article 3, as regards ensuring the equal right of men and women to the enjoyment of the rights set forth in articles \[6-15\]".[^203] Despite the Ministry's stated commitment and the reporting requirement, a number of significant inequalities affecting men and boys were omitted or obscured from the report.
 
@@ -835,7 +835,7 @@ date: 2026-11-25
 
      ::: {#tab:ICESCR90_7}
        Life expectancy (years)                                                           
-       ————————- ——————- ——- ——-- —————— ——--
+       ————————- ——————- ——- ——– —————— ——–
                                                        Māori            Total population 
        Period                     Exact age (years)     Male   Female               Male   Female
        1975-77                            0            63.35                       69.01    75.45
@@ -862,7 +862,7 @@ date: 2026-11-25
 
      ::: {#tab:deaths-1985}
                                                    Male   Female  Relative risk for males
-       —————————————-- —— ——-- ————————-
+       —————————————– —— ——– ————————-
        Motor vehicle accidents                      516      231            2.2
        Accidental drownings                         115       18            6.4
        Accidental poisonings                         11        5            2.2
@@ -912,7 +912,7 @@ date: 2026-11-25
 
 173. The issues for women discussed in the report include unpaid work, employment and unemployment, equal pay, discrimination, maternity and maternity leave, domestic violence, cervical cancer, education, etc. There are separate sections on women's housing needs and women's health. The report clearly highlights the inequalities faced by women.[^219]
 
-## 2nd ICESCR Report -- E/1990/6/Add.33 -- 30 September 2001 
+## 2nd ICESCR Report – E/1990/6/Add.33 – 30 September 2001 
 
 ### Background
 
@@ -928,19 +928,19 @@ date: 2026-11-25
 
 ### Issues affecting men and boys
 
-175. Although the report claims relevant information about Article 3 (equal rights between men and women) is included throughout,[^221] information on men's inequalities is absent from the report.  For example, men's over-representation in suicide deaths is omitted from the section on mental health and youth suicide.[^222]  Significantly, "\[t\]he youth (15--24 years) \[rate\] increased throughout the late 1980s to a peak in 1991--1993 of 6.6 male deaths for every female death".[^223]   Furthermore, gaps in legislation protecting boys from sexual assault are not mentioned in the sections on child abuse or protecting children.  In 2001, male victims of female-perpetrated sexual abuse were denied ACC compensation[^224] for "\[m\]ental injury arising from sexual assault or abuse". This fact is omitted from the section describing ACC.[^225]   Additionally, men's over-representation in industrial injuries and deaths is not mentioned in the section on occupational health and safety.[^226]
+175. Although the report claims relevant information about Article 3 (equal rights between men and women) is included throughout,[^221] information on men's inequalities is absent from the report.  For example, men's over-representation in suicide deaths is omitted from the section on mental health and youth suicide.[^222]  Significantly, "\[t\]he youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death".[^223]   Furthermore, gaps in legislation protecting boys from sexual assault are not mentioned in the sections on child abuse or protecting children.  In 2001, male victims of female-perpetrated sexual abuse were denied ACC compensation[^224] for "\[m\]ental injury arising from sexual assault or abuse". This fact is omitted from the section describing ACC.[^225]   Additionally, men's over-representation in industrial injuries and deaths is not mentioned in the section on occupational health and safety.[^226]
 
 176. In 1998, the Human Rights Commission identified several social security laws that discriminated against men (see table 4), however, this is not mentioned either in the report's section on social security[^227] or in the section discussing groups being denied social security.[^228] While the report mentions widows' benefits[^229] and the Domestic Purposes Benefit for a 'woman alone', it fails to identify this as discrimination against men.[^230]
 
 177. Additionally, men's shorter life expectancy of 5.3 years is downplayed, while the 6 years gap between Māori and non-Māori is highlighted:
 
-     > Life expectancy for the years 1995--97 was 74.3 years for males and 79.6 years for females. Māori life expectancy, however, is approximately six years less for both males and females, although this differential has decreased considerably over the last 40 years.[^231]
+     > Life expectancy for the years 1995–97 was 74.3 years for males and 79.6 years for females. Māori life expectancy, however, is approximately six years less for both males and females, although this differential has decreased considerably over the last 40 years.[^231]
 
 178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see table [9](#tab:deaths-1996)).
 
      ::: {#tab:deaths-1996}
                                              Male   Female  Relative risk for males
-       ———————————-- —— ——-- ————————-
+       ———————————– —— ——– ————————-
        Motor vehicle accidents                381      156            2.4
        Accidental drownings                    40       20            2.0
        Accidental poisonings                   16       10            1.6
@@ -965,7 +965,7 @@ date: 2026-11-25
 
      > Statistics, published during the reporting period, show that girls are more likely now than in the past to remain in school to senior levels. They tend to leave school more highly qualified than their male counterparts. More women are participating in post-compulsory education and training, and the number of women enrolling at universities is now higher than that of men. But this success is undermined by girls' continuing predominance in traditional subjects and lesser involvement in graduate studies.[^234]
 
-180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. Figure [7](#fig:edu_87-97) shows the trend from 1987--1997.  The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
+180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. Figure [7](#fig:edu_87-97) shows the trend from 1987–1997.  The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
 
      > During the end of the reporting period 34 per cent of students left school without upper secondary qualifications (that is, less than a Sixth Form Certificate). These young people are subsequently disadvantaged in the labour market. Low educational achievement has an impact on the health of the society and economy.[^235]
 
@@ -985,7 +985,7 @@ date: 2026-11-25
 
 183. The report includes several women's issues. Example include the representation of women in Parliament, reservations to CEDAW, unemployment and underemployment, equal pay, equal employment opportunities, maternity protection and leave, women's housing, and smoking. The report also contains sections on women's health and education. Furthermore, there are several instances where the report highlights the inequalities faced by women.[^240]
 
-## 3rd ICESCR report -- E/C.12/NZL/3 -- submitted 28 April 2009 
+## 3rd ICESCR report – E/C.12/NZL/3 – submitted 28 April 2009 
 
 ### Background
 
@@ -999,7 +999,7 @@ date: 2026-11-25
 
   -   Provide sex-disaggregated data on educational outcomes and the measures taken to ensure everyone can enjoy the right to education.
 
-185. In 2000, the Committee on Economic, Social and Cultural Rights released General Comment 14 on the right to the highest attainable standard of health. The Comment was written to "\[assist\] States parties' implementation of the Covenant and the fulfilment of their reporting obligations".[^242] Paragraphs 18--20 emphasise New Zealand's obligations for equality and non-discrimination in health-related matters for women and men. Paragraph 20 highlights the importance of identifying and remedying health inequalities between women and men:
+185. In 2000, the Committee on Economic, Social and Cultural Rights released General Comment 14 on the right to the highest attainable standard of health. The Comment was written to "\[assist\] States parties' implementation of the Covenant and the fulfilment of their reporting obligations".[^242] Paragraphs 18–20 emphasise New Zealand's obligations for equality and non-discrimination in health-related matters for women and men. Paragraph 20 highlights the importance of identifying and remedying health inequalities between women and men:
 
    ————————————————————————
   > **Gender perspective**
@@ -1039,7 +1039,7 @@ date: 2026-11-25
        : Independent Life Expectancy, 2006
      :::
 
-     Source: Ministry of Health and Statistics New Zealand (2009). Longer life, better health? Trends in health expectancy in New Zealand 1996--2006. Wellington: Statistics New Zealand
+     Source: Ministry of Health and Statistics New Zealand (2009). Longer life, better health? Trends in health expectancy in New Zealand 1996–2006. Wellington: Statistics New Zealand
 
 189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure [10](#fig:combined_all_cause) combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
 
@@ -1099,12 +1099,12 @@ date: 2026-11-25
 
 200. The report covers a range of women's issues, including: the proportion of women in Parliament, employment and unemployment, the representation of women at the top levels of employment, pay equity, equal employment opportunities, family and sexual violence, maternity leave, women's housing, women's health, and education.[^267] Additionally, the report states that it should be read in conjunction with the sixth periodic report to CEDAW.[^268]
 
-## 4th ICESCR report -- E/C.12/NZL/4 -- submitted 17 August 2017
+## 4th ICESCR report – E/C.12/NZL/4 – submitted 17 August 2017
 
 201. The Ministry's fourth ICESCR report used the simplified reporting procedure. It covers the period from January 2011 to May 2017.
 
 202. The List of Issues for the fourth ICESCR report requested information about obstacles to gender equality:
-	   > ———————————————————————--
+	   > ———————————————————————–
 	   > **Article 3 — Equal rights of men and women**
 	   >
 	   > Please indicate whether the implementation of the Gender Equality Declaration has helped to accelerate women's access to decision-making positions in the public and private sectors. Please provide an assessment of the remaining obstacles to the achievement of gender equality.[^269]
@@ -1187,7 +1187,7 @@ date: 2026-11-25
 
      ::: {#tab:highest_qual_215}
                               Female   Male
-       ——————— ——-- ——
+       ——————— ——– ——
        University Entrance     48%     35%
        NCEA 3+                 61%     46%
        NCEA 2+                 83%     77%
@@ -1211,7 +1211,7 @@ date: 2026-11-25
 
      > ...integrate a **gender perspective in their work**. This means that they look at both gender-specific recommendations from human rights mechanisms, and at the different impact of human rights issues on women, men, girls, boys and others.[^284].
 
-# Step 2 -- Discriminatory impact - material disadvantage
+# Step 2 – Discriminatory impact - material disadvantage
 
 210. *Atkinson* established that a material (i.e. non-trivial) disadvantage is required to determine whether there has been discrimination.
 
@@ -1257,17 +1257,17 @@ date: 2026-11-25
 
      ::: {#tab:changes_from_reporting}
        Report              Paragraph  
-       —————— ———-- ———————————————————————————————————————————————--
+       —————— ———– ———————————————————————————————————————————————–
        2nd ICCPR report       24      Repeal of the Public Safety Conservation Act 1932, after concerns raised by the Committee about emergency powers
                               33      Review of legislation to enable ratification of UNCAT
                               34      Establishment of police complaints authority after concerns raised about police use of force.
-                            38--39    Concerns raised about compulsory mental health treatment are likely to be addressed by the Mental Health Bill
+                            38–39    Concerns raised about compulsory mental health treatment are likely to be addressed by the Mental Health Bill
                               43      Appointment of the Penal System Review Committee following initial reports of the Penal Institutions Act 1954
        3rd ICCPR report       28      New Zealand Law Commission has undertaken a review Terrorism (Emergency Powers) Act 1987
                               31      Answer to the Committee's question confirming death penalty has been abolished.
                               37      Crimes of Torture Act 1989 brings NZ law into conformity with UNCAT
                               49      Concerns raised by the Committee were addressed by the Mental Health (Compulsory Assessment and Treatment) Act 1992
-       4th ICCPR Report     24--26    Addressed the Committee's concerns about BORA not having superior status in law.
+       4th ICCPR Report     24–26    Addressed the Committee's concerns about BORA not having superior status in law.
                               53      The report took into consideration the Committee's comments.
                               54      Acknowledged that the Committee's concerns about a number of issues would be addressed in the report
                               185     Concerns raised by the Committee about religious hatred were investigated
@@ -1393,7 +1393,7 @@ date: 2026-11-25
 
 ### Male Assaults Female
 
-243. Second, section 194 of the [Crimes Act 1961](https://www.legislation.govt.nz/act/public/1961/0043/latest/DLM327382.html) includes *male-assaults-female* which is a sex-specific equivalent of 'common assault'. *Male-assaults-female* has a two-year maximum sentence compared to one-year for common assault. From 2008--2015, 28,260 men were charged and 19,392 men were convicted of *male-assaults-female*.[^349] The Human Rights Commission has previously stated: "The law should reflect the seriousness of the assault and not the gender of the victim and perpetrator."[^350]
+243. Second, section 194 of the [Crimes Act 1961](https://www.legislation.govt.nz/act/public/1961/0043/latest/DLM327382.html) includes *male-assaults-female* which is a sex-specific equivalent of 'common assault'. *Male-assaults-female* has a two-year maximum sentence compared to one-year for common assault. From 2008–2015, 28,260 men were charged and 19,392 men were convicted of *male-assaults-female*.[^349] The Human Rights Commission has previously stated: "The law should reflect the seriousness of the assault and not the gender of the victim and perpetrator."[^350]
 
 244. In addition to harsher penalties, men charged with *male-assaults-female* do not qualify for the more lenient bail provisions granted to persons charged with common assault. A person charged with common assault has the right to be bailed (they must be released), but a man charged with *male-assaults-female* does not have that right. Also, the Criminal Investigations (Bodily Samples) Act 1995 authorises investigators to take bodily samples from people accused of *male-assaults-female* but not from people accused of common assault.
 
@@ -1475,7 +1475,7 @@ date: 2026-11-25
      >
      > 3.  It may also be necessary to recognise the court's forensic limits in a judicial review proceeding in which there has been no cross-examination of deponents.
 
-268. Thus, courts should give some leeway to a decision-maker if the rights involved were carefully considered before making the decision; however, this only applies if a decision was, in fact, made. If, for example, the Ministry was ignorant of the issues, it could not have made a decision to include or exclude them. In *Make It 16* the Attorney--General was required to show the reason the voting age should be set at 18, but he did not. As there was no reasoning supporting the conclusion that the age should be 18, the limit could not be justified under s 5.[^369] In *CPAG* the Court of Appeal states that "the presence or absence of a good process prior to implementation is always relevant. Its absence will be significant, for example, in considering the leeway to be afforded a particular choice."[^370] Furthermore, in *Atkinson* the Court of Appeal notes that deference to a decision-maker is difficult when a policy is unclear.[^371]
+268. Thus, courts should give some leeway to a decision-maker if the rights involved were carefully considered before making the decision; however, this only applies if a decision was, in fact, made. If, for example, the Ministry was ignorant of the issues, it could not have made a decision to include or exclude them. In *Make It 16* the Attorney–General was required to show the reason the voting age should be set at 18, but he did not. As there was no reasoning supporting the conclusion that the age should be 18, the limit could not be justified under s 5.[^369] In *CPAG* the Court of Appeal states that "the presence or absence of a good process prior to implementation is always relevant. Its absence will be significant, for example, in considering the leeway to be afforded a particular choice."[^370] Furthermore, in *Atkinson* the Court of Appeal notes that deference to a decision-maker is difficult when a policy is unclear.[^371]
 
 269. In the present case, for the Ministry to receive deference, it must demonstrate that the omission of men's human rights issues was a rational choice, not the result of other factors such as ignorance or negligence. Specifically, the Ministry must show it followed a "good process" at the time of writing reports and that:
 
@@ -1596,7 +1596,7 @@ date: 2026-11-25
 
 294. If men face important human rights issues, then omitting men's issues is not rationally connected to the goal of focusing on important human rights issues.
 
-## Not more than reasonably necessary -- minimal impairment
+## Not more than reasonably necessary – minimal impairment
 
 295. Next, the Ministry must demonstrate that it did not limit men's right to be free from discrimination more than reasonably necessary to achieve its goal.
 
@@ -1737,7 +1737,7 @@ date: 2026-11-25
 
   
 | Short name                 | Full name                                                                            |
-|—————————-|————————————————————————————--|
+|—————————-|————————————————————————————–|
 | CPAG                       | Child Poverty Action Group Inc (CPAG) v The Attorney-General [2013] NZCA 402         |
 | Adoption Action            | Adoption Action Inc v Attorney-General [2016] NZHRRT 9                               |
 | Atkinson                   | Ministry Of Health v Atkinson & Ors [2012] NZCA 184                                  |
@@ -1767,9 +1767,9 @@ date: 2026-11-25
 
 [^7]: Further discussion of the Ministry's obligations to men and boys starts at paragraph 33 above.
 
-[^8]: ICCPR General Comment 28, at 3 -- *Emphasis added*.
+[^8]: ICCPR General Comment 28, at 3 – *Emphasis added*.
 
-[^9]: Ministry of Justice, International Human Rights Guidelines -- Part 2: Drafting a Human Rights Report, at 12.
+[^9]: Ministry of Justice, International Human Rights Guidelines – Part 2: Drafting a Human Rights Report, at 12.
 
 [^10]: CCPR/C/66/GUI at C.6
 
@@ -1787,7 +1787,7 @@ date: 2026-11-25
 
 [^17]: Siddiqi, Aman. *A Clinical Guide to Discussing Prejudice Against Men.* The Chicago School of Professional Psychology, 2022
 
-[^18]: For ease of reference we will refer only to differential treatment. -- Footnote from original.
+[^18]: For ease of reference we will refer only to differential treatment. – Footnote from original.
 
 [^19]: *Atkinson* at 55.
 
@@ -1813,7 +1813,7 @@ date: 2026-11-25
 
 [^30]: See Article 40 of the ICCPR and Article 17 of the ICESCR.
 
-[^31]: ICCPR General Comment 28, at 3 -- *Emphasis added*.
+[^31]: ICCPR General Comment 28, at 3 – *Emphasis added*.
 
 [^32]: ICESCR General Comment 3, at 2.
 
@@ -1823,7 +1823,7 @@ date: 2026-11-25
 
 [^35]: ICESCR General Comment 16, at 32 and 33.
 
-[^36]: [Reporting to the United Nations Human Rights Treaty Bodies Training Guide:Part I -- Manual](https://www.ohchr.org/sites/default/files/Documents/Publications/PTS20_HRTB_Training_Guide_PartI.pdf)
+[^36]: [Reporting to the United Nations Human Rights Treaty Bodies Training Guide:Part I – Manual](https://www.ohchr.org/sites/default/files/Documents/Publications/PTS20_HRTB_Training_Guide_PartI.pdf)
 
 [^37]: ICESCR General Comment 1, at 1.
 
@@ -1879,7 +1879,7 @@ date: 2026-11-25
 
 [^63]: ICCPR General Comment 17, at 5.
 
-[^64]: ICCPR General Comment 17, at 1 -- *Emphasis added*.
+[^64]: ICCPR General Comment 17, at 1 – *Emphasis added*.
 
 [^65]: ICESCR General Comment 2, at 11.
 
@@ -1897,7 +1897,7 @@ date: 2026-11-25
 
 [^72]: [*National Mechanisms for Reporting and Follow-up: a Practical Guide to Effective State Engagement With International Human Rights Mechanisms*](https://www.ohchr.org/en/publications/policy-and-methodological-publications/national-mechanisms-reporting-and-follow), United Nations, 2016, (text in brackets omitted).
 
-[^73]: *[Manual on Human Rights Monitoring (Revised edition)](https://www.ohchr.org/en/publications/policy-and-methodological-publications/manual-human-rights-monitoring-revised-edition)* -- United Nations 2011
+[^73]: *[Manual on Human Rights Monitoring (Revised edition)](https://www.ohchr.org/en/publications/policy-and-methodological-publications/manual-human-rights-monitoring-revised-edition)* – United Nations 2011
 
 [^74]: *Atkinson* at 60.
 
@@ -1911,7 +1911,7 @@ date: 2026-11-25
 
 [^79]: *CPAG* at 65; *Atkinson* at 117.
 
-[^80]: Supplement No. 44 (A/32/44) -- Annex IV.
+[^80]: Supplement No. 44 (A/32/44) – Annex IV.
 
 [^81]: ICCPR General Comment 2, at 3.
 
@@ -1945,7 +1945,7 @@ date: 2026-11-25
 
 [^96]: ICCPR General Comment 28. at 31.
 
-[^97]: New Zealand Response to the UN Questionnaire to Governments June 1984, as Annex J of New Zealand's 1st CEDAW report 3 March 1987, CEDAW/C/5/Add.41 -- *Emphasis added*.
+[^97]: New Zealand Response to the UN Questionnaire to Governments June 1984, as Annex J of New Zealand's 1st CEDAW report 3 March 1987, CEDAW/C/5/Add.41 – *Emphasis added*.
 
 [^98]: New Zealand Response to the UN Questionnaire to Governments June 1984, as Annex J of New Zealand's 1st CEDAW report 3 March 1987, CEDAW/C/5/Add.41.
 
@@ -1985,7 +1985,7 @@ date: 2026-11-25
 
 [^116]: At 29.
 
-[^117]: [New Zealand Official Year Book 1988--89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
+[^117]: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
 
 [^118]: At 90.
 
@@ -2037,7 +2037,7 @@ date: 2026-11-25
 
 [^142]: ICCPR General Comment 20, at 11.
 
-[^143]: *[New Zealand Suicide Trends: Mortality 1921--2003, hospitalisations for intentional self-harm 1978--2004. Monitoring Report No 10.](https://ndhadeliver.natlib.govt.nz/delivery/DeliveryManagerServlet?dps_pid=IE970654)* Ministry of Health, 2006.
+[^143]: *[New Zealand Suicide Trends: Mortality 1921–2003, hospitalisations for intentional self-harm 1978–2004. Monitoring Report No 10.](https://ndhadeliver.natlib.govt.nz/delivery/DeliveryManagerServlet?dps_pid=IE970654)* Ministry of Health, 2006.
 
 [^144]: At 34.
 
@@ -2081,11 +2081,11 @@ date: 2026-11-25
 
 [^164]: At 96.
 
-[^165]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 545](https://hansard.parliament.nz/api/resources/volume/545), 29/11/1994--08/12/1994.
+[^165]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 545](https://hansard.parliament.nz/api/resources/volume/545), 29/11/1994–08/12/1994.
 
-[^166]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 547](https://hansard.parliament.nz/api/resources/volume/547), 28/3/1995--08/6/1995.
+[^166]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 547](https://hansard.parliament.nz/api/resources/volume/547), 28/3/1995–08/6/1995.
 
-[^167]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 549](https://hansard.parliament.nz/api/resources/volume/549), 25/7/1995--17/8/1995.
+[^167]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 549](https://hansard.parliament.nz/api/resources/volume/549), 25/7/1995–17/8/1995.
 
 [^168]: ICCPR General Comment 28, at 11.
 
@@ -2131,13 +2131,13 @@ date: 2026-11-25
 
 [^189]: At 90.
 
-[^190]: [WEF Global Gender Gap Report 2006](https://www3.weforum.org/docs/WEF_GenderGap_Report_2006.pdf) -- page 7.
+[^190]: [WEF Global Gender Gap Report 2006](https://www3.weforum.org/docs/WEF_GenderGap_Report_2006.pdf) – page 7.
 
 [^191]: At 13.
 
 [^192]: Stats NZ, Aotearoa Data Explorer, Annual Sentenced Prisoner Population, Latest Calendar Years.
 
-[^193]: LOIPR -- CCPR/C/NZL/QPR/6, at 6.
+[^193]: LOIPR – CCPR/C/NZL/QPR/6, at 6.
 
 [^194]: *Review of Part 8 of the Crimes Act 1961: Crimes against the person*, Law Commission, 2009.
 
@@ -2145,7 +2145,7 @@ date: 2026-11-25
 
 [^196]: At 144.
 
-[^197]: LOIPR -- CCPR/C/NZL/QPR/6, at 22.
+[^197]: LOIPR – CCPR/C/NZL/QPR/6, at 22.
 
 [^198]: At 227.
 
@@ -2163,7 +2163,7 @@ date: 2026-11-25
 
 [^205]: New Zealand Mortality Collection.
 
-[^206]: [New Zealand Official Yearbook 1988--89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
+[^206]: [New Zealand Official Yearbook 1988–89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
 
 [^207]: At 348.
 
@@ -2261,7 +2261,7 @@ date: 2026-11-25
 
 [^254]: At 292.
 
-[^255]: New Zealand Police.*[Police Statistics on Homicide Victims in New Zealand 2007--2022](https://www.police.govt.nz/sites/default/files/publications/homicide-victims-report-2023.pdf)*. 2023
+[^255]: New Zealand Police.*[Police Statistics on Homicide Victims in New Zealand 2007–2022](https://www.police.govt.nz/sites/default/files/publications/homicide-victims-report-2023.pdf)*. 2023
 
 [^256]: As reported in: Lievore, Denise. *The Scale and Nature of Family Violence in New Zealand: A Review and Evaluation of Knowledge.* Ministry of Social Development, 2007.
 
@@ -2283,7 +2283,7 @@ date: 2026-11-25
 
 [^265]: At 329(j).
 
-[^266]: At 46--49.
+[^266]: At 46–49.
 
 [^267]: At 12, 52, 59, 84, 131, 151, 153, 293, 317, 327, 422, 430, 467, 602.
 
@@ -2297,11 +2297,11 @@ date: 2026-11-25
 
 [^272]: Statistics New Zealand.
 
-[^273]: Free & Equal Campaign Fact Sheet: Intersex -- United Nations.
+[^273]: Free & Equal Campaign Fact Sheet: Intersex – United Nations.
 
 [^274]: Education for All 2015 National Review Report: New Zealand - UNESCO.
 
-[^275]: Mind the Gap: What those in the field say about male victims of family violence -- 2016 -- Canterbury Men's Centre.
+[^275]: Mind the Gap: What those in the field say about male victims of family violence – 2016 – Canterbury Men's Centre.
 
 [^276]: Figure 30 below 219.
 
@@ -2311,9 +2311,9 @@ date: 2026-11-25
 
 [^279]: <https://humanrights.govt.nz>
 
-[^280]: Cabinet Paper -- [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 29.
+[^280]: Cabinet Paper – [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 29.
 
-[^281]: Cabinet Paper -- [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 31.
+[^281]: Cabinet Paper – [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 31.
 
 [^282]: <https://humanrights.govt.nz/categories/5>
 
@@ -2327,11 +2327,11 @@ date: 2026-11-25
 
 [^287]: *Adoption Action* at 227.
 
-[^288]: [Reporting to the United Nations Human Rights Treaty Bodies Training Guide:Part I -- Manual](https://www.ohchr.org/sites/default/files/Documents/Publications/PTS20_HRTB_Training_Guide_PartI.pdf)
+[^288]: [Reporting to the United Nations Human Rights Treaty Bodies Training Guide:Part I – Manual](https://www.ohchr.org/sites/default/files/Documents/Publications/PTS20_HRTB_Training_Guide_PartI.pdf)
 
 [^289]: ICESCR General Comment 1, at 1.
 
-[^290]: [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) -- Cabinet Paper ERS-21-MIN-0047.
+[^290]: [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) – Cabinet Paper ERS-21-MIN-0047.
 
 [^291]: ICESCR General Comment 1, at 2, HRI/GEN/2/Rev.5, at 9(a).
 
@@ -2351,7 +2351,7 @@ date: 2026-11-25
 
 [^299]: Creamer, C. D., & Simmons, B. A. (2018). *The dynamic impact of periodic review on women's rights.* Law & Contemp. Probs., 81, 31.
 
-[^300]: Ministry of Justice, *International Human Rights Guidelines -- Part 4: Implementation and Follow-up*, at 1.
+[^300]: Ministry of Justice, *International Human Rights Guidelines – Part 4: Implementation and Follow-up*, at 1.
 
 [^301]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*; See paragraph 286.
 
@@ -2361,7 +2361,7 @@ date: 2026-11-25
 
 [^304]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism), at 34.3.
 
-[^305]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) -- Annex II: Meeting our International Human Rights Obligations.
+[^305]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) – Annex II: Meeting our International Human Rights Obligations.
 
 [^306]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*.
 
@@ -2381,7 +2381,7 @@ date: 2026-11-25
 
 [^314]: OHCHR-commissioned report: [*Gender stereotyping as a human rights violation*](https://www.ohchr.org/en/women/gender-stereotyping) (2013).
 
-[^315]: Jeffries. *Does gender really matter?: Criminal court decision making in New Zealand.* New Zealand Sociology, 17(1):135--149, 2002.
+[^315]: Jeffries. *Does gender really matter?: Criminal court decision making in New Zealand.* New Zealand Sociology, 17(1):135–149, 2002.
 
 [^316]: Connor. *Intersectional implicit bias: Evidence for asymmetrically compounding bias and the predominance of target gender.* Journal of Personality and Social Psychology, 124(1):22, 2023.
 
@@ -2393,45 +2393,45 @@ date: 2026-11-25
 
 [^320]: Xiao. *Moral commitment to gender equality increases (mis)perceptions of gender bias in hiring.* European Journal of Social Psychology, 2024.
 
-[^321]: Feess. *People Judge Discrimination Against Women More Harshly Than Discrimination Against Men--Does Statistical Fairness Discrimination Explain Why?* Frontiers in psychology, 12:675776, 2021.
+[^321]: Feess. *People Judge Discrimination Against Women More Harshly Than Discrimination Against Men–Does Statistical Fairness Discrimination Explain Why?* Frontiers in psychology, 12:675776, 2021.
 
-[^322]: Alcañiz-Colomer. *Gendered social perceptions of 'The Poor': differences in individualistic attributions, stereotypes, and attitudes toward social protection policies.* Sex Roles, 89(7):377--393, 2023.[]{#fn:Alcaniz-Colomer_2023 label="fn:Alcaniz-Colomer_2023"}
+[^322]: Alcañiz-Colomer. *Gendered social perceptions of 'The Poor': differences in individualistic attributions, stereotypes, and attitudes toward social protection policies.* Sex Roles, 89(7):377–393, 2023.[]{#fn:Alcaniz-Colomer_2023 label="fn:Alcaniz-Colomer_2023"}
 
-[^323]: Dennis. *Women are victims, men make choices: The invisibility of men and boys in the global sex trade.* Gender Issues, 25:11--25, 2008.
+[^323]: Dennis. *Women are victims, men make choices: The invisibility of men and boys in the global sex trade.* Gender Issues, 25:11–25, 2008.
 
-[^324]: Block. *Do people care if men don't care about caring? The asymmetry in support for changing gender roles.* Journal of Experimental Social Psychology, 83:112--131, 2019.[]{#fn:Block_2019 label="fn:Block_2019"}
+[^324]: Block. *Do people care if men don't care about caring? The asymmetry in support for changing gender roles.* Journal of Experimental Social Psychology, 83:112–131, 2019.[]{#fn:Block_2019 label="fn:Block_2019"}
 
-[^325]: Sinclair. *Reactions to affirmative action policies in hiring: Effects of framing and beneficiary gender.* Analyses of Social Issues and Public Policy, 21(1):660--678, 2021
+[^325]: Sinclair. *Reactions to affirmative action policies in hiring: Effects of framing and beneficiary gender.* Analyses of Social Issues and Public Policy, 21(1):660–678, 2021
 
 [^326]: Cappelen. *The boy crisis: Experimental evidence on the acceptance of males falling behind.* NHH Dept. Technical report, of Economics Discussion Paper,(06), 2019.
 
-[^327]: FeldmanHall. *Moral chivalry: Gender and harm sensitivity predict costly altruism.* Social psychological and personality science, 7(6):542--551, 2016.
+[^327]: FeldmanHall. *Moral chivalry: Gender and harm sensitivity predict costly altruism.* Social psychological and personality science, 7(6):542–551, 2016.
 
-[^328]: Graso. *Worth the risk? Greater acceptance of instrumental harm befalling men than women.* Archives of Sexual Behavior, 52(6):2433--2445, 2023.
+[^328]: Graso. *Worth the risk? Greater acceptance of instrumental harm befalling men than women.* Archives of Sexual Behavior, 52(6):2433–2445, 2023.
 
 [^329]: Skulmowski. *Forced-choice decision-making in modified trolley dilemma situations: a virtual reality and eye tracking study.* Frontiers in behavioral neuroscience, 8:426, 2014.
 
-[^330]: Reynolds. *Man up and take it: Gender bias in moral typecasting.* Organizational Behavior and Human Decision Processes, 161:120--141, 2020.
+[^330]: Reynolds. *Man up and take it: Gender bias in moral typecasting.* Organizational Behavior and Human Decision Processes, 161:120–141, 2020.
 
 [^331]: Follingstad. *Psychologists' judgments of psychologically aggressive actions when perpetrated by a husband versus a wife.* Perspectives on Verbal and Psychological Abuse, 19(4):161, 2015.
 
-[^332]: Awad. *The moral machine experiment.* Nature, 563(7729):59--64, 2018.
+[^332]: Awad. *The moral machine experiment.* Nature, 563(7729):59–64, 2018.
 
 [^333]: Cesario. *Attitudes about victims of workplace sexual harassment based on sex.* Current research in behavioral sciences, 1:100006, 2020.
 
-[^334]: Felson. *When a man hits a woman: Moral evaluations and reporting violence to the police.* Aggressive Behavior: Official Journal of the International Society for Research on Aggression, 35(6):477--488, 2009.
+[^334]: Felson. *When a man hits a woman: Moral evaluations and reporting violence to the police.* Aggressive Behavior: Official Journal of the International Society for Research on Aggression, 35(6):477–488, 2009.
 
 [^335]: Graso. *A feminine advantage in the domain of harm: a review and path forward.* Biology Letters, 20(11):20240381, 2024.
 
 [^336]: Hehman. *Who perceives sexual harassment? Sex differences and the impact of mate value, sex of perpetrator, and sex of target.* Personality and Individual Differences, 185:111288, 2022.
 
-[^337]: Huitema. *Attitudes of Dutch citizens towards male victims of sexual coercion by a female perpetrator.* Journal of sexual aggression, 22(3):308--322, 2016.
+[^337]: Huitema. *Attitudes of Dutch citizens towards male victims of sexual coercion by a female perpetrator.* Journal of sexual aggression, 22(3):308–322, 2016.
 
-[^338]: PeConga. *Judgments about male victims of sexual assault by women: A 35-year replication study.* Journal of interpersonal violence, 37(23-24):NP21672--NP21698, 2022.
+[^338]: PeConga. *Judgments about male victims of sexual assault by women: A 35-year replication study.* Journal of interpersonal violence, 37(23-24):NP21672–NP21698, 2022.
 
 [^339]: Walker. *Male victims of female-perpetrated intimate partner violence, help-seeking, and reporting behaviors: A qualitative study.* Psychology of Men & Masculinities, 21(2):213, 2020.
 
-[^340]: Kreft . *Imperfect Victims? Civilian Men, Vulnerability, and Policy Preferences.* American Political Science Review, 118:274 -- 290, 2023.
+[^340]: Kreft . *Imperfect Victims? Civilian Men, Vulnerability, and Policy Preferences.* American Political Science Review, 118:274 – 290, 2023.
 
 [^341]: New Zealand Herald, 18 Jun, 2003, [Sex offence law changes.](https://www.nzherald.co.nz/nz/sex-offence-law-changes/OEW7QHAHWAQZGSDJVDPLJQNH7I/)[]{#fn:Sex_offence_law_changes label="fn:Sex_offence_law_changes"}
 
@@ -2457,7 +2457,7 @@ date: 2026-11-25
 
 [^352]: *Atkinson* at 133; ICCPR General Comment 18, at 7.
 
-[^353]: Ministry of Justice, *International Human Rights Guidelines -- Part 2: Drafting a Human Rights Report*, at 12.
+[^353]: Ministry of Justice, *International Human Rights Guidelines – Part 2: Drafting a Human Rights Report*, at 12.
 
 [^354]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*, at 4.
 
@@ -2505,7 +2505,7 @@ date: 2026-11-25
 
 [^376]: *Moncrieff-Spittle* at 84.
 
-[^377]: *Establishment of a Human Rights 'National Mechanism'*-- Cabinet Paper ERS-21-MIN-0047, at 7.
+[^377]: *Establishment of a Human Rights 'National Mechanism'*– Cabinet Paper ERS-21-MIN-0047, at 7.
 
 [^378]: New Zealand ratified CEDAW in January 1985 and submitted the first report in early 1987. The Ministry for Women monitors and reports on the human rights issues for women under CEDAW.
 
