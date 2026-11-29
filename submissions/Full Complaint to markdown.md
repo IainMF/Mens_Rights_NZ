@@ -1,3 +1,8 @@
+---
+title: Complaint regarding New Zealand Ministry of Justice reporting to UN Treaty Bodies
+description: My complaint that the New Zealand Ministry of Justice discriminated against men and boys by failing to report their human rights issues under the ICCPR and ICECSR. This resulted in significant disadvantages such as delaying boys legal protection from female perpetrated until 2005.
+date: 2026-11-25
+---
 # Complaint regarding New Zealand Ministry of Justice reporting to UN Treaty Bodies
 
 # Introduction
