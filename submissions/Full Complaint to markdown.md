@@ -302,23 +302,20 @@ date: 2026-11-25
     <figcaption>Assault mortality rate 1962–2005</figcaption>
     </figure>
 
-    ::: {#tab:external_deaths_1978}
-                                                  Male   Female   m/f
-      ------------------------------------------- ------ -------- -----
-      Motor Vehicle Accidents                     481    207      2.3
-      Accidental Drownings                        135    26       5.2
-      Accidental Poisonings                       33     15       2.2
-      Accidental Falls                            106    157      0.7
-      Suicide and Self-inflicted Injury           208    114      1.8
-      Homicide                                    38     20       1.9
-      All Accidents, Poisonings, and Violence\*   1251   615      2.0
+#### Table 1: Deaths from external causes, 1978
 
-      : Deaths from external causes, 1978
-    :::
+|                                           | Male | Female | m/f |
+| ----------------------------------------- | ---- | ------ | --- |
+| Motor Vehicle Accidents                   | 481  | 207    | 2.3 |
+| Accidental Drownings                      | 135  | 26     | 5.2 |
+| Accidental Poisonings                     | 33   | 15     | 2.2 |
+| Accidental Falls                          | 106  | 157    | 0.7 |
+| Suicide and Self-inflicted Injury         | 208  | 114    | 1.8 |
+| Homicide                                  | 38   | 20     | 1.9 |
+| All Accidents, Poisonings, and Violence\* | 1251 | 615    | 2.0 |
+\* Includes causes other than those shown in table.
+Source: [New Zealand Official Year Book 1980](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1980/NZOYB_1980.html)
 
-    \* Includes causes other than those shown in table.
-
-    Source: [New Zealand Official Year Book 1980](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1980/NZOYB_1980.html)
 ### Non-therapeutic circumcision.
 
 81. Non-therapeutic circumcision of boys for religious or cultural reasons was legal in New Zealand, despite violating Article 7; however, it is not mentioned in the report.
@@ -364,23 +361,20 @@ date: 2026-11-25
 
 93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table 2). Data from 1971–1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure 4). Additionally, "\[d\]uring the years 1984–86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950–52 (See figure 1).
 
-    ::: {#tab:deaths_external_1985}
-                                                  Male   Female   m/f
-      ----------------------------------------- ------ -------- -----
-      Motor vehicle accidents                      516      231   2.2
-      Accidental drownings                         115       18   6.4
-      Accidental poisonings                         11        5   2.2
-      Accidental falls                             117      202   0.6
-      Suicide and self-inflicted injury            255       83   3.1
-      Homicide                                      40       26   1.5
-      All accidents, poisonings, and violence     1270      655   1.9
+  
+#### Table 2: Deaths From Leading External Causes by Sex, 1985
 
-      : Deaths From Leading External Causes by Sex, 1985
-    :::
-
-    Includes causes other than those shown in table.
-
-    Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
+|                                            | Male | Female | m/f |
+| ------------------------------------------ | ---- | ------ | --- |
+| Motor vehicle accidents                    | 516  | 231    | 2.2 |
+| Accidental poisonings                      | 11   | 5      | 2.2 |
+| Accidental drownings                       | 115  | 18     | 6.4 |
+| Accidental falls                           | 117  | 202    | 0.6 |
+| Suicide and self-inflicted injury          | 255  | 83     | 3.1 |
+| Homicide                                   | 40   | 26     | 1.5 |
+| All accidents, poisonings, and violence \* | 1270 | 655    | 1.9 |
+\* Includes causes other than those shown in table.
+Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
 ### Freedom from torture and ill-treatment — Article 7
 
 94. While Article 7 prohibits torture and ill-treatment, it does not define it. The gap is addressed by the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (UNCAT) which New Zealand signed in 1986. Non-therapeutic circumcision of boys meets this definition of torture, but is not mentioned in the report under Article 7.
@@ -431,31 +425,20 @@ date: 2026-11-25
 
 108. In 1994, boys under 16 years old lacked the same legal protection from sexual assault as girls. The Crimes Bill 1989 (152-1) proposed making sexual offences gender-neutral in terms of both perpetrators and victims, which would have protected boys from female-perpetrated sexual abuse (see table 3). Furthermore, the Crimes Consultative Committee had no objections to making the law gender-neutral in its review the Bill.[^137] Unfortunately, these changes were not enacted. This gap in the law and proposed changes were not mentioned in the report, including from the section on child protection.[^138]
 
-     ::: {#tab:1989_sex_crimes1}
-       -------------------------------------------------------------------------------------------------------------------------------------
-       **Crimes Act 1961**                                                 **Crimes Bill 1989 (proposed)**
-       ------------------------------------------------------------------- -----------------------------------------------------------------
-       131\. Sexual intercourse with girl under care or protection         143\. Sexual intercourse with person living as member of family
+#### Table 3: Selected proposed changes to sexual assault law
 
-       132\. Sexual intercourse with girl under 12                         
+| Crimes Act 1961                                                   | Crimes Bill 1989 (proposed)                                     |
+| ----------------------------------------------------------------- | --------------------------------------------------------------- |
+| 131\. Sexual intercourse with girl under care or protection       | 143\. Sexual intercourse with person living as member of family |
+| 132\. Sexual intercourse with girl under 12                       |                                                                 |
+| 133\. Indecency with girl under 12                                | 145\. Sexual conduct with child under 13                        |
+| 140\. Indecency between man and boy                               |                                                                 |
+| 134\. Sexual intercourse or indecency with girl between 12 and 16 | 146\. Sexual conduct with child between 13 and 16               |
+| 135\. Indecent assault on woman or girl                           | 144\. Sexual assault                                            |
+| 141\. Indecency between males                                     | 141\. Indecent assault on man or boy                            |
+| 138\. Sexual intercourse with severely subnormal woman or girl    | 142\. Sexual connection with severely subnormal person          |
+| 208\. Abduction of woman or girl (for marriage or intercourse)    |                                                                 |
 
-       133\. Indecency with girl under 12                                  145\. Sexual conduct with child under 13
-
-       140\. Indecency between man and boy                                 
-
-       134\. Sexual intercourse or indecency with girl between 12 and 16   146\. Sexual conduct with child between 13 and 16
-
-       135\. Indecent assault on woman or girl                             144\. Sexual assault
-
-       141\. Indecency between males                                       141\. Indecent assault on man or boy
-
-       138\. Sexual intercourse with severely subnormal woman or girl      142\. Sexual connection with severely subnormal person
-
-       208\. Abduction of woman or girl (for marriage or intercourse)      
-       -------------------------------------------------------------------------------------------------------------------------------------
-
-       : Selected proposed changes to sexual assault law
-     :::
 
 109. Funding for psychotherapy provided by the Accident Rehabilitation and Compensation Insurance Act 1992 was not available to male victims of female-perpetrated sexual abuse. Compensation was limited to victims of specific offences under the Crimes Act 1961 which did not recognise female-perpetrated sexual abuse against boys as an offence. Female sexual abuse victims were entitled to compensation because it was covered in the Crimes Act. This discrimination against men and boys was omitted from the report.
 
@@ -575,33 +558,21 @@ date: 2026-11-25
 
 127. The report notes that some "important Amendment Acts have also addressed gaps or uncertainties in the criminal law protecting vulnerable members of society—notably in relation to female genital mutilation and the protection of children abroad."[^159] However, the report omits the gap in protection for boys from female-perpetrated sexual abuse.[^160]
 
-     ::: {#tab:c2000_discrimiantion}
-       ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-       Equal Pay Act 1972                                  This Act measures female against male pay rates. It does not provide for the reverse ...this difference is a conflict \[with the HRA\] by omission.
-       --------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-       Parental Leave and Employment Protection Act 1987   The provision of 2 weeks of paternity leave for men is significantly less than the 14 weeks provided for women ...\[The\] Commission has submitted that the Bill be amended so that the primary caregiver is entitled to the longer leave period in his ...own right, without discrimination as to sex.
+#### Table 4: Consistency 2000
 
-       Adoption Act 1955                                   The Commission's determination is that this provision constitutes sex discrimination because an unrelated male applicant wishing to adopt a female child is treated less favourably than a female applicant.
-
-       Wildlife Act 1953                                   Male persons can be asked to assist and prosecuted for not doing so ...This provision constitutes sex discrimination.
-
-       Social Security Act 1964                            \[The widow's\] benefit is available to widows only ...This benefit is not available to widowers in similar circumstances ...the requirement that widowers must apply for a different benefit, and that different conditions may apply, constitutes discrimination on the grounds of sex
-
-                                                           A woman alone who has the responsibility of dependent children and is aged 50 or more is eligible for the domestic purposes benefit ...Men alone who have child care responsibilities and are aged 50 or more are not eligible for this benefit. The Commission's determination is that this provision discriminates on the ground of sex.
-
-       War Pensions Act 1954                               A provision excludes male spouses of female members of the armed forces or mercantile marine. The Commission's determination is that this provision constitutes sex discrimination.
-
-                                                           A pension granted to or on behalf of any female child of a member of the forces may be continued until the end of the pay period\] in which she attains the age of 17 years. For male children, the pension ends at the age of 16. The Commission's determination is that the difference in eligibility on the basis of gender is sex discrimination.
-
-                                                           A provision excludes male guardians of motherless children. The Commission's determination is that this provision constitutes sex discrimination.
-
-                                                           In the event of the death or disablement ...as a result of \[his\] service in the Emergency Reserve Corp or Mercantile Marine, he or his \[wife\] are eligible for a pension. The use of the word wife ...implies that male spouses are not eligible for this pension ...The Commission determination is that this provision constitutes sex discrimination.
-
-                                                           A provision only recognises Māori women as spouses in customary marriages performed before 1952. The provision discriminates against male spouses of Māori women in customary marriages who served in the armed forces prior to 1952. The Commission's determination is that this provision constitutes sex discrimination.
-       ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-       : Consistency 2000
-     :::
+| Act                                               | Discrimination                                                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equal Pay Act 1972                                | This Act measures female against male pay rates. It does not provide for the reverse ...this difference is a conflict \[with the HRA\] by omission.                                                                                                                                                                                                          |
+| Parental Leave and Employment Protection Act 1987 | The provision of 2 weeks of paternity leave for men is significantly less than the 14 weeks provided for women ...\[The\] Commission has submitted that the Bill be amended so that the primary caregiver is entitled to the longer leave period in his ...own right, without discrimination as to sex.                                                      |
+| Adoption Act 1955                                 | The Commission's determination is that this provision constitutes sex discrimination because an unrelated male applicant wishing to adopt a female child is treated less favourably than a female applicant.                                                                                                                                                 |
+| Wildlife Act 1953                                 | Male persons can be asked to assist and prosecuted for not doing so ...This provision constitutes sex discrimination.                                                                                                                                                                                                                                        |
+| Social Security Act 1964                          | \[The widow's\] benefit is available to widows only ...This benefit is not available to widowers in similar circumstances ...the requirement that widowers must apply for a different benefit, and that different conditions may apply, constitutes discrimination on the grounds of sex                                                                     |
+|                                                   | A woman alone who has the responsibility of dependent children and is aged 50 or more is eligible for the domestic purposes benefit ...Men alone who have child care responsibilities and are aged 50 or more are not eligible for this benefit. The Commission's determination is that this provision discriminates on the ground of sex.                   |
+| War Pensions Act 1954                             | A provision excludes male spouses of female members of the armed forces or mercantile marine. The Commission's determination is that this provision constitutes sex discrimination.                                                                                                                                                                          |
+|                                                   | A pension granted to or on behalf of any female child of a member of the forces may be continued until the end of the pay period\] in which she attains the age of 17 years. For male children, the pension ends at the age of 16. The Commission's determination is that the difference in eligibility on the basis of gender is sex discrimination.        |
+|                                                   | A provision excludes male guardians of motherless children. The Commission's determination is that this provision constitutes sex discrimination.                                                                                                                                                                                                            |
+|                                                   | In the event of the death or disablement ...as a result of \[his\] service in the Emergency Reserve Corp or Mercantile Marine, he or his \[wife\] are eligible for a pension. The use of the word wife ...implies that male spouses are not eligible for this pension ...The Commission determination is that this provision constitutes sex discrimination. |
+|                                                   | A provision only recognises Māori women as spouses in customary marriages performed before 1952. The provision discriminates against male spouses of Māori women in customary marriages who served in the armed forces prior to 1952. The Commission's determination is that this provision constitutes sex discrimination.                                  |
 
 ### Right to life — Article 6
 
