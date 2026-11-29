@@ -44,7 +44,7 @@ date: 2026-11-25
 
     > The principle of equality between men and women is fundamental to the enjoyment of each of the specific rights enumerated in the Covenant. Failure to ensure formal and substantive equality in the enjoyment of any of these rights constitutes a violation of that right.[^12]
 
-    Therefore, adhere to the United Nations reporting guidelines --- and meet Covenant obligations and fulfil the Ministry's goal to "provide a comprehensive view"[^13] --- the Ministry's reports must provide sufficient information about inequalities affecting both men and women, which they have not done.
+    Therefore, adhere to the United Nations reporting guidelines — and meet Covenant obligations and fulfil the Ministry's goal to "provide a comprehensive view"[^13] — the Ministry's reports must provide sufficient information about inequalities affecting both men and women, which they have not done.
 ### Sex-disaggregated data
 
 13. The Ministry's claim that its reports included sex-disaggregated data when it was available is not correct. As noted in the analysis of each report, sex-disaggregated data is missing in many instances even when it was available at the time. Furthermore, reporting guidelines require that sex-disaggregated data is accompanied by analysis of any disparities.[^14] When sex-disaggregated data was included in the Ministry's reports, the analysis is often absent. For instance, while men's shorter life expectancy is apparent from life expectancy statistics, there is no discussion of why men have a shorter life expectancy, such as higher rates of preventable deaths.
@@ -108,7 +108,7 @@ date: 2026-11-25
 28. The Ministry also has the obligation to address the conditions that allow or perpetuate discrimination.[^25] For example, if the Ministry's monitoring fails to identify cases of discrimination, it allows discrimination to continue, and therefore inadequate monitoring must be addressed.
 
 29. Men's and women's rights to equality and non-discrimination are *non-derogable* standards in international human rights treaties.[^26]
-### Article 3 --- equal rights between men and women
+### Article 3 — equal rights between men and women
 
 30. "The equal right of men and women to the enjoyment of all human rights is one of the fundamental principles recognized under international law and enshrined in the main international human rights instruments."[^27] Article 3 in both the ICCPR and the ICESCR requires the Ministry to "ensure the equal right of men and women to the enjoyment of all \[Covenant\] rights". The Human Rights Committee confirms that Article 3 applies equally to men and women:
 
@@ -162,7 +162,7 @@ date: 2026-11-25
 -   Address the issue of equal enjoyment of Covenant rights by men and women.[^53]
 ### Reporting on Article 3 
 
-40. To fully and accurately report on Article 3 --- equal rights between men and women --- the Ministry's reports must include inequalities affecting both men and women. Reports are required "to give full attention to ...\[m\]easures taken, difficulties encountered and progress achieved, under article 3".[^54] They "should give specific information in their reports about all measures, legislative or otherwise, designed to implement their undertaking under \[Article 3\]".[^55] They should provide sufficient information on "what measures, in addition to purely legislative measures of protection, have been or are being taken to give effect to the precise and positive obligations under article 3 and to ascertain what progress is being made or what factors or difficulties are being met in this regard."[^56]
+40. To fully and accurately report on Article 3 — equal rights between men and women — the Ministry's reports must include inequalities affecting both men and women. Reports are required "to give full attention to ...\[m\]easures taken, difficulties encountered and progress achieved, under article 3".[^54] They "should give specific information in their reports about all measures, legislative or otherwise, designed to implement their undertaking under \[Article 3\]".[^55] They should provide sufficient information on "what measures, in addition to purely legislative measures of protection, have been or are being taken to give effect to the precise and positive obligations under article 3 and to ascertain what progress is being made or what factors or difficulties are being met in this regard."[^56]
 
 41. The Ministry's reports should pay special attention to "laws or measures which inherently draw a distinction between men and women".[^55] In addition to such laws, "the Committee wishes to know if there remain any problems of discrimination in fact".[^57] Reports should include "information on those aspects of tradition, history, cultural practices and religious attitudes which jeopardize, or may jeopardize, compliance with article 3, and indicate what measures they have taken or intend to take to overcome such factors".[^58]
 ### Article 3 & other articles
@@ -241,7 +241,7 @@ date: 2026-11-25
 ### Issues affecting men in 1982
 
 64. Important and relevant issues affecting men and boys were entirely omitted from the report. When men's issues were included, it was only in an incidental or limited way.
-### Equality under the law --- Article 26
+### Equality under the law — Article 26
 
 65. Prior to ratification of the ICCPR, the Ministry of Justice conducted a review of New Zealand's laws. Changes were subsequently made to ensure compliance with the ICCPR, mainly the enactment of the Human Rights Act 1977. The report states: "it is considered that, subject to the reservations made at the time of ratification, the law and administrative practice in New Zealand fully comply with the terms of the Covenant."[^83] However, this was incorrect. The Ministry's review failed to find a number of laws that discriminated against men and boys, violating the Covenant.[^84]
 
@@ -272,7 +272,7 @@ date: 2026-11-25
     Ultimately, in 2016, the Human Rights Review Tribunal declared s 4(2) to be inconsistent with the right to be free from discrimination on the basis of sex.[^95]
 ### Fewer social security benefits for men 
 
-75. In 1982, men had fewer social security benefits available to them---a violation of ICCPR Article 26.[^96] This discrimination, however, is omitted from the Ministry's report despite being known at the time. A 1984 New Zealand Government report gives details of the discrimination: "*There are some areas where women have more rights than men in the present social security legislation.* A 'male breadwinner' assumption remains in the Social Security Act, 1964, in Sections 21 and 27C. Men who are widowers do not qualify for a widow's benefit under Section 21, but may, if they have one or more dependent children, qualify for the domestic purposes benefit under Section 27B. They cannot, however, qualify for a domestic purposes benefit under the 'woman alone' provisions."[^97]
+75. In 1982, men had fewer social security benefits available to them—a violation of ICCPR Article 26.[^96] This discrimination, however, is omitted from the Ministry's report despite being known at the time. A 1984 New Zealand Government report gives details of the discrimination: "*There are some areas where women have more rights than men in the present social security legislation.* A 'male breadwinner' assumption remains in the Social Security Act, 1964, in Sections 21 and 27C. Men who are widowers do not qualify for a widow's benefit under Section 21, but may, if they have one or more dependent children, qualify for the domestic purposes benefit under Section 27B. They cannot, however, qualify for a domestic purposes benefit under the 'woman alone' provisions."[^97]
 
 76. Discrimination against men in other areas of social security legislation was not included in the report. For instance, the Social Security Amendment Act 1973, introduced a benefit for solo parents allowing unmarried mothers to receive the solo parent's benefit, but a solo father could only receive the benefit if he had "lost his wife by death, divorce, or some other cause". Additionally, "In 1975, in the provision of death benefits, there was a presumption that where a husband and wife were living together, the wife was totally dependent on the husband, in the absence of proof to the contrary. This provision ...discriminated against widowers".[^98]
 ### Parental leave for mothers only
@@ -283,7 +283,7 @@ date: 2026-11-25
 78. A number of other laws made distinctions between men and women that were not mentioned in the report. The Police Act 1958 required adult males to assist police officers in securing or conveying a prisoner to a police station when reasonably necessary. Men who failed to assist an officer when called upon were subject to fines. The Wildlife Act 1953 similarly required males to assist rangers. Furthermore, the Aviation Crimes Act 1972 allowed Police and Customs officers to search passengers or baggage. The Act specified that only females may search female passengers, unless an electronic device was used; male passengers could be searched by female officers. Additionally, the Evidence Act 1908 (as amended by the Evidence Amendment Act 1962) had different provisions for wives and husbands testifying against each other that disadvantaged husbands.
 
 79. Some laws imposed health and safety requirements on women, for example, by prohibiting women from doing dangerous work. This discriminated against women by restricting their employment opportunities, and against men by placing the burden of dangerous work on them. For example, the Factories Act 1946 prohibited women from melting, casting, or doing other work with lead. Additionally, the International Labour Organisation Underground Work (Women) Convention prohibited women from working underground in mines. Consequently, several laws enforced this prohibition, such as the Mining Act 1971, and the Quarries and Tunnels Act 1982. New Zealand denounced the convention on 23 June 1987.
-### Right to life --- Article 6
+### Right to life — Article 6
 
 80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975--77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
 
@@ -304,7 +304,7 @@ date: 2026-11-25
 
     ::: {#tab:external_deaths_1978}
                                                   Male   Female   m/f
-      ------------------------------------------- ------ -------- -----
+      ——————————————- —— ——-- —--
       Motor Vehicle Accidents                     481    207      2.3
       Accidental Drownings                        135    26       5.2
       Accidental Poisonings                       33     15       2.2
@@ -332,7 +332,7 @@ date: 2026-11-25
 
 84. The report mentions that compulsory military service, which only applied to males, ended in 1973.[^105]
 
-### Article 3 --- equal rights between men and women
+### Article 3 — equal rights between men and women
 
 85. The section on Article 3 does not include issues affecting men and boys. It covers the Human Rights Act 1977, with examples of discrimination against women being resolved by conciliation and through the courts. Additionally, the section explains the functions of the Advisory Committee on Women's Affairs and the role of the Department of Labour in ensuring equal opportunities for women. Finally, it describes the difficulties women face in realising their rights, such as prevailing social attitudes and the lack of women in influential positions in Government.[^106]
 ### Women's issues
@@ -351,7 +351,7 @@ date: 2026-11-25
 ### Issues affecting men and boys 
 
 89. Numerous significant human rights issues affecting men and boys existed in 1988 that were either excluded from the report or only mentioned peripherally.
-### Equality under the law --- Article 26 
+### Equality under the law — Article 26 
 
 90. In 1988, a number of laws discriminated against men and boys. However, there is no section on Article 26 (equality under the law) in the report. Furthermore, the report describes women as having an equal legal position with men,[^113] which was inaccurate because women had a better legal position than men. This oversight demonstrates a significant failure of the Ministry to identify or consider men's issues in the monitoring and reporting process.
 
@@ -360,13 +360,13 @@ date: 2026-11-25
     > The Homosexual Law Reform Act 1986 repealed section 140 of the Crimes Act (see para. 303 of New Zealand's initial report) and replaced it with the new offences of indecency by a male with a boy under 12 and indecency by a male with a boy between 12 and 16 years of age.[^115]
 
 92. Furthermore, the report omitted several other laws that discriminated against men. These omissions include the offences that impose more severe penalties on men (such as 'male-assaults-female' and 'infanticide') the additional restrictions on men who wished to adopt a child, and discrimination against men in social security law.
-### Right to life --- Article 6
+### Right to life — Article 6
 
 93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table [2](#tab:deaths_external_1985)). Data from 1971--1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure [4](#fig:suicide_rate_50-21)). Additionally, "\[d\]uring the years 1984--86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950--52 (See figure [1](#fig:life_expectancy_52-19)).
 
     ::: {#tab:deaths_external_1985}
                                                   Male   Female   m/f
-      ----------------------------------------- ------ -------- -----
+      —————————————-- —— ——-- —--
       Motor vehicle accidents                      516      231   2.2
       Accidental drownings                         115       18   6.4
       Accidental poisonings                         11        5   2.2
@@ -381,7 +381,7 @@ date: 2026-11-25
     Includes causes other than those shown in table.
 
     Source: [New Zealand Official Year Book 1988--89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html).
-### Freedom from torture and ill-treatment --- Article 7
+### Freedom from torture and ill-treatment — Article 7
 
 94. While Article 7 prohibits torture and ill-treatment, it does not define it. The gap is addressed by the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (UNCAT) which New Zealand signed in 1986. Non-therapeutic circumcision of boys meets this definition of torture, but is not mentioned in the report under Article 7.
 ### Positive changes
@@ -393,9 +393,9 @@ date: 2026-11-25
 96. The report omitted and number of positive changes for men the occurred after the initial 1982 report. For instance, the Crimes Amendment Act 1985 finally protected adult men from female-perpetrated sexual assault by introducing 'unlawful sexual connection' to the Crimes Act 1961. Previously, it was legal for women to sexually assault men. Additionally, the Evidence Amendment Act 1987 removed discrimination against husbands regarding a wife's testimony against him in certain cases. Spouses are now treated equally.
 
 97. A number of changes to social security law that benefited men were omitted from the report. For example, the Social Security Amendment Act 1986 removed discrimination against beneficiaries' husbands in subsidised medical care. Previously, the Social Security Amendment Act 1975 subsidised medical care for beneficiaries' wives, but not beneficiaries' husbands.     Similarly, the Social Security Amendment Act 1982 removed discrimination against widowers regarding death benefits. "In 1975, in the provision of death benefits, there was a presumption that where a husband and wife were living together, the wife was totally dependent on the husband, in the absence of proof to the contrary. This provision, which discriminated against widowers, was removed in the 1982 Social Security Amendment Act. The benefit on death is now available to widowers on the same basis as to widows."[^121] Furthermore, the Social Security Amendment Act 1987 removed discrimination against men as solo parents. Previously, the Social Security Amendment Act 1973 allowed unmarried mothers to receive the solo parent's benefit, but a father must have "lost his wife by death, divorce, or some other cause." This stricter criterion for men was remedied by the Social Security Amendment Act 1987 by changing the requirement to: "A man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother." Finally, the Parental Leave and Employment Protection Act 1987 introduced paternity leave. The Act mandated 14 weeks of maternity leave and 2 weeks of paternity leave, with an additional 52 weeks of unpaid leave available to be split between the parents. However, the shorter entitlement available to men is still discriminatory.[^122]
-### Article 3 --- equal rights between men and women
+### Article 3 — equal rights between men and women
 
-98. The section on Article 3---equal rights between men and women---does not include issues affecting men; it only covers of women's human rights issues. These issues include, New Zealand's ratification of the Convention on the Elimination of Discrimination Against Women,[^123] and becoming party to the ILO Equal Remuneration Convention and the Discrimination (Employment and Occupation) Convention,[^124] the appointment of a Minister of Women's Affairs, and the establishment of the Ministry for Women's Affairs, a programme to appoint women to public boards,[^125] and a case before the Equal Opportunities Tribunal.[^126]
+98. The section on Article 3—equal rights between men and women—does not include issues affecting men; it only covers of women's human rights issues. These issues include, New Zealand's ratification of the Convention on the Elimination of Discrimination Against Women,[^123] and becoming party to the ILO Equal Remuneration Convention and the Discrimination (Employment and Occupation) Convention,[^124] the appointment of a Minister of Women's Affairs, and the establishment of the Ministry for Women's Affairs, a programme to appoint women to public boards,[^125] and a case before the Equal Opportunities Tribunal.[^126]
 
 99. The report also refers to New Zealand's initial report for the CEDAW additional information about the status of women in New Zealand.[^127]
 
@@ -425,16 +425,16 @@ date: 2026-11-25
 
 106. Several important issues affecting men and boys 1994 were either omitted from the report entirely or mentioned only in an incidental or limited way.
 
-### Equality under the Law --- Article 26 
+### Equality under the Law — Article 26 
 
 107. The report's omission of a section on equality under the law (Article 26) meant a number of unequal laws affecting men and boys were not covered.
 
 108. In 1994, boys under 16 years old lacked the same legal protection from sexual assault as girls. The Crimes Bill 1989 (152-1) proposed making sexual offences gender-neutral in terms of both perpetrators and victims, which would have protected boys from female-perpetrated sexual abuse (see table 3). Furthermore, the Crimes Consultative Committee had no objections to making the law gender-neutral in its review the Bill.[^137] Unfortunately, these changes were not enacted. This gap in the law and proposed changes were not mentioned in the report, including from the section on child protection.[^138]
 
      ::: {#tab:1989_sex_crimes1}
-       -------------------------------------------------------------------------------------------------------------------------------------
+       ————————————————————————————————————————————-
        **Crimes Act 1961**                                                 **Crimes Bill 1989 (proposed)**
-       ------------------------------------------------------------------- -----------------------------------------------------------------
+       ——————————————————————- —————————————————————--
        131\. Sexual intercourse with girl under care or protection         143\. Sexual intercourse with person living as member of family
 
        132\. Sexual intercourse with girl under 12                         
@@ -452,7 +452,7 @@ date: 2026-11-25
        138\. Sexual intercourse with severely subnormal woman or girl      142\. Sexual connection with severely subnormal person
 
        208\. Abduction of woman or girl (for marriage or intercourse)      
-       -------------------------------------------------------------------------------------------------------------------------------------
+       ————————————————————————————————————————————-
 
        : Selected proposed changes to sexual assault law
      :::
@@ -461,7 +461,7 @@ date: 2026-11-25
 
 110. The Accident Rehabilitation and Compensation Insurance Corporation was aware of the discrimination against men in the provision of ACC and asked for an amendment to the Crimes Act so that male victims of female-perpetrated abuse could receive ACC. Below is a 1998 letter to Male Survivors of Sexual Abuse from the Sensitive Claims Unit at ACC, which explains the situation.
 
-     > ------------------------------------------------------------------------
+     > ————————————————————————
      >
      >
      > 19 September 1998
@@ -494,12 +494,12 @@ date: 2026-11-25
      >
      > *Emphasis added*
      >
-     > ------------------------------------------------------------------------
+     > ————————————————————————
     
 
 111. The report omitted several unequal laws mentioned in the analysis of the first report. Male-assaults-female is not mentioned in the report even though the Crimes Bill 1989, (152-1) proposed removing 'male-assaults-female' from the criminal law, and the Crimes Consultative Committee did not object.[^137] Other omissions include: infanticide (which imposes more severe penalties on men), adoption laws placing more restrictions on men wishing to adopt female children, and fewer social security benefits for men.
 
-### Freedom from torture and ill-treatment --- Article 7
+### Freedom from torture and ill-treatment — Article 7
 
 112. Prior to the report, three key events increased New Zealanders' protection from torture and other cruel, inhuman or degrading treatment or punishment. First, the Bill of Rights Act 1990 affirmed men's right to be free from discrimination and torture. Second, New Zealand ratified the United Nations *Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment* (UNCAT). Third, the Crimes of Torture Act 1989 sought to bring domestic law into conformity with the requirements of the UNCAT.
 
@@ -507,11 +507,11 @@ date: 2026-11-25
 
 114. Even if, for the sake of argument, non-therapeutic circumcision does not meet the criteria for torture, it certainly meets the criteria for "other cruel, inhuman or degrading treatment or punishment" (ill-treatment). Ill-treatment described in the report includes corporal punishment in schools, parents disciplining their children, and the Children's Commissioner's report *Re Strip Search at Hastings Boys High School \[1990--92\]*, which found the treatment failed to meet the standards of the Bill of Rights Act 1990.[^139] Non-therapeutic circumcision, which irreversibly amputates part of a boy's penis when he cannot consent, is fundamentally more severe than these examples of ill-treatment.
 
-115. The Human Rights Committee emphasises that Article 7 protects children in particular[^140] and that "every possible economic and social measure should be taken ...to prevent \[children\] from being subjected to acts of violence and cruel and inhuman treatment".[^141] Furthermore, the Committee states that New Zealand's reports should "provide detailed information on safeguards for the special protection of particularly vulnerable persons"[^142]---such as infant boys--- and that they should "indicate how their legal system effectively guarantees the immediate termination of all the acts prohibited by article 7".
+115. The Human Rights Committee emphasises that Article 7 protects children in particular[^140] and that "every possible economic and social measure should be taken ...to prevent \[children\] from being subjected to acts of violence and cruel and inhuman treatment".[^141] Furthermore, the Committee states that New Zealand's reports should "provide detailed information on safeguards for the special protection of particularly vulnerable persons"[^142]—such as infant boys— and that they should "indicate how their legal system effectively guarantees the immediate termination of all the acts prohibited by article 7".
 
 116. Despite these factors, non-therapeutic circumcision of boys is omitted from the report.
 
-### Right to life --- Article 6
+### Right to life — Article 6
 
 117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure [4](#fig:suicide_rate_50-21)). Alarmingly, the suicide rate among young men (aged 15--24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15--24 year-olds, the number of male suicides was 6.9 times that of females (see figure [5](#fig:youth_suicide_83-03)). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure [3](#fig:assault_50-21)).
 
@@ -529,7 +529,7 @@ date: 2026-11-25
 
      > \[f\]or the population as a whole, life expectancy at birth is 72.9 years for men and 78.7 years for women (1990--1992 figures). For the non--Maori population, life expectancy at birth was 73.4 years for males and 79.2 years for females, while for Maori it was 68 and 72.9 years respectively.[^144]
 
-### Article 3 --- equal rights between men and women
+### Article 3 — equal rights between men and women
 
 119. The section on Article 3 (equal rights between men and women) does not include men and boys. The language used indicates the Ministry did not consider men and boys when reporting on Article 3:
 
@@ -543,7 +543,7 @@ date: 2026-11-25
 
 121. This report covers the period from January 1994 to December 1996, and was submitted in March 2001. It was prepared in accordance with the guidelines, CCPR/C/20/Rev.2. It should be noted, however, that these guidelines were superseded by CCPR/C/66/GUI, which became effective for all reports presented after 31 December 1999.[^149] The updated guidelines changed to explicitly include men: "The situation regarding the equal enjoyment of Covenant rights by men and women should be specifically addressed."[^150]
 
-### General Comment 28 --- Equal rights between men and women
+### General Comment 28 — Equal rights between men and women
 
 122. On 29 March 2000, the Human Rights Committee released General Comment 28 regarding States' obligations under Article 3 (equal rights between men and women). It clearly indicates that Article 3 applies to both women and men.
 
@@ -561,7 +561,7 @@ date: 2026-11-25
 
 123. A number of issues affecting men and boys existed at the time that were not included in the fourth report.
 
-### Equality under the law --- Article 26 
+### Equality under the law — Article 26 
 
 124. There were several instances of legal inequality affecting men and boys that were omitted from the report.
 -  Boys' lack of legal protection from female-perpetrated sexual abuse;
@@ -573,12 +573,12 @@ date: 2026-11-25
 
 126. The Ministry's report discusses the Human Rights Commission's *Consistency 2000* project. The project assessed the "legislation, regulations, and policy and practices administered by six government departments"[^155] to determine if there was "conflict with Part II \[of the Human Rights Act\], or the spirit and intention of the Act".[^156] The Ministry's report notes that "the Human Rights Commission identified some areas (for example, same--sex relationships, age of responsibility, retirement, family and dependants, language) which should be addressed systematically to avoid discrimination in that area."[^157] Crucially, the *Consistency 2000* project identified several instances of discrimination against men (see table [4](#tab:c2000_discrimiantion)) that were not mentioned in the report. While the Ministry's report references the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987, it fails to mention they discriminate against men.[^158]
 
-127. The report notes that some "important Amendment Acts have also addressed gaps or uncertainties in the criminal law protecting vulnerable members of society---notably in relation to female genital mutilation and the protection of children abroad."[^159] However, the report omits the gap in protection for boys from female-perpetrated sexual abuse.[^160]
+127. The report notes that some "important Amendment Acts have also addressed gaps or uncertainties in the criminal law protecting vulnerable members of society—notably in relation to female genital mutilation and the protection of children abroad."[^159] However, the report omits the gap in protection for boys from female-perpetrated sexual abuse.[^160]
 
      ::: {#tab:c2000_discrimiantion}
-       ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+       ——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
        Equal Pay Act 1972                                  This Act measures female against male pay rates. It does not provide for the reverse ...this difference is a conflict \[with the HRA\] by omission.
-       --------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+       ————————————————— ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————--
        Parental Leave and Employment Protection Act 1987   The provision of 2 weeks of paternity leave for men is significantly less than the 14 weeks provided for women ...\[The\] Commission has submitted that the Bill be amended so that the primary caregiver is entitled to the longer leave period in his ...own right, without discrimination as to sex.
 
        Adoption Act 1955                                   The Commission's determination is that this provision constitutes sex discrimination because an unrelated male applicant wishing to adopt a female child is treated less favourably than a female applicant.
@@ -598,18 +598,18 @@ date: 2026-11-25
                                                            In the event of the death or disablement ...as a result of \[his\] service in the Emergency Reserve Corp or Mercantile Marine, he or his \[wife\] are eligible for a pension. The use of the word wife ...implies that male spouses are not eligible for this pension ...The Commission determination is that this provision constitutes sex discrimination.
 
                                                            A provision only recognises Māori women as spouses in customary marriages performed before 1952. The provision discriminates against male spouses of Māori women in customary marriages who served in the armed forces prior to 1952. The Commission's determination is that this provision constitutes sex discrimination.
-       ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+       ——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
        : Consistency 2000
      :::
 
-### Right to life --- Article 6
+### Right to life — Article 6
 
 128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see [5](#tab:external_deaths_1996){reference-type="ref+label" reference="tab:external_deaths_1996"}). Data showed males had a shorter life expectancy than females: "According to the 1995--97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15--24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15--24 years) \[rate\] increased throughout the late 1980s to a peak in 1991--1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25--34 age group, and 6.8 male suicides for every female suicide in the 55--64 age group (see [6](#fig:Suicide_1996){reference-type="ref+label" reference="fig:Suicide_1996"}).
 
      ::: {#tab:external_deaths_1996}
                                              Male   Female    m/f
-       ----------------------------------- ------ -------- ------
+       ———————————-- —— ——-- ——
        Motor vehicle accidents                381      156   2.44
        Accidental drownings                    40       20   2.00
        Accidental poisonings                   16       10   1.60
@@ -629,7 +629,7 @@ date: 2026-11-25
      <figcaption>Suicide deaths by age, 1996</figcaption>
      </figure>
 
-129. ### Freedom from torture and ill-treatment --- Article 7
+129. ### Freedom from torture and ill-treatment — Article 7
 
 130. The Crimes Amendment Act 1995 made female, but not male, genital mutilation illegal in New Zealand. The report explains:
 
@@ -639,37 +639,37 @@ date: 2026-11-25
 
 #### Excerpts on circumcision from Parliamentary Debates
 
-   > **Lianne Dalziel:** I am pleased that the language is now female genital mutilation. I think there has been a tendency to use softer language to describe what has occurred ...the Queensland Law Reform Commission ...states: "Any definitive and irremediable removal of a healthy organ is a mutilation. When normal, there is absolutely no reason---medical, moral, or aesthetic---to suppress all or any part of these exterior genital organs." I think that is the case we are talking about: a definitive and irremediable removal of a healthy organ; *that is mutilation*.
+   > **Lianne Dalziel:** I am pleased that the language is now female genital mutilation. I think there has been a tendency to use softer language to describe what has occurred ...the Queensland Law Reform Commission ...states: "Any definitive and irremediable removal of a healthy organ is a mutilation. When normal, there is absolutely no reason—medical, moral, or aesthetic—to suppress all or any part of these exterior genital organs." I think that is the case we are talking about: a definitive and irremediable removal of a healthy organ; *that is mutilation*.
    > 
    > *I have to say that male circumcision fits into that category as well* and I think that during the course of the debate on this issue we need to look at whether some of the other practices that have been accepted in our culture are appropriate, as well.[^165]
      > *Emphasis added*
 
 
 
-   ------------------------------------------------------------------------
+   ————————————————————————
 
 
    > **Judith Tizard:** There are four disparate pieces of change to the law. Many other areas were brought to the committee's attention by submissioners, and they asked why we were not doing them. For example, we had a very good submission by Kenneth McGrath of the Department of Anatomy in the School of Medicine at the University of Auckland. *He wanted to know why we were so concerned about female genital mutilation while we completely ignored the issue of male genital mutilation, commonly called circumcision.* He said that only one rigorous study has ever been made of the consequences of circumcision to baby boys, and it was found that there was an astounding rate of 24 percent of serious complications. If the Government is seriously concerned about these sorts of practices on young people, then it is beyond me why it allows baby boys to be routinely mutilated, often without anaesthetic, for no provable medical or other reason. *I really wonder whether the human rights legislation should not be brought in to apply in this area as well.* I recognise that religious reasons are quoted for male circumcision, but the effect of that operation on baby boys is just as awful as some forms of female circumcision on baby girls.[^166] 
    > *Emphasis added*
-------------------------------------------------------------------------
+————————————————————————
 
 
    > **Jill White (Manawatu):** Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.[^166]
      > *Emphasis added*
 
- ------------------------------------------------------------------------
+ ————————————————————————
 
 
    > **Jill White (Manawatu):**: I also want to bring to notice that some very important submissions were made. One, for example,was from a member of the department of anatomy in Auckland who said that *there is no medical justification for male genital mutilation in the absence of unequivocal clinical indications*, which are rare and which are normally treated by non-surgical methods in the first instance. In the eyes of a number of people this is an infliction of unnecessary pain on children who are in no position to say: "No thank you, I do not want this to happen to my body." Some would say that both female and male genital mutilations are forms of child abuse. It is important that that aspect be mentioned in this third reading debate. It is an issue that should be discussed and debated in our society.[^167]
      >
      > *Emphasis added*
-------------------------------------------------------------------------
+————————————————————————
 
 
 132. The Human Rights Committee says: "In States parties where the practice of genital mutilation exists information on its extent and on measures to eliminate it should be provided",[^168] and the "obligation of States parties to protect children (art. 24) should be carried out equally for boys and girls. States parties should report on measures taken to ensure that girls are treated equally to boys ...in health care, and provide the Committee with disaggregated data in this respect."[^169]
      Despite the obligation to report on male genital mutilation (non-therapeutic circumcision), the public debate, and high prevalence rate compared to female genital mutilation, the Ministry failed to include it in its report.
 
-### Equal rights between men and women --- Article 3
+### Equal rights between men and women — Article 3
 
 133. Men's issues were omitted from the section on equal rights between men and women (Article 3). It describes New Zealand's 1998 CEDAW report as comprehensively covering Article 3:
 
@@ -687,38 +687,38 @@ date: 2026-11-25
 
 136. In its concluding observations on New Zealand's fourth report, the Human Rights Committee stipulated that New Zealand's fifth report should adhere to the revised guidelines (CCPR/C/66/GUI/Rev.1).[^171] However, the fifth report was prepared using the old guidelines (CCPR/C/20/Rev.2).[^172] The updated guidelines made changes that explicitly included men: "The situation regarding the equal enjoyment of Covenant rights by men and women should be specifically addressed."[^173]
 
-### Equality under the law --- Article 26 
+### Equality under the law — Article 26 
 
 137. Prior to this report, the Crimes Amendment Act 2005 removed the gendered provisions of the Crimes Act 1961 pertaining to sexual crimes, closing the gap in boys' protection from female-perpetrated sexual assault. Additionally, the Act also allowed male victims of female-perpetrated sexual abuse to access ACC funds for counselling.[^174]
 
-138. The Bill's explanatory notes explain the importance of equality under the law regarding sex offences: "\[T\]he Bill proposes that all sex offences be expressed and applied in a sex-neutral manner ...The expectation is consistent with a key principle of our democratic society---that everyone is equal in the eyes of the law."[^175] The notes highlight the discrimination for male victims: "It is not satisfactory to continue with the status quo. There is increased awareness of the inequity of young males not being able to seek redress in situations where female victims can."[^176]
+138. The Bill's explanatory notes explain the importance of equality under the law regarding sex offences: "\[T\]he Bill proposes that all sex offences be expressed and applied in a sex-neutral manner ...The expectation is consistent with a key principle of our democratic society—that everyone is equal in the eyes of the law."[^175] The notes highlight the discrimination for male victims: "It is not satisfactory to continue with the status quo. There is increased awareness of the inequity of young males not being able to seek redress in situations where female victims can."[^176]
 
 139. In a March 2004 press release, Justice Minister Phil Goff stated that "\[t\]he most significant impact of this change will be that women will be able to be prosecuted under Section 134 of the Crimes Act for sexual conduct with underage boys."[^177] He later emphasised that the legislation "is a key part of the Government's overall agenda against the exploitation of children. It sends the unequivocal overall message to any paedophile that their predatory behaviour will not be tolerated."[^178]
 
-140. This significant improvement in the equal rights of men and boys was omitted from the fifth report despite the Justice Minister highlighted its importance and the Human Rights Committee asked about measures to prevent child abuse.[^179] It is absent from the section on equality under the law or the section on children's rights.[^180] The omission is particularly striking because the section on children's rights does include another modification to the Crimes Act 1961 --- a provision that prohibits parents' use of unreasonable force when disciplining their children.[^181]
+140. This significant improvement in the equal rights of men and boys was omitted from the fifth report despite the Justice Minister highlighted its importance and the Human Rights Committee asked about measures to prevent child abuse.[^179] It is absent from the section on equality under the law or the section on children's rights.[^180] The omission is particularly striking because the section on children's rights does include another modification to the Crimes Act 1961 — a provision that prohibits parents' use of unreasonable force when disciplining their children.[^181]
 
 141. The report covers discrimination against various groups in a table covering 2000--2006. Data for men were only included in 2006. 30% of respondents think men face a great deal or some discrimination, compared to 38% for women.[^182]
 
 142. There was no mention of laws that discriminate against men, as discussed above in paragraph 124.
 
-### Right to life --- Article 6
+### Right to life — Article 6
 
 143. There were positive developments regarding men's right to life during the reporting period. Men's life expectancy gap decreased, and while the report provides sex-disaggregated life expectancy statistics,[^183] there is no discussion of the decrease in the disparity for men (see figure[1](#fig:life_expectancy_52-19)). In contrast, the report highlights women's life expectancy[^184], and Māori life expectancy[^185] in other sections. Additionally, the male suicide rate declined from its peak in the 1990s (see figure [4](#fig:suicide_rate_50-21)), however, this is not mentioned in the report.
 
-### Justice system --- Articles 9 and 10
+### Justice system — Articles 9 and 10
 
 144. In 1999, the Ministry released an analysis of sentencing in New Zealand that found that males receive harsher treatment than females in the justice system:
 
-------------------------------------------------------------------------
+————————————————————————
    > **11.3.4 Effects of gender**
    >
    > Gender "is not in and of itself a justification for discriminating between offenders". Yet, the results of the multivariate modelling show that females are more likely than males to receive community service, community programme or no sentence and less likely to receive a prison sentence, periodic detention or a monetary penalty. Thus, gender differences in sentencing persist even after taking account of differences in the type and seriousness of the offence committed (e.g. the average seriousness of offences committed by women is lower than for men) and in the extent of previous offending (e.g. women have fewer previous convictions on average; section 3.1). Indeed, gender is the amongst the most significant variables influencing the probability of receiving a community service sentence or a monetary penalty.[^186]
   
-   ------------------------------------------------------------------------
+   ————————————————————————
 
    Arbitrary factors like gender affecting sentencing decisions violates Article 9 of the ICCPR. Nevertheless, this demonstrable disparity for men was omitted from the report.
 
-### Equal rights between men and women --- Article 3
+### Equal rights between men and women — Article 3
 
 145. The report covers Article 3 of the ICCPR (equal rights between men and women) in paragraphs 89--130. The majority of the content focuses on women's rights covering topics such as the Action Plan for New Zealand Women, women in leadership, legislative and non-legislative measures to ensure Equal Employment Opportunities for women, parental leave, the gender pay gap, women in Parliament and the Judiciary, and reservations to CEDAW. The report only obliquely mentions men's educational outcomes and paternity leave, and only within the context of women's rights:
 
@@ -741,7 +741,7 @@ date: 2026-11-25
 
 150. Another limitation of the simplified reporting procedure is that the Committee does not share the same obligation as the Ministry to ensure men equally enjoy their rights. Instead, the LOIPR reflects the particular interests and priorities of the Human Rights Committee. For example, while the LOIPR requested more information about violence against women,[^191] it did not ask about violence against men. Similarly, it asks about "the disproportionately high incarceration rate of Māori, in particular women." However, this overlooks the fact that in 2013, there were nine times as many Māori men as Māori women among sentenced prisoners (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).[^192]
 
-### Equality under the law --- Article 26 
+### Equality under the law — Article 26 
 
 151. The LOIPR asks about measures taken to revise discriminatory laws:
 
@@ -776,13 +776,13 @@ date: 2026-11-25
 160. Paragraphs 207--217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).
 
      ::: {#tab:prison_2013}
-       -------------------------------- ---------- ------- ---------- -------
+       ——————————-- ———- ——- ———- ——-
                                            Male              Female   
                                          European   Māori   European   Māori
        Percent of sentenced prisoners      33%       58%       3%       6%
        Percent of general population       36%       7%       38%       8%
        Over-representation                0.93x     8.04x    0.08x     0.82x
-       -------------------------------- ---------- ------- ---------- -------
+       ——————————-- ———- ——- ———- ——-
 
        : Prison over-representation, 2013
      :::
@@ -791,7 +791,7 @@ date: 2026-11-25
 
      Figures indicative only
 
-### Equal rights between men and women --- Article 3
+### Equal rights between men and women — Article 3
 
 161. The Ministry again relied on CEDAW to cover its article 3 reporting. Men's issues are omitted.
 
@@ -835,7 +835,7 @@ date: 2026-11-25
 
      ::: {#tab:ICESCR90_7}
        Life expectancy (years)                                                           
-       ------------------------- ------------------- ------- -------- ------------------ --------
+       ————————- ——————- ——- ——-- —————— ——--
                                                        Māori            Total population 
        Period                     Exact age (years)     Male   Female               Male   Female
        1975-77                            0            63.35                       69.01    75.45
@@ -862,7 +862,7 @@ date: 2026-11-25
 
      ::: {#tab:deaths-1985}
                                                    Male   Female  Relative risk for males
-       ----------------------------------------- ------ -------- -------------------------
+       —————————————-- —— ——-- ————————-
        Motor vehicle accidents                      516      231            2.2
        Accidental drownings                         115       18            6.4
        Accidental poisonings                         11        5            2.2
@@ -890,7 +890,7 @@ date: 2026-11-25
      >
      > Men are more accident prone, especially in early adulthood. This is evidenced in the statistics relating to young men in motor vehicle accidents, but is also a reflection of men's exposure to danger in the workplace, as well as risk-taking activity (for example, in recreation) and a high level of interpersonal violence.[^211]
 
-170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]  This claim --- that there is no discrimination --- is contradicted by contemporaneous reports.  For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]  Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see table [4](#tab:c2000_discrimiantion)).
+170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]  This claim — that there is no discrimination — is contradicted by contemporaneous reports.  For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]  Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see table [4](#tab:c2000_discrimiantion)).
 
 171. The report omits the issue of boys falling behind girls in education. The New Zealand Year Book 1985 describes the situation:
 
@@ -940,7 +940,7 @@ date: 2026-11-25
 
      ::: {#tab:deaths-1996}
                                              Male   Female  Relative risk for males
-       ----------------------------------- ------ -------- -------------------------
+       ———————————-- —— ——-- ————————-
        Motor vehicle accidents                381      156            2.4
        Accidental drownings                    40       20            2.0
        Accidental poisonings                   16       10            1.6
@@ -969,7 +969,7 @@ date: 2026-11-25
 
      > During the end of the reporting period 34 per cent of students left school without upper secondary qualifications (that is, less than a Sixth Form Certificate). These young people are subsequently disadvantaged in the labour market. Low educational achievement has an impact on the health of the society and economy.[^235]
 
-### Article 3 --- Equal rights between men and women
+### Article 3 — Equal rights between men and women
 
 181. The report refers to a CEDAW report for further information on equals rights between men and women (Article 3):
 
@@ -1001,11 +1001,11 @@ date: 2026-11-25
 
 185. In 2000, the Committee on Economic, Social and Cultural Rights released General Comment 14 on the right to the highest attainable standard of health. The Comment was written to "\[assist\] States parties' implementation of the Covenant and the fulfilment of their reporting obligations".[^242] Paragraphs 18--20 emphasise New Zealand's obligations for equality and non-discrimination in health-related matters for women and men. Paragraph 20 highlights the importance of identifying and remedying health inequalities between women and men:
 
-   ------------------------------------------------------------------------
+   ————————————————————————
   > **Gender perspective**
    >
    > The Committee recommends that States integrate a gender perspective in their health-related policies, planning, programmes and research in order to promote better health for both women and men. A gender-based approach recognizes that biological and sociocultural factors play a significant role in influencing the health of men and women. The disaggregation of health and socio-economic data according to sex is essential for identifying and remedying inequalities in health.[^243]
- ------------------------------------------------------------------------
+ ————————————————————————
 
 ### Issues affecting men and boys
 
@@ -1029,7 +1029,7 @@ date: 2026-11-25
 
      ::: {#tab:Independent_Life_Expectancy_2006}
                                   Males   Females
-       ------------------------- ------- ---------
+       ————————- ——- ———
        Non-Maori                  68.8     70.4
        Maori                       62      64.2
        Difference from maximum           
@@ -1059,14 +1059,14 @@ date: 2026-11-25
 
 
 
-  >------------------------------------------------------------------------
+  >————————————————————————
      > **9. Vulnerable and disadvantaged groups**
      >
      > **(a) Young women**
      >
      > Young women are, on average, achieving higher qualification levels in secondary education than young men. In 2006, 64.5 percent of all female school leavers had qualifications higher than NCEA level one, compared with 55.8 percent of all male school leavers. Young women are more likely to hold a tertiary qualification than young men. In 2004, 22.8 percent of women in the 25 to 34 age group held a tertiary qualification (bachelor degree or higher) compared with 20 percent of men. The Ministry of Education is undertaking work to redress this imbalance and lower levels of achievement of boys and young men and has established a reference group, Boys' Educational Achievement Reference Group.[^251]
   >
-   > ------------------------------------------------------------------------
+   > ————————————————————————
 
 
 192. The section on social security[^252] omits the findings of the Human Rights Commission that several social security laws discriminate against men.[^253]
@@ -1091,7 +1091,7 @@ date: 2026-11-25
 
 198. The report includes discussion of paternity leave and issues for fathers,[^264] for example: "Employers typically accommodate longer-term changes in working patterns for mothers on their return to work, but tend only to be supportive of changes to fathers' working patterns around the time of the birth or adoption."[^265]
 
-### Article 3 --- Equal rights between men and women
+### Article 3 — Equal rights between men and women
 
 199. The report's section on on equal rights between men and women (Article 3) omits men's human rights issues. It discusses New Zealand lifting its remaining reservations to CEDAW, that is, maternity leave and women's participation in combat roles.[^266]
 
@@ -1104,17 +1104,17 @@ date: 2026-11-25
 201. The Ministry's fourth ICESCR report used the simplified reporting procedure. It covers the period from January 2011 to May 2017.
 
 202. The List of Issues for the fourth ICESCR report requested information about obstacles to gender equality:
-	   > -----------------------------------------------------------------------
-	   > **Article 3 --- Equal rights of men and women**
+	   > ———————————————————————--
+	   > **Article 3 — Equal rights of men and women**
 	   >
 	   > Please indicate whether the implementation of the Gender Equality Declaration has helped to accelerate women's access to decision-making positions in the public and private sectors. Please provide an assessment of the remaining obstacles to the achievement of gender equality.[^269]
 	   > 
-	   > ------------------------------------------------------------------------
+	   > ————————————————————————
 
 203. During consultations on New Zealand's draft report, I provided feedback addressing this part of the LOIPR. I argued that gender inequalities affecting men and boys should be included in order to fully respond to the LOIPR:
 
 
-     > ------------------------------------------------------------------------
+     > ————————————————————————
      >
      > **Response to the draft Implementation of the International Covenant on Economic, Social and Cultural Rights**
      >
@@ -1178,7 +1178,7 @@ date: 2026-11-25
      > A positive note on equality for boys. Since the 1st of January 2017 both boys and girls are eligible for free Human papillomavirus (HPV) vaccinations. Girls have had them since 2008.
      >
      >
-     > ------------------------------------------------------------------------
+     > ————————————————————————
 
 
 204. Despite providing details on the inequalities facing men and the LOIPR explicitly requesting information on obstacles to gender equality, these issues were are not included in the report.
@@ -1187,7 +1187,7 @@ date: 2026-11-25
 
      ::: {#tab:highest_qual_215}
                               Female   Male
-       --------------------- -------- ------
+       ——————— ——-- ——
        University Entrance     48%     35%
        NCEA 3+                 61%     46%
        NCEA 2+                 83%     77%
@@ -1257,7 +1257,7 @@ date: 2026-11-25
 
      ::: {#tab:changes_from_reporting}
        Report              Paragraph  
-       ------------------ ----------- -----------------------------------------------------------------------------------------------------------------------------------------------
+       —————— ———-- ———————————————————————————————————————————————--
        2nd ICCPR report       24      Repeal of the Public Safety Conservation Act 1932, after concerns raised by the Committee about emergency powers
                               33      Review of legislation to enable ratification of UNCAT
                               34      Establishment of police complaints authority after concerns raised about police use of force.
@@ -1315,7 +1315,7 @@ date: 2026-11-25
 229. Furthermore, men and boys are denied the normative benefits of the monitoring and reporting process when their issues are omitted. Contrary to the Ministry's goal,[^311] the omission means that public servants do not understand, and consequently have not internalised, their human rights obligations to men and boys because it is not part of their organisational culture. Policy-makers are more likely to address men's human rights issues when they are able to recognise them. This lack of recognition is demonstrated by an excerpt from a 2019 cabinet paper on abuse in state care. Although men are the majority of victims, the "gender implications statement" from the paper focuses on women. The paper's authors are unaware of New Zealand's human rights obligations to men and boys, yet they refer to our human rights obligations to women.
 
 
-     > ------------------------------------------------------------------------
+     > ————————————————————————
      >
      > **Gender implications**
      >
@@ -1325,7 +1325,7 @@ date: 2026-11-25
      >
      > 89. The reasons for the under-representation of women in the survivor community is not known, but this is one of the issues that will be examined as part of the research and analysis that will be done to build a detailed narrative picture of what happened in each sector.[^312]
      >
-     > ------------------------------------------------------------------------
+     > ————————————————————————
 
 
 230. Had the Ministry monitored and reported on men's human rights since 1982, it would have supported a deeper understanding of these issues and established a normative expectation that men's rights are an important consideration for public servants.
@@ -1354,7 +1354,7 @@ date: 2026-11-25
 
 239. Had the Ministry identified the unequal protection in the law and included it in its reports, it would have been rectified earlier, protecting boys from sexual abuse. This is especially true in the Friel case. Before the incidents, Friel looked at the law to see whether it was legal for her to have sex with the boy.[^342] Furthermore, news reports since 2005[^343] show that several women have been charged with sexually assaulting boys, confirming the need for the law change.
 
-     > ------------------------------------------------------------------------
+     > ————————————————————————
      >
      > **Sex offence law changes**[^341]
      >
@@ -1376,7 +1376,7 @@ date: 2026-11-25
      >
      > Ms Dalziel told Parliament yesterday that the new law would also introduce time limits for prosecutions for sexual offences against 12 to 16-year-olds.
      >
-     > ------------------------------------------------------------------------
+     > ————————————————————————
 
 
 240. Additionally, the Crimes Amendment Act 2005 allowed male victims of female-perpetrated sexual abuse to receive ACC funding for psychotherapy. Before the amendment, funding was denied to these men because they were not victims of offences in the Crimes Act. Had the gap in the Crimes Act been identified and reported on earlier, these male victims would have been eligible for funding.
@@ -1553,7 +1553,7 @@ date: 2026-11-25
 
 286. The Ministry identified secondary purposes for monitoring and reporting: []
 
-     > ------------------------------------------------------------------------
+     > ————————————————————————
      >
      > "A consistent and coordinated approach to human rights reporting and implementation, as set out in these Guidelines, will help to fully realise the value of these processes. The Guidelines have five key goals:
      >
@@ -1567,7 +1567,7 @@ date: 2026-11-25
      >
      > -   **Human rights are embedded in our public service culture:** A solid understanding of human rights is built into our public service. Monitoring and reporting are seen not as a compliance exercise but as an important tool for quality policy work and service delivery."[^384]
      >
-     > ------------------------------------------------------------------------
+     > ————————————————————————
 
 
 287. Omitting men from the human rights monitoring and reporting process is not rationally connected to these goals. It is not inclusive, it lowers the quality of the reports, it undermines accountability, and it does not contribute to a better understanding of human rights in the public service. Specifically, omitting men from Article 3 reporting means that section will be incomplete and fail meet the goal of having an accurate, high-quality report.
@@ -1621,7 +1621,7 @@ date: 2026-11-25
 
 ## Proportional to the objective
 
-299. Finally, the Ministry must demonstrate that the effects of omitting men's and boys' human rights issues from the monitoring and reporting process are proportional to its objective. Tipping J noted: "There must be a proportionality between the effects of the limiting measure and the objective---the more severe the deleterious effects of a measure, the more important the objective must be."[^390] However, the harms caused by omitting men's human rights issues from the monitoring and reporting process outweigh the challenges to meet a word limit or respond to comments from the Human Rights Treaty Bodies. For instance, one significant effect of the Ministry's omission was delaying boys' protection from female-perpetrated sexual abuse.
+299. Finally, the Ministry must demonstrate that the effects of omitting men's and boys' human rights issues from the monitoring and reporting process are proportional to its objective. Tipping J noted: "There must be a proportionality between the effects of the limiting measure and the objective—the more severe the deleterious effects of a measure, the more important the objective must be."[^390] However, the harms caused by omitting men's human rights issues from the monitoring and reporting process outweigh the challenges to meet a word limit or respond to comments from the Human Rights Treaty Bodies. For instance, one significant effect of the Ministry's omission was delaying boys' protection from female-perpetrated sexual abuse.
 
 300. Furthermore, because the Ministry's omission of men's human rights issues has occurred in every report since 1982, the cumulative effects are more severe than those of isolated instances of omission.
 
@@ -1657,7 +1657,7 @@ date: 2026-11-25
 
 ### Example policy
 
-   ------------------------------------------------------------------------
+   ————————————————————————
 
    **Policy to include men's human rights in monitoring and reporting:**
 
@@ -1707,7 +1707,7 @@ date: 2026-11-25
 
    4.  Maintaining institutional knowledge: Institutional knowledge of men's human rights should be maintained in an easily searchable and accessible database of men's human rights issues. This is essential for monitoring progressive realisation of rights.
 
-   ------------------------------------------------------------------------
+   ————————————————————————
 
 ## Website
 
@@ -1737,7 +1737,7 @@ date: 2026-11-25
 
   
 | Short name                 | Full name                                                                            |
-|----------------------------|--------------------------------------------------------------------------------------|
+|—————————-|————————————————————————————--|
 | CPAG                       | Child Poverty Action Group Inc (CPAG) v The Attorney-General [2013] NZCA 402         |
 | Adoption Action            | Adoption Action Inc v Attorney-General [2016] NZHRRT 9                               |
 | Atkinson                   | Ministry Of Health v Atkinson & Ors [2012] NZCA 184                                  |
@@ -1749,7 +1749,7 @@ date: 2026-11-25
 | Moncrief-Spittle           | Malcolm Bruce Moncrief-Spittle v Regional Facilities Auckland Ltd [2022] NZSC 138    |
 | New Health                 | New Health New Zealand Incorporated v South Taranaki District Council [2018] NZSC 59 |
 | Smith v Air New Zealand    | Valerie Joan Smith v Air New Zealand Ltd [2011] NZCA 20                              |
-  ------------------------- ----------------------------------------------------------------------------------------
+  ————————- —————————————————————————————-
 
 
 
@@ -2071,7 +2071,7 @@ date: 2026-11-25
 
 [^159]: At 5.
 
-[^160]: See Section 4.5.4, Equality under the law --- Article 26.
+[^160]: See Section 4.5.4, Equality under the law — Article 26.
 
 [^161]: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html).
 
