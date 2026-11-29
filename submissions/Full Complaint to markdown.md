@@ -600,7 +600,8 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
      <figcaption>Suicide deaths by age, 1996</figcaption>
      </figure>
 
-129. ### Freedom from torture and ill-treatment — Article 7
+129. 
+### Freedom from torture and ill-treatment — Article 7
 
 130. The Crimes Amendment Act 1995 made female, but not male, genital mutilation illegal in New Zealand. The report explains:
 
@@ -613,27 +614,20 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
    > **Lianne Dalziel:** I am pleased that the language is now female genital mutilation. I think there has been a tendency to use softer language to describe what has occurred ...the Queensland Law Reform Commission ...states: "Any definitive and irremediable removal of a healthy organ is a mutilation. When normal, there is absolutely no reason—medical, moral, or aesthetic—to suppress all or any part of these exterior genital organs." I think that is the case we are talking about: a definitive and irremediable removal of a healthy organ; *that is mutilation*.
    > 
    > *I have to say that male circumcision fits into that category as well* and I think that during the course of the debate on this issue we need to look at whether some of the other practices that have been accepted in our culture are appropriate, as well.[^165]
-     > *Emphasis added*
-
-
-
-   ------------------------------------------------------------------------
-
+ > *Emphasis added*
+  ------------------------------------------------------------------------
 
    > **Judith Tizard:** There are four disparate pieces of change to the law. Many other areas were brought to the committee's attention by submissioners, and they asked why we were not doing them. For example, we had a very good submission by Kenneth McGrath of the Department of Anatomy in the School of Medicine at the University of Auckland. *He wanted to know why we were so concerned about female genital mutilation while we completely ignored the issue of male genital mutilation, commonly called circumcision.* He said that only one rigorous study has ever been made of the consequences of circumcision to baby boys, and it was found that there was an astounding rate of 24 percent of serious complications. If the Government is seriously concerned about these sorts of practices on young people, then it is beyond me why it allows baby boys to be routinely mutilated, often without anaesthetic, for no provable medical or other reason. *I really wonder whether the human rights legislation should not be brought in to apply in this area as well.* I recognise that religious reasons are quoted for male circumcision, but the effect of that operation on baby boys is just as awful as some forms of female circumcision on baby girls.[^166] 
    > *Emphasis added*
 ------------------------------------------------------------------------
 
-
    > **Jill White (Manawatu):** Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.[^166]
-     > *Emphasis added*
-
+ > *Emphasis added*
  ------------------------------------------------------------------------
 
-
    > **Jill White (Manawatu):**: I also want to bring to notice that some very important submissions were made. One, for example,was from a member of the department of anatomy in Auckland who said that *there is no medical justification for male genital mutilation in the absence of unequivocal clinical indications*, which are rare and which are normally treated by non-surgical methods in the first instance. In the eyes of a number of people this is an infliction of unnecessary pain on children who are in no position to say: "No thank you, I do not want this to happen to my body." Some would say that both female and male genital mutilations are forms of child abuse. It is important that that aspect be mentioned in this third reading debate. It is an issue that should be discussed and debated in our society.[^167]
-     >
-     > *Emphasis added*
+ >
+ > *Emphasis added*
 ------------------------------------------------------------------------
 
 
@@ -644,9 +638,9 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 133. Men's issues were omitted from the section on equal rights between men and women (Article 3). It describes New Zealand's 1998 CEDAW report as comprehensively covering Article 3:
 
-     > Developments in the equal rights of men and women to the enjoyment of all civil and political rights during the report period are comprehensively covered by New Zealand's combined Third and Fourth Report to the Committee on the Elimination of All Forms of Discrimination against Women submitted in February 1998.[^170]
+ > Developments in the equal rights of men and women to the enjoyment of all civil and political rights during the report period are comprehensively covered by New Zealand's combined Third and Fourth Report to the Committee on the Elimination of All Forms of Discrimination against Women submitted in February 1998.[^170]
 
-     However, a CEDAW report cannot comprehensively cover Article 3 of the ICCPR because CEDAW focuses entirely on women's rights. This framing indicates the Ministry did not consider men's issues when writing the report.
+ However, a CEDAW report cannot comprehensively cover Article 3 of the ICCPR because CEDAW focuses entirely on women's rights. This framing indicates the Ministry did not consider men's issues when writing the report.
 
 134. The section on Article 3 covers several topics: the representation of women in parliament, legislation to protect women from discrimination, including the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987 and judicial decisions relating to discrimination and sexual harassment against women. It also includes the gender pay gap, equal employment opportunities for women, non-legislative initiatives to support women in the workforce, and women's experience and treatment in the justice system.
 
