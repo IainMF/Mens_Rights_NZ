@@ -1,11 +1,5 @@
+# Complaint regarding New Zealand Ministry of Justice reporting to UN Treaty Bodies
 
-
-
-------------------------------------------------------------------------
-
-Contact: `iain.m.fergusson@gmail.com`
-
-------------------------------------------------------------------------
 # Introduction
 
 1.  The Ministry of Justice (the "Ministry") reports to the United Nations under the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). Under Article 3 of both the ICCPR and the ICESCR, the Ministry is obligated to ensure that men enjoy their rights equally with women, and to report on instances where men do not equally enjoy their rights.[^1] However, the Ministry discriminated against men and boys by omitting significant men's human rights issues from its reports. These omissions include: boys' lack of protection from female-perpetrated sexual abuse, laws that explicitly discriminate against men, and significantly higher rates of suicide among men, particularly young men. In contrast, the reports include significant issues for women and girls.
