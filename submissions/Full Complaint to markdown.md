@@ -1,3 +1,11 @@
+
+
+
+------------------------------------------------------------------------
+
+Contact: `iain.m.fergusson@gmail.com`
+
+------------------------------------------------------------------------
 # Introduction
 
 1.  The Ministry of Justice (the "Ministry") reports to the United Nations under the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). Under Article 3 of both the ICCPR and the ICESCR, the Ministry is obligated to ensure that men enjoy their rights equally with women, and to report on instances where men do not equally enjoy their rights.[^1] However, the Ministry discriminated against men and boys by omitting significant men's human rights issues from its reports. These omissions include: boys' lack of protection from female-perpetrated sexual abuse, laws that explicitly discriminate against men, and significantly higher rates of suicide among men, particularly young men. In contrast, the reports include significant issues for women and girls.
@@ -120,7 +128,7 @@
 
 34. Article 2(1), 3, and 26 of the ICCPR require "not only measures of protection but also affirmative action designed to ensure the positive enjoyment of rights."[^33] New Zealand's "obligation to protect under article 3 of ICESCR includes ...the adoption of administrative measures and programmes, as well as the establishment of public institutions, agencies and programmes to protect ...against discrimination."[^34] Consequently, New Zealand is obligated to take positive steps, including monitoring and reporting, to ensure that men enjoy their rights.
 
-35. Additionally, New Zealand must "integrate into national plans of action for human rights appropriate strategies to ensure the equal right of men and women to the enjoyment of economic, social and cultural rights"[^35] "These strategies should be based on the systematic identification of policies, programmes and activities relevant to the situation and context within the State, as derived from the normative content of article 3 of the Covenant".
+35. Additionally, New Zealand must "integrate into national plans of action for human rights appropriate strategies to ensure the equal right of men and women to the enjoyment of economic, social and cultural rights"[^35] "These strategies should be based on the systematic identification of policies, programmes and activities relevant to the situation and context within the State, as derived from the normative content of article 3 of the Covenant".[^35]
 ## Reporting purpose 
 
 36. "\[T\]he ultimate goal of reporting is to improve the situation of right-holders at national level".[^36] It is not just a "procedural matter designed solely to satisfy each State party's formal obligation to report to the appropriate international monitoring body."[^37] A Cabinet Paper explains that one way "we identify and prioritise areas for improvement is through engagement with the international human rights system ...Human rights monitoring and reporting ensures New Zealand meets our international obligations but it also delivers concrete benefits for New Zealand."[^38]
@@ -157,12 +165,12 @@
 
 40. To fully and accurately report on Article 3 --- equal rights between men and women --- the Ministry's reports must include inequalities affecting both men and women. Reports are required "to give full attention to ...\[m\]easures taken, difficulties encountered and progress achieved, under article 3".[^54] They "should give specific information in their reports about all measures, legislative or otherwise, designed to implement their undertaking under \[Article 3\]".[^55] They should provide sufficient information on "what measures, in addition to purely legislative measures of protection, have been or are being taken to give effect to the precise and positive obligations under article 3 and to ascertain what progress is being made or what factors or difficulties are being met in this regard."[^56]
 
-41. The Ministry's reports should pay special attention to "laws or measures which inherently draw a distinction between men and women". In addition to such laws, "the Committee wishes to know if there remain any problems of discrimination in fact".[^57] Reports should include "information on those aspects of tradition, history, cultural practices and religious attitudes which jeopardize, or may jeopardize, compliance with article 3, and indicate what measures they have taken or intend to take to overcome such factors".[^58]
+41. The Ministry's reports should pay special attention to "laws or measures which inherently draw a distinction between men and women".[^55] In addition to such laws, "the Committee wishes to know if there remain any problems of discrimination in fact".[^57] Reports should include "information on those aspects of tradition, history, cultural practices and religious attitudes which jeopardize, or may jeopardize, compliance with article 3, and indicate what measures they have taken or intend to take to overcome such factors".[^58]
 ### Article 3 & other articles
 
 42. Article 3 applies to the other rights in each Covenant, as a result the Ministry's reports should include issues affecting men and boys, and women and girls, when discussing those rights. "In order to fulfil the obligation set forth in article 3, States parties should take account of the factors which impede the equal enjoyment by women and men of each right specified in the Covenant."[^59]
 
-43. ICCPR General Comment 28 contains many examples of the kind of reporting required for the various Covenant rights to ensure women and girls equally enjoy these rights under Article 3. Although General Comment 28 does not provide explicit examples for reporting issues affecting men and boys, New Zealand still has an obligation to report on their rights under Article 3. General Comment 28 clearly states that reports should provide sufficient information to determine whether men enjoy their rights equally with women. For example:
+43. ICCPR General Comment 28 contains many examples of the kind of reporting required for the various Covenant rights to ensure women and girls equally enjoy these rights under Article 3.[^59] Although General Comment 28 does not provide explicit examples for reporting issues affecting men and boys, New Zealand still has an obligation to report on their rights under Article 3. General Comment 28 clearly states that reports should provide sufficient information to determine whether men enjoy their rights equally with women. For example:
 
     > As regards articles 7 and 10, States parties must provide all information relevant to ensuring that the rights of persons deprived of their liberty are protected on equal terms for men and women.[^60]
     >
@@ -170,7 +178,7 @@
     >
     > States parties should provide information to enable the Committee to ascertain whether access to justice and the right to a fair trial, provided for in article 14, are enjoyed by women on equal terms with men.[^61]
 
-44. Articles 2, 3, and 26 of the ICCPR require New Zealand to protect boys and girls from discrimination. Furthermore, Article 24 requires New Zealand to provide special protection to boys and girls without discrimination. The Human Rights Committee emphasises the "obligation of States parties to protect children (art. 24) should be carried out equally for boys and girls."[^62] As such, "\[r\]eports by States parties should indicate how legislation and practice ensure that measures of protection are aimed at removing all discrimination in every field".[^63] Also, "States parties should report on measures taken to ensure that girls are treated equally to boys in education, in feeding and in health care, and provide the Committee with disaggregated data in this respect." The Committee warns that "reports submitted by States parties often ...*supply inadequate information* on the way in which children are afforded enjoyment of their right to a special protection."[^64]
+44. Articles 2, 3, and 26 of the ICCPR require New Zealand to protect boys and girls from discrimination. Furthermore, Article 24 requires New Zealand to provide special protection to boys and girls without discrimination. The Human Rights Committee emphasises the "obligation of States parties to protect children (art. 24) should be carried out equally for boys and girls."[^62] As such, "\[r\]eports by States parties should indicate how legislation and practice ensure that measures of protection are aimed at removing all discrimination in every field".[^63] Also, "States parties should report on measures taken to ensure that girls are treated equally to boys in education, in feeding and in health care, and provide the Committee with disaggregated data in this respect."[^62] The Committee warns that "reports submitted by States parties often ...*supply inadequate information* on the way in which children are afforded enjoyment of their right to a special protection."[^64]
 ### Monitoring
 
 45. Monitoring is a prerequisite for reporting and an obligation in its own right.
@@ -278,7 +286,7 @@
 79. Some laws imposed health and safety requirements on women, for example, by prohibiting women from doing dangerous work. This discriminated against women by restricting their employment opportunities, and against men by placing the burden of dangerous work on them. For example, the Factories Act 1946 prohibited women from melting, casting, or doing other work with lead. Additionally, the International Labour Organisation Underground Work (Women) Convention prohibited women from working underground in mines. Consequently, several laws enforced this prohibition, such as the Mining Act 1971, and the Quarries and Tunnels Act 1982. New Zealand denounced the convention on 23 June 1987.
 ### Right to life --- Article 6
 
-80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975--77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths, and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
+80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975--77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
 
     <figure id="fig:life_expectancy_52-19">
     <p>Source: <a href="https://www.stats.govt.nz/topics/life-expectancy/" class="uri">https://www.stats.govt.nz/topics/life-expectancy/</a></p>
@@ -490,7 +498,7 @@
      > ------------------------------------------------------------------------
     
 
-111. The report omitted several unequal laws mentioned in the analysis of the first report. Male-assaults-female is not mentioned in the report even though the Crimes Bill 1989, (152-1) proposed removing 'male-assaults-female' from the criminal law, and the Crimes Consultative Committee did not object. Other omissions include: infanticide (which imposes more severe penalties on men), adoption laws placing more restrictions on men wishing to adopt female children, and fewer social security benefits for men.
+111. The report omitted several unequal laws mentioned in the analysis of the first report. Male-assaults-female is not mentioned in the report even though the Crimes Bill 1989, (152-1) proposed removing 'male-assaults-female' from the criminal law, and the Crimes Consultative Committee did not object.[^137] Other omissions include: infanticide (which imposes more severe penalties on men), adoption laws placing more restrictions on men wishing to adopt female children, and fewer social security benefits for men.
 
 ### Freedom from torture and ill-treatment --- Article 7
 
@@ -647,7 +655,7 @@
 ------------------------------------------------------------------------
 
 
-   > **Jill White (Manawatu):** Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.
+   > **Jill White (Manawatu):** Like my colleague earlier, *I was very interested to read material the select committee received about male mutilation, or male circumcision*, as some people call it. It does raise some very valid questions about this practice and whether under natural justice, to say nothing of under our human rights legislation, *we should consider legislating against the practice*. As has been stated, there have apparently been some horrific consequences for male babies as a result of circumcision for no good medical reason.[^166]
      > *Emphasis added*
 
  ------------------------------------------------------------------------
@@ -744,7 +752,7 @@
 
 152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see table [4](#tab:c2000_discrimiantion)). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
 
-153. As previously discussed, the male--assaults--female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male--assaults--female after its review of offences against the person.[^194] The Law Commission raised several issues with male--assaults--female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male--assaults--female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."
+153. As previously discussed, the male--assaults--female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male--assaults--female after its review of offences against the person.[^194] The Law Commission raised several issues with male--assaults--female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male--assaults--female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."[^194]
 
 154. Several of the Ministry's reports[^195] and supplemental information submitted to the United Nations provide statistics for *male-assaults-female*. The Ministry's reporting of these statistics shows that it was not ignorant of this discriminatory law; rather, it failed to identify it as a violation of men's right to equality under the law.
 
@@ -1148,7 +1156,7 @@
      > >
      > > -   large disparities exist among boys in literacy and these tend to be wider spread than those for girls
      > >
-     > > -   boys are over-represented in the lower end of the literacy results distribution."
+     > > -   boys are over-represented in the lower end of the literacy results distribution."[^274]
      >
      > **Domestic Violence**
      >
@@ -1196,7 +1204,7 @@
 
 ## Current monitoring 
 
-207.    The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
+207.    The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."[^279]  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
 
 208. The monitoring website allows sorting recommendations by various categories such as "Affected persons" [^282] and "Human rights issues".[^283] Examples of affected persons include: children and young people; Māori; persons deprived of their liberty; persons with disabilities; and women and girls. Examples of human rights issues include: equality and non-discrimination; human rights and criminal justice; indigenous rights and rights of ethnic minorities; right to a remedy; rights of persons with disabilities; and rights of women and girls.
 
@@ -1274,17 +1282,17 @@
 
 ### Deepens our understanding of the human rights situation & our obligations
 
-218. Many of the benefits of monitoring and reporting occur before feedback from Human Rights Treaty Bodies. The process increases the government's knowledge and understanding of human rights issues by bringing "more critical eyes to the status quo, ultimately revealing previously unnoticed gaps in rights protections." This deepens the understanding of New Zealand's human rights issues and how they relate to international treaty obligations. Indeed, "officials participating in the preparation, presentation, discussion, and follow-up associated with reporting come to understand \[their international human rights\] treaty obligations." When officials recognise and understand human rights issues and the government's obligations, the issues are more likely to be addressed. Flagging issues as *human rights issues* provides an additional impetus to solve them, even if officials were previously aware of them.
+218. Many of the benefits of monitoring and reporting occur before feedback from Human Rights Treaty Bodies. The process increases the government's knowledge and understanding of human rights issues by bringing "more critical eyes to the status quo, ultimately revealing previously unnoticed gaps in rights protections."[^298] This deepens the understanding of New Zealand's human rights issues and how they relate to international treaty obligations. Indeed, "officials participating in the preparation, presentation, discussion, and follow-up associated with reporting come to understand \[their international human rights\] treaty obligations."[^298] When officials recognise and understand human rights issues and the government's obligations, the issues are more likely to be addressed. Flagging issues as *human rights issues* provides an additional impetus to solve them, even if officials were previously aware of them.
 
 219. The monitoring and reporting process also has a normative function. It creates a culture among public servants where addressing human rights issues an important goal. This aligns with the Ministry's goal to embed human rights in New Zealand's public service culture.[^301]
 
-220. The process also contributes to the public's understanding of their human rights and fosters a "healthy and sustainable national dialogue that strengthens the national human rights protection system."[^302] It improves rights-holders' capacity to advocate for their rights and establishes an expectation that the issues included in reports will be addressed. "Committees' concluding recommendations further provide domestic constituencies with information to evaluate their state's treaty compliance, focusing domestic pressure on the government to perform better."
+220. The process also contributes to the public's understanding of their human rights and fosters a "healthy and sustainable national dialogue that strengthens the national human rights protection system."[^302] It improves rights-holders' capacity to advocate for their rights and establishes an expectation that the issues included in reports will be addressed. "Committees' concluding recommendations further provide domestic constituencies with information to evaluate their state's treaty compliance, focusing domestic pressure on the government to perform better."[^298]
 
 ### Supports policy work and service delivery
 
-221. "Monitoring and reporting are ...an important tool for quality policy work and service delivery." [^303] The monitoring and reporting process identifies the factors and difficulties preventing people from enjoying their human rights. Furthermore, it contributes to an informed, "data-driven public service", [^304] resulting in improved decision-making. This, in turn, leads to better outcomes and improved well-being for New Zealanders.
+221. "Monitoring and reporting are ...an important tool for quality policy work and service delivery."[^301]  [^303] The monitoring and reporting process identifies the factors and difficulties preventing people from enjoying their human rights. Furthermore, it contributes to an informed, "data-driven public service",[^301]  [^304] resulting in improved decision-making. This, in turn, leads to better outcomes and improved well-being for New Zealanders.
 
-222. The Ministry of Justice is part of the International Human Rights Governance Group.[^305] One of the group's functions is to provide policy advice, such as "the incorporation of the core human rights treaties into domestic law and policy, including any gaps, inconsistencies or systemic issues". The Governance Group also builds the public service's capability to identify areas for human rights improvement and advises on human rights policy. If the Ministry's monitoring and reporting of men's human rights issues is inadequate, then the Governance Group will remain unaware of the issues and will be unable to perform these functions properly.
+222. The Ministry of Justice is part of the International Human Rights Governance Group.[^305] One of the group's functions is to provide policy advice, such as "the incorporation of the core human rights treaties into domestic law and policy, including any gaps, inconsistencies or systemic issues".[^305] The Governance Group also builds the public service's capability to identify areas for human rights improvement and advises on human rights policy. If the Ministry's monitoring and reporting of men's human rights issues is inadequate, then the Governance Group will remain unaware of the issues and will be unable to perform these functions properly.
 
 ### Supports rule of law, legislation development & the courts
 
@@ -1293,7 +1301,7 @@
 224. The reporting process has led to legislative changes. For example, "As a consequence of comments made by the Human Rights Committee during examination of New Zealand's report in 1983, Regulation 97(4) of the Penal Institutions Regulations 1961 under which an inmate could be required to attend services of worship has been revoked."[^307]
      Furthermore, international human rights norms are considered during legislation development: "The Cabinet Office Manual requires all legislative proposals to have regard to international obligations".[^308]
 
-225. Judicial interpretations of domestic law often refer to international conventions when relevant.[^309] General Comments from the Human Rights Treaty Bodies are also cited by the courts.[^310] The reporting process and judicial decisions form a virtuous cycle that further protects human rights. As Creamer notes, "the treaty bodies themselves render decisions and views that inform and reinforce the jurisprudence of courts. Not only are reporting and adjudication consistent, there is substantial evidence of mutuality between these systems. The self-reporting regime contributes to judicial decision-making and vice versa."
+225. Judicial interpretations of domestic law often refer to international conventions when relevant.[^309] General Comments from the Human Rights Treaty Bodies are also cited by the courts.[^310] The reporting process and judicial decisions form a virtuous cycle that further protects human rights. As Creamer notes, "the treaty bodies themselves render decisions and views that inform and reinforce the jurisprudence of courts. Not only are reporting and adjudication consistent, there is substantial evidence of mutuality between these systems. The self-reporting regime contributes to judicial decision-making and vice versa."[^298]
 
 ## Men's material disadvantage
 
@@ -1337,9 +1345,9 @@
 
 235. Omitting men's human rights issues from the monitoring and reporting process reinforces or perpetuates harmful myths, stereotypes, and biases. Decisions based on these stereotypes and myths can violate human rights.[^314] For example, Jeffries found that judges in Christchurch gave men longer sentences than women due to gender stereotyping.[^315] Accurate monitoring and reporting of both men's and women's human rights issues provides a counterbalance to people's misconceptions and biases, thereby supporting decision-making based on facts rather than stereotypes or bias.
 
-236. [] Research demonstrates there is substantial bias against men. In implicit evaluations of race, gender, social class, and age, the largest and most consistent evaluative bias was a pro-women/anti-men bias.[^316] That is, people's pro-women/anti-men bias is stronger than their implicit racial biases. Both men and women tend to support double standards that favour women, but not those that favour men.[^317] People overestimate discrimination against women and underestimate discrimination against men.[^318] [^319] [^320] Additionally, in identical scenarios, people judge discrimination against women morally worse than discrimination against men.[^321] Moreover, people see men as more responsible for their circumstances than women [^322] [^323] and are less supportive of policies to address disadvantages for men. [^324] [^325] Indeed, there is strong evidence of gender bias against low-performing males.[^326]
+236. Research demonstrates there is substantial bias against men. In implicit evaluations of race, gender, social class, and age, the largest and most consistent evaluative bias was a pro-women/anti-men bias.[^316] That is, people's pro-women/anti-men bias is stronger than their implicit racial biases. Both men and women tend to support double standards that favour women, but not those that favour men.[^317] People overestimate discrimination against women and underestimate discrimination against men.[^318]  [^319] [^320] Additionally, in identical scenarios, people judge discrimination against women morally worse than discrimination against men.[^321] Moreover, people see men as more responsible for their circumstances than women [^322]  [^323] and are less supportive of policies to address disadvantages for men. [^322] [^324]  [^325] Indeed, there is strong evidence of gender bias against low-performing males.[^326]
 
-237. []Research also demonstrates that people have biases in the evaluation of harm; they are more accepting of harm to men and are more protective of women.[^327] [^328] [^329] They more readily perceive men as perpetrators and women as victims.[^330] People, including psychologists,[^331] judge violence and abuse against men as less harmful and take it less seriously than violence and abuse against women.[^332] [^333] [^334] [^335] [^336] [^337] [^338] [^339] "\[R\]espondents consistently underestimate the victimization of men, perceive civilian male victims as less innocent, and hold anti-male biases when it comes to accepting refugees and providing aid."[^340]
+237. Research also demonstrates that people have biases in the evaluation of harm; they are more accepting of harm to men and are more protective of women.[^327] [^328] [^329] They more readily perceive men as perpetrators and women as victims.[^330] People, including psychologists,[^331] judge violence and abuse against men as less harmful and take it less seriously than violence and abuse against women.[^332] [^333] [^334] [^335] [^336] [^337] [^338] [^339] "\[R\]espondents consistently underestimate the victimization of men, perceive civilian male victims as less innocent, and hold anti-male biases when it comes to accepting refugees and providing aid."[^340]
 
 ## Delay in protecting boys from sexual abuse
 
@@ -1349,7 +1357,7 @@
 
      > ------------------------------------------------------------------------
      >
-     > **Sex offence law changes**
+     > **Sex offence law changes**[^341]
      >
      > By Helen Tunnah, New Zealand Herald, 18 June 2003
      >
@@ -1567,7 +1575,7 @@
 
 ### Connected to purpose of limiting word count
 
-288. One of the Ministry's explanations for omitting men's human rights issues is to keep reports within word-count limits.  However, omitting issues based on protected characteristics, such as sex, is not rationally connected to the goal of improving "the human rights situation for rights holders".  Nor is it rationally connected to producing an inclusive, high-quality report.
+288. One of the Ministry's explanations for omitting men's human rights issues is to keep reports within word-count limits.  However, omitting issues based on protected characteristics, such as sex, is not rationally connected to the goal of improving "the human rights situation for rights holders".[^382]  Nor is it rationally connected to producing an inclusive, high-quality report.
 
 289. If the goal is a high-quality report that improves the situation for rights holders, then "rationally connected" criteria for what to leave out include factors such as the importance of the issue, the severity or impact of the issue, the number of people affected, and whether the issues are addressed elsewhere. For instance, to meet a word-count limit, it is rational to leave out or minimise the discussion of issues that are addressed in other reports or forums. In this case, women's rights issues are "comprehensively covered" by New Zealand's CEDAW reports, but men lack a comparable venue to address their issues. Therefore, to meet word-count limits, it would be rational to include men's rights issues and minimise the discussion of women's rights by referring readers to the CEDAW reports.
 
@@ -1814,7 +1822,7 @@
 
 [^34]: ICESCR General Comment 16, at 19.
 
-[^35]: ICESCR General Comment 16, at 32 and 33.[]{#fn:CCPR_GC_16_32_33 label="fn:CCPR_GC_16_32_33"}
+[^35]: ICESCR General Comment 16, at 32 and 33.
 
 [^36]: [Reporting to the United Nations Human Rights Treaty Bodies Training Guide:Part I -- Manual](https://www.ohchr.org/sites/default/files/Documents/Publications/PTS20_HRTB_Training_Guide_PartI.pdf)
 
@@ -1854,7 +1862,7 @@
 
 [^54]: ICESCR Reporting Guidelines, E/C.12/1987/2, at 5(d), 32(d) and 52(d).
 
-[^55]: ICCPR General Comment 2, at 4.[]{#fn:CCPR_GC_2_@4 label="fn:CCPR_GC_2_@4"}
+[^55]: ICCPR General Comment 2, at 4.
 
 [^56]: ICCPR General Comment 4, at 2.
 
@@ -1862,13 +1870,13 @@
 
 [^58]: ICCPR General Comment 28, at 5.
 
-[^59]: ICCPR General Comment 28, at 6.[]{#fn:CCPR_GC_28_6 label="fn:CCPR_GC_28_6"}
+[^59]: ICCPR General Comment 28, at 6.
 
 [^60]: ICCPR General Comment 28, at 15.
 
 [^61]: ICCPR General Comment 28, at 18.
 
-[^62]: ICCPR General Comment 28, at 28[]{#fn:ICCPR_GC_28_28 label="fn:ICCPR_GC_28_28"}
+[^62]: ICCPR General Comment 28, at 28.
 
 [^63]: ICCPR General Comment 17, at 5.
 
@@ -1942,7 +1950,7 @@
 
 [^98]: New Zealand Response to the UN Questionnaire to Governments June 1984, as Annex J of New Zealand's 1st CEDAW report 3 March 1987, CEDAW/C/5/Add.41.
 
-[^99]: [New Zealand Official Year Book 1980.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1980/NZOYB_1980.html)[]{#fn:year_book_1980 label="fn:year_book_1980"}
+[^99]: [New Zealand Official Year Book 1980.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1980/NZOYB_1980.html)
 
 [^100]: New Zealand CEDAW report 3 March 1987, CEDAW/C/5/Add.41.
 
@@ -2018,7 +2026,7 @@
 
 [^136]: ICCPR General Comment 17, at 3.
 
-[^137]: *[Crimes Bill 1989: Report of the Crimes Consultative Committee](https://www.austlii.edu.au/nz/other/NZAHGovRp/1991/1.pdf)*, Wellington, 1991.[]{#fn:Crimes_consultive_committee label="fn:Crimes_consultive_committee"}
+[^137]: *[Crimes Bill 1989: Report of the Crimes Consultative Committee](https://www.austlii.edu.au/nz/other/NZAHGovRp/1991/1.pdf)*, Wellington, 1991.
 
 [^138]: From 122 to 127.
 
@@ -2076,7 +2084,7 @@
 
 [^165]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 545](https://hansard.parliament.nz/api/resources/volume/545), 29/11/1994--08/12/1994.
 
-[^166]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 547](https://hansard.parliament.nz/api/resources/volume/547), 28/3/1995--08/6/1995.[]{#fn:hansard_547 label="fn:hansard_547"}
+[^166]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 547](https://hansard.parliament.nz/api/resources/volume/547), 28/3/1995--08/6/1995.
 
 [^167]: Parliamentary Debates, 44^th^ Parliament: 1^st^ session, [Volume 549](https://hansard.parliament.nz/api/resources/volume/549), 25/7/1995--17/8/1995.
 
@@ -2132,7 +2140,7 @@
 
 [^193]: LOIPR -- CCPR/C/NZL/QPR/6, at 6.
 
-[^194]: *Review of Part 8 of the Crimes Act 1961: Crimes against the person*, Law Commission, 2009.[]{#fn:law_com_2009 label="fn:law_com_2009"}
+[^194]: *Review of Part 8 of the Crimes Act 1961: Crimes against the person*, Law Commission, 2009.
 
 [^195]: CCPR/C/10/Add.6, at 105; CCPR/C/NZL/5, at 167; CCPR/C/NZL/6, at 144.
 
@@ -2292,7 +2300,7 @@
 
 [^273]: Free & Equal Campaign Fact Sheet: Intersex -- United Nations.
 
-[^274]: Education for All 2015 National Review Report: New Zealand - UNESCO.[]{#fn:education_for_all_2015 label="fn:education_for_all_2015"}
+[^274]: Education for All 2015 National Review Report: New Zealand - UNESCO.
 
 [^275]: Mind the Gap: What those in the field say about male victims of family violence -- 2016 -- Canterbury Men's Centre.
 
@@ -2302,7 +2310,7 @@
 
 [^278]: From 28 to 31.
 
-[^279]: <https://humanrights.govt.nz>[]{#fn:monitoring_website label="fn:monitoring_website"}
+[^279]: <https://humanrights.govt.nz>
 
 [^280]: Cabinet Paper -- [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 29.
 
@@ -2340,13 +2348,13 @@
 
 [^297]: ICESCR General Comment 1, at 9; [HR/PUB/16/1/Add.1](https://www.ohchr.org/en/publications/policy-and-methodological-publications/national-mechanisms-reporting-and-follow-study), p5.
 
-[^298]: Creamer, C. D., & Simmons, B. A. (2020). *The proof is in the process: Self-reporting under international human rights treaties.* American Journal of International Law, 114(1), 1-50.[]{#fn:creamer_2020 label="fn:creamer_2020"}
+[^298]: Creamer, C. D., & Simmons, B. A. (2020). *The proof is in the process: Self-reporting under international human rights treaties.* American Journal of International Law, 114(1), 1-50.
 
 [^299]: Creamer, C. D., & Simmons, B. A. (2018). *The dynamic impact of periodic review on women's rights.* Law & Contemp. Probs., 81, 31.
 
 [^300]: Ministry of Justice, *International Human Rights Guidelines -- Part 4: Implementation and Follow-up*, at 1.
 
-[^301]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*[]{#fn:MoJ_guide_p1 label="fn:MoJ_guide_p1"}; See paragraph [\[quote:ministry_goals\]](#quote:ministry_goals){reference-type="ref" reference="quote:ministry_goals"}.
+[^301]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*; See paragraph 286.
 
 [^302]: National Mechanisms For Reporting And Follow-Up: A Study of State Engagement with International Human Rights Mechanisms, [HR/PUB/16/1/Add.1](https://www.ohchr.org/en/publications/policy-and-methodological-publications/national-mechanisms-reporting-and-follow-study), page 5.
 
@@ -2354,7 +2362,7 @@
 
 [^304]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism), at 34.3.
 
-[^305]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) -- Annex II: Meeting our International Human Rights Obligations.[]{#fn:ERS-21-MIN-0047_Annex_II label="fn:ERS-21-MIN-0047_Annex_II"}
+[^305]: [*Cabinet Paper ERS-21-MIN-0047*](https://www.mfat.govt.nz/en/media-and-resources/proactive-release-establishment-of-a-human-rights-national-mechanism) -- Annex II: Meeting our International Human Rights Obligations.
 
 [^306]: Ministry of Justice, *International Human Rights Guidelines Part 1: Overview of International Human Rights*.
 
