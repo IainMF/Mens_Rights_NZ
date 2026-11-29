@@ -285,7 +285,7 @@ date: 2026-11-25
 79. Some laws imposed health and safety requirements on women, for example, by prohibiting women from doing dangerous work. This discriminated against women by restricting their employment opportunities, and against men by placing the burden of dangerous work on them. For example, the Factories Act 1946 prohibited women from melting, casting, or doing other work with lead. Additionally, the International Labour Organisation Underground Work (Women) Convention prohibited women from working underground in mines. Consequently, several laws enforced this prohibition, such as the Mining Act 1971, and the Quarries and Tunnels Act 1982. New Zealand denounced the convention on 23 June 1987.
 ### Right to life — Article 6
 
-80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure [1](#fig:life_expectancy_52-19){reference-type="ref+Label" reference="fig:life_expectancy_52-19"} illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure [2](#fig:all_cause_48-22){reference-type="ref+label" reference="fig:all_cause_48-22"}). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table [1](#tab:external_deaths_1978){reference-type="ref+label" reference="tab:external_deaths_1978"} and figure [3](#fig:assault_50-21){reference-type="ref+label" reference="fig:assault_50-21"} for more information about preventable deaths including homicide rates.
+80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure 1 illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure 2). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table 1 and figure 3 for more information about preventable deaths including homicide rates.
 
     <figure id="fig:life_expectancy_52-19">
     <p>Source: <a href="https://www.stats.govt.nz/topics/life-expectancy/" class="uri">https://www.stats.govt.nz/topics/life-expectancy/</a></p>
@@ -362,7 +362,7 @@ date: 2026-11-25
 92. Furthermore, the report omitted several other laws that discriminated against men. These omissions include the offences that impose more severe penalties on men (such as 'male-assaults-female' and 'infanticide') the additional restrictions on men who wished to adopt a child, and discrimination against men in social security law.
 ### Right to life — Article 6
 
-93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table [2](#tab:deaths_external_1985)). Data from 1971–1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure [4](#fig:suicide_rate_50-21)). Additionally, "\[d\]uring the years 1984–86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950–52 (See figure [1](#fig:life_expectancy_52-19)).
+93. The report failed to include a number of issues affecting men's right to life despite the Human Rights Committee asking for more and broader information about the right to life.[^116] Omitted issues include men's over-representation in deaths from external (preventable) causes, such as suicide and homicide (table 2). Data from 1971–1986 shows the suicide rate per 100,000 for males rose from 11.5 to 18.3, while the female rate only rose from 6.5 to 6.6 (see figure 4). Additionally, "\[d\]uring the years 1984–86 the average life expectancy of New Zealand males was 71.0 years, compared with 77.3 years for females."[^117] This gap of 6.3 years was wider than the 4.1 years in 1950–52 (See figure 1).
 
     ::: {#tab:deaths_external_1985}
                                                   Male   Female   m/f
@@ -513,7 +513,7 @@ date: 2026-11-25
 
 ### Right to life — Article 6
 
-117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure [4](#fig:suicide_rate_50-21)). Alarmingly, the suicide rate among young men (aged 15–24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15–24 year-olds, the number of male suicides was 6.9 times that of females (see figure [5](#fig:youth_suicide_83-03)). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure [3](#fig:assault_50-21)).
+117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure 4). Alarmingly, the suicide rate among young men (aged 15–24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15–24 year-olds, the number of male suicides was 6.9 times that of females (see figure 5). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure 3).
 
      <figure id="fig:suicide_rate_50-21">
 
@@ -571,7 +571,7 @@ date: 2026-11-25
 
 125. General Comment 28 specifies that discrimination in social security laws and laws that impose more severe penalties on basis of sex violate Article 26. It recommended that States should review their legislation in order to eliminate discrimination.[^154]
 
-126. The Ministry's report discusses the Human Rights Commission's *Consistency 2000* project. The project assessed the "legislation, regulations, and policy and practices administered by six government departments"[^155] to determine if there was "conflict with Part II \[of the Human Rights Act\], or the spirit and intention of the Act".[^156] The Ministry's report notes that "the Human Rights Commission identified some areas (for example, same–sex relationships, age of responsibility, retirement, family and dependants, language) which should be addressed systematically to avoid discrimination in that area."[^157] Crucially, the *Consistency 2000* project identified several instances of discrimination against men (see table [4](#tab:c2000_discrimiantion)) that were not mentioned in the report. While the Ministry's report references the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987, it fails to mention they discriminate against men.[^158]
+126. The Ministry's report discusses the Human Rights Commission's *Consistency 2000* project. The project assessed the "legislation, regulations, and policy and practices administered by six government departments"[^155] to determine if there was "conflict with Part II \[of the Human Rights Act\], or the spirit and intention of the Act".[^156] The Ministry's report notes that "the Human Rights Commission identified some areas (for example, same–sex relationships, age of responsibility, retirement, family and dependants, language) which should be addressed systematically to avoid discrimination in that area."[^157] Crucially, the *Consistency 2000* project identified several instances of discrimination against men (see table 4) that were not mentioned in the report. While the Ministry's report references the Equal Pay Act 1972 and the Parental Leave and Employment Protection Act 1987, it fails to mention they discriminate against men.[^158]
 
 127. The report notes that some "important Amendment Acts have also addressed gaps or uncertainties in the criminal law protecting vulnerable members of society—notably in relation to female genital mutilation and the protection of children abroad."[^159] However, the report omits the gap in protection for boys from female-perpetrated sexual abuse.[^160]
 
@@ -605,7 +605,7 @@ date: 2026-11-25
 
 ### Right to life — Article 6
 
-128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see [5](#tab:external_deaths_1996){reference-type="ref+label" reference="tab:external_deaths_1996"}). Data showed males had a shorter life expectancy than females: "According to the 1995–97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15–24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25–34 age group, and 6.8 male suicides for every female suicide in the 55–64 age group (see [6](#fig:Suicide_1996){reference-type="ref+label" reference="fig:Suicide_1996"}).
+128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see table 5). Data showed males had a shorter life expectancy than females: "According to the 1995–97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15–24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25–34 age group, and 6.8 male suicides for every female suicide in the 55–64 age group (see figure 6).
 
      ::: {#tab:external_deaths_1996}
                                              Male   Female    m/f
@@ -703,7 +703,7 @@ date: 2026-11-25
 
 ### Right to life — Article 6
 
-143. There were positive developments regarding men's right to life during the reporting period. Men's life expectancy gap decreased, and while the report provides sex-disaggregated life expectancy statistics,[^183] there is no discussion of the decrease in the disparity for men (see figure[1](#fig:life_expectancy_52-19)). In contrast, the report highlights women's life expectancy[^184], and Māori life expectancy[^185] in other sections. Additionally, the male suicide rate declined from its peak in the 1990s (see figure [4](#fig:suicide_rate_50-21)), however, this is not mentioned in the report.
+143. There were positive developments regarding men's right to life during the reporting period. Men's life expectancy gap decreased, and while the report provides sex-disaggregated life expectancy statistics,[^183] there is no discussion of the decrease in the disparity for men (see figure 1). In contrast, the report highlights women's life expectancy[^184], and Māori life expectancy[^185] in other sections. Additionally, the male suicide rate declined from its peak in the 1990s (see figure 4), however, this is not mentioned in the report.
 
 ### Justice system — Articles 9 and 10
 
@@ -739,7 +739,7 @@ date: 2026-11-25
 149. This report uses the simplified reporting procedure. Under this procedure, the State receives a List of Issues Prior to Reporting (LOIPR) to respond to in its report. The State reports on significant changes to human rights protections and responds to the LOIPR. The previous reporting procedure required States to report on each of the Covenant articles. This represents a significant change for men's rights. Because the Ministry's has previously omitted men's rights issues from its reports, the Human Rights Committee is largely unaware of them, and consequently cannot include them in the LOIPR.
      Nevertheless, when reporting on the issues raised in the LOIPR, the Ministry should identify and report on disparities and inequalities affecting men and boys.
 
-150. Another limitation of the simplified reporting procedure is that the Committee does not share the same obligation as the Ministry to ensure men equally enjoy their rights. Instead, the LOIPR reflects the particular interests and priorities of the Human Rights Committee. For example, while the LOIPR requested more information about violence against women,[^191] it did not ask about violence against men. Similarly, it asks about "the disproportionately high incarceration rate of Māori, in particular women." However, this overlooks the fact that in 2013, there were nine times as many Māori men as Māori women among sentenced prisoners (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).[^192]
+150. Another limitation of the simplified reporting procedure is that the Committee does not share the same obligation as the Ministry to ensure men equally enjoy their rights. Instead, the LOIPR reflects the particular interests and priorities of the Human Rights Committee. For example, while the LOIPR requested more information about violence against women,[^191] it did not ask about violence against men. Similarly, it asks about "the disproportionately high incarceration rate of Māori, in particular women." However, this overlooks the fact that in 2013, there were nine times as many Māori men as Māori women among sentenced prisoners (see table 6).[^192]
 
 ### Equality under the law — Article 26 
 
@@ -749,7 +749,7 @@ date: 2026-11-25
 
      However, the Ministry's report failed to identify several laws that discriminate against men and that are inconsistent with the right to be free from discrimination in the Bill of Rights Act. Additionally, the report omitted other relevant developments regarding men's right to equality under the law.
 
-152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see table [4](#tab:c2000_discrimiantion)). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
+152. The report omitted changes to social security law that removed discrimination against men identified by the *Consistency 2000* project (see table 4). The Social Security (Benefit Categories and Work Focus) Amendment Act 2013 repealed the Domestic Purposes Benefit for women alone and the Widows Benefit. Women on these benefits were transferred to the job-seeker benefit on equal terms with men.
 
 153. As previously discussed, the male–assaults–female offence discriminates against men by allowing them to be charged with a more serious offence than the gender-neutral 'common assault'. In 2009, the Law Commission recommended repealing male–assaults–female after its review of offences against the person.[^194] The Law Commission raised several issues with male–assaults–female, including that its use as a proxy measure for domestic violence is flawed because there are other forms of domestic violence besides a male assaulting a female, and more serious domestic assaults will merit a more serious charge. The Law Commission addressed the argument for retaining male–assaults–female to show that a male assaulting a female is substantially different from other kinds of assault. It noted that much of this symbolic distinction is lost because it is available only for minor assaults, and more serious assaults against women would merit a more serious, gender-neutral, charge. Finally, the Law Commission notes that the "majority of jurisdictions \[it\] looked at have moved away from the use of victim-specific offences and law reform bodies have tended to take the same view."[^194]
 
@@ -773,7 +773,7 @@ date: 2026-11-25
 
 ### Over-representation in prison
 
-160. Paragraphs 207–217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see [6](#tab:prison_2013){reference-type="ref+label" reference="tab:prison_2013"}).
+160. Paragraphs 207–217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see table 6).
 
      ::: {#tab:prison_2013}
        -------------------------------- ---------- ------- ---------- -------
@@ -825,13 +825,13 @@ date: 2026-11-25
 
 164. In 1990, boys lacked legal protection from female-perpetrated sexual abuse.[^204] This significant gap is not mentioned in the section on the protection of children.
 
-165. Important information about men's life and health was omitted from the report. For instance, in 1989, men's all-cause mortality rate had risen to 1.6 times women's rate from 1.2 times in 1949 (see figure [2](#fig:all_cause_48-22)). Furthermore, the male suicide rate doubled between 1971 (11.5 per 100,000) and 1988 (22.4 per 100,000). For females, the rate dropped from 6.5 to 5.7 per 100,000 (see figure [4](#fig:suicide_rate_50-21)). Additionally, men's relative risk for motor vehicle deaths fell from over 5 times in 1954, to 2.4 times in 1989.[^205] In 1985, men were over-represented in all fatal injury categories except falls (see table [8](#tab:deaths-1985)); however, the New Zealand Year Book explains the reason fewer men than women die from falls is "the higher life expectancy of females ensures that more elderly women than elderly men are exposed to the risk of fatal falls".[^206] Essentially, many men die from other causes before they are at risk of fatal falls .
+165. Important information about men's life and health was omitted from the report. For instance, in 1989, men's all-cause mortality rate had risen to 1.6 times women's rate from 1.2 times in 1949 (see figure 2). Furthermore, the male suicide rate doubled between 1971 (11.5 per 100,000) and 1988 (22.4 per 100,000). For females, the rate dropped from 6.5 to 5.7 per 100,000 (see figure 4). Additionally, men's relative risk for motor vehicle deaths fell from over 5 times in 1954, to 2.4 times in 1989.[^205] In 1985, men were over-represented in all fatal injury categories except falls (see table 8); however, the New Zealand Year Book explains the reason fewer men than women die from falls is "the higher life expectancy of females ensures that more elderly women than elderly men are exposed to the risk of fatal falls".[^206] Essentially, many men die from other causes before they are at risk of fatal falls .
 
 166. The report minimises the issue of men's shorter life expectancy:
 
      > Figures indicating life expectancy levels at selected ages over the period 1975 to 1988 are given in the accompanying table (table 7), for Māori and for the total population (males and females). It will be noted that the figures for Māori are less favourable than for the population taken as a whole, indicating the vulnerability of this sector of the population, and their overall lower standard of living.[^207]
 
-     Only the disparity for Māori is highlighted even though the difference between Māori males and the total male population is approximately the same as the difference between males and females. Table 7 (reproduced here as table [7](#tab:ICESCR90_7)) shows life expectancy for Māori males and for the total population (males and females).
+     Only the disparity for Māori is highlighted even though the difference between Māori males and the total male population is approximately the same as the difference between males and females. Table 7 (reproduced here as table 7) shows life expectancy for Māori males and for the total population (males and females).
 
      ::: {#tab:ICESCR90_7}
        Life expectancy (years)                                                           
@@ -890,7 +890,7 @@ date: 2026-11-25
      >
      > Men are more accident prone, especially in early adulthood. This is evidenced in the statistics relating to young men in motor vehicle accidents, but is also a reflection of men's exposure to danger in the workplace, as well as risk-taking activity (for example, in recreation) and a high level of interpersonal violence.[^211]
 
-170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]  This claim — that there is no discrimination — is contradicted by contemporaneous reports.  For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]  Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see table [4](#tab:c2000_discrimiantion)).
+170. The Ministry's report claims: "There is no discrimination between women and men in the exercise of the right to social security".[^212]  This claim — that there is no discrimination — is contradicted by contemporaneous reports.  For instance, New Zealand's 1984 response to the United Nations questionnaire about women says: "There are some areas where women have more rights than men in the present social security legislation".[^213]  Similarly, New Zealand's 1993 CEDAW report says: "There are some areas where women have an exclusive right to social security benefits. The widows' benefit is available to all widows, with or without children. A 'woman alone' benefit is available to older separated women."[^214] Additionally, in 1998, the Human Rights Commission identified discrimination against men in social security legislation during the Consistency 2000 project (see table 4).
 
 171. The report omits the issue of boys falling behind girls in education. The New Zealand Year Book 1985 describes the situation:
 
@@ -936,7 +936,7 @@ date: 2026-11-25
 
      > Life expectancy for the years 1995–97 was 74.3 years for males and 79.6 years for females. Māori life expectancy, however, is approximately six years less for both males and females, although this differential has decreased considerably over the last 40 years.[^231]
 
-178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see table [9](#tab:deaths-1996)).
+178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see table 9).
 
      ::: {#tab:deaths-1996}
                                              Male   Female  Relative risk for males
@@ -965,7 +965,7 @@ date: 2026-11-25
 
      > Statistics, published during the reporting period, show that girls are more likely now than in the past to remain in school to senior levels. They tend to leave school more highly qualified than their male counterparts. More women are participating in post-compulsory education and training, and the number of women enrolling at universities is now higher than that of men. But this success is undermined by girls' continuing predominance in traditional subjects and lesser involvement in graduate studies.[^234]
 
-180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. Figure [7](#fig:edu_87-97) shows the trend from 1987–1997.  The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
+180. During the reporting period, more boys than girls left secondary school without qualification, and fewer boys than girls obtained a 6^th^ form or 7^th^ form qualification. Figure 7) shows the trend from 1987–1997.  The report identifies the issues faced by these students, but it does not say that they affect more boys than girls:
 
      > During the end of the reporting period 34 per cent of students left school without upper secondary qualifications (that is, less than a Sixth Form Certificate). These young people are subsequently disadvantaged in the labour market. Low educational achievement has an impact on the health of the society and economy.[^235]
 
@@ -1012,7 +1012,7 @@ date: 2026-11-25
 186. Important issues affecting men and boys were omitted from the report.
      The gaps in boys' protection from female-perpetrated sexual abuse were closed by the Crimes Amendment Act 2005.[^244] This significant law change was not mentioned in the section on the protection of children and young persons.[^245] Similarly, the section on ACC failed to mention that the Act now allowed male victims of female-perpetrated sexual abuse to receive ACC funding for psychotherapy.[^246]
 
-187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] Figure [8](#fig:fatal_work_injuries) and [9](#fig:serious_injuries) also underscore the disparity in fatal and serious workplace injuries.
+187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] Figure 8 and 9 also underscore the disparity in fatal and serious workplace injuries.
 
      <figure id="fig:fatal_work_injuries">
      <p><span>
@@ -1025,7 +1025,7 @@ date: 2026-11-25
      <figcaption>Serious non-fatal work injuries</figcaption>
      </figure>
 
-188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed. For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see table [10](#tab:Independent_Life_Expectancy_2006)).
+188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed. For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see table 10).
 
      ::: {#tab:Independent_Life_Expectancy_2006}
                                   Males   Females
@@ -1041,7 +1041,7 @@ date: 2026-11-25
 
      Source: Ministry of Health and Statistics New Zealand (2009). Longer life, better health? Trends in health expectancy in New Zealand 1996–2006. Wellington: Statistics New Zealand
 
-189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure [10](#fig:combined_all_cause) combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
+189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure 10 combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
 
      <figure id="fig:combined_all_cause">
      <p><span>
@@ -1183,7 +1183,7 @@ date: 2026-11-25
 
 204. Despite providing details on the inequalities facing men and the LOIPR explicitly requesting information on obstacles to gender equality, these issues were are not included in the report.
 
-205. While the report does include sex-disaggregated data for educational attainment showing a disparity affecting boys, this is limited to children from disadvantaged and marginalised households.[^276] Discussion of Māori education does not include sex-disaggregated data,[^277] obscuring the disparity for Māori boys. Table [11](#tab:highest_qual_215) shows the disparity for boys in school leavers highest qualifications in 2015.
+205. While the report does include sex-disaggregated data for educational attainment showing a disparity affecting boys, this is limited to children from disadvantaged and marginalised households.[^276] Discussion of Māori education does not include sex-disaggregated data,[^277] obscuring the disparity for Māori boys. Table 11 shows the disparity for boys in school leavers highest qualifications in 2015.
 
      ::: {#tab:highest_qual_215}
                               Female   Male
@@ -1253,7 +1253,7 @@ date: 2026-11-25
 
 ### Leads to improvement in human rights
 
-217. The monitoring and reporting process has led to changes in the realisation of human rights. Table [12](#tab:changes_from_reporting) lists some of the changes resulting from engagement with the Human Rights Committee. Indeed, the Ministry emphasises that the monitoring and reporting process should lead to substantive changes: "Implementation is just as important as the reporting and examination steps of the cycle. This is the step where we consider and implement recommendations and make substantive changes that impact the human rights of New Zealanders."[^300]
+217. The monitoring and reporting process has led to changes in the realisation of human rights. Table 12 lists some of the changes resulting from engagement with the Human Rights Committee. Indeed, the Ministry emphasises that the monitoring and reporting process should lead to substantive changes: "Implementation is just as important as the reporting and examination steps of the cycle. This is the step where we consider and implement recommendations and make substantive changes that impact the human rights of New Zealanders."[^300]
 
      ::: {#tab:changes_from_reporting}
        Report              Paragraph  
