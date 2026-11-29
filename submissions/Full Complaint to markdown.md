@@ -578,22 +578,18 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see table 5). Data showed males had a shorter life expectancy than females: "According to the 1995–97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15–24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25–34 age group, and 6.8 male suicides for every female suicide in the 55–64 age group (see figure 6).
 
-     ::: {#tab:external_deaths_1996}
-                                             Male   Female    m/f
-       ----------------------------------- ------ -------- ------
-       Motor vehicle accidents                381      156   2.44
-       Accidental drownings                    40       20   2.00
-       Accidental poisonings                   16       10   1.60
-       Accidental falls                       121      146   0.83
-       Suicide and self-inflicted injury      428      112   3.82
-       Homicide                                45       24   1.88
-       All other external causes              178       58   3.07
-       Total external causes                 1209      526   2.30
-
-       : Deaths From Leading External Causes by Sex, 1996
-     :::
-
-     Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
+   #### Table 5:  Deaths From Leading External Causes by Sex, 1996
+   |            | Male |  Female  |  m/f|
+   |---------------------------------|---:|---:|----:|
+   |Motor vehicle accidents          | 381| 156| 2.44|
+   |Accidental drownings             |  40|  20| 2.00|
+   |Accidental poisonings            |  16|  10| 1.60|
+   |Accidental falls                 | 121| 146| 0.83|
+   |Suicide and self-inflicted injury| 428| 112| 3.82|
+   |Homicide                         |  45|  24| 1.88|
+   |All other external causes        | 178|  58| 3.07|
+   |Total external causes            |1209| 526| 2.30|
+   |Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)|
 
      <figure id="fig:Suicide_1996">
      <p>Source: <a href="https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html">New Zealand Official Year Book 2000.</a></p>
@@ -740,21 +736,14 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 160. Paragraphs 207–217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see table 6).
 
-     ::: {#tab:prison_2013}
-       -------------------------------- ---------- ------- ---------- -------
-                                           Male              Female   
-                                         European   Māori   European   Māori
-       Percent of sentenced prisoners      33%       58%       3%       6%
-       Percent of general population       36%       7%       38%       8%
-       Over-representation                0.93x     8.04x    0.08x     0.82x
-       -------------------------------- ---------- ------- ---------- -------
-
-       : Prison over-representation, 2013
-     :::
-
-     Source: Stats NZ – Annual Sentenced Prisoner Population & Census 2013
-
-     Figures indicative only
+#### Table 6: Prison over-representation, 2013
+   |                              |Male European|Male Māori|Female European|Female Māori| 
+   | ---------------------------- |------------:|---------:| -------------:| ----------:|
+   |Percent of sentenced prisoners|         33% |       58%|             3%|          6%|
+   |Percent of general population |          36%|        7%|            38%|          8%|
+   |Over-representation           |        0.93x|     8.04x|          0.08x|       0.82x|
+   |Source: Stats NZ – Annual Sentenced Prisoner Population & Census 2013
+   |Figures indicative only
 
 ### Equal rights between men and women — Article 3
 
@@ -798,50 +787,40 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
      Only the disparity for Māori is highlighted even though the difference between Māori males and the total male population is approximately the same as the difference between males and females. Table 7 (reproduced here as table 7) shows life expectancy for Māori males and for the total population (males and females).
 
-     ::: {#tab:ICESCR90_7}
-       Life expectancy (years)                                                           
-       ------------------------- ------------------- ------- -------- ------------------ --------
-                                                       Māori            Total population 
-       Period                     Exact age (years)     Male   Female               Male   Female
-       1975-77                            0            63.35                       69.01    75.45
-       1980-82                            0            63.84                       70.36    76.43
-       1986-88^$\dag$^                    0               \+                       71.29    77.39
-       1975-77                           20            45.66                       51.17    57.01
-       1980-82                           20            46.22                       52.09    57.81
-       1986-88^$\dag$^                   20               \+                       52.95    58.62
-       1975-77                           40            27.77                       32.56    37.81
-       1980-82                           40            28.12                       33.45    38.55
-       1986-88^$\dag$^                   40               \+                       34.43    39.36
-       1975-77                           60            13.55                       16.09    20.42
-       1980-82                           60            13.39                       16.62    21.03
-       1986-88^$\dag$^                   60               \+                       17.36    21.56
+#### Table 7: Life expectancy (years) at selected ages (from the 1^st^ ICESCR report)
 
-       : Life expectancy at selected ages (from the 1^st^ ICESCR report)
-     :::
+|          |								 |Māori|      |Total population|      |
+| --       | ---------------:| ---:| ----:|---------------:|-----:|
+|Period    |Exact age (years)| Male|Female|            Male|Female|
+| 1975-77  |                0|63.35|      |           69.01| 75.45|
+|1980-82   |                0|63.84|      |           70.36| 76.43|
+|1986-88^†^|                0|   \+|      |           71.29| 77.39|
+|1975-77   |               20|45.66|      |           51.17| 57.01|
+|1980-82   |               20|46.22|      |           52.09| 57.81|
+|1986-88^†^|               20|   \+|      |           52.95| 58.62|
+|1975-77   |               40|27.77|      |           32.56| 37.81|
+|1980-82   |               40|28.12|      |           33.45| 38.55|
+|1986-88^†^|               40|   \+|      |           34.43| 39.36|
+|1975-77   |               60|13.55|      |           16.09| 20.42|
+|1980-82   |               60|13.39|      |           16.62| 21.03|
+|1986-88^†^|               60|   \+|      |           17.36| 21.56|
+|Source: Demographic Trends 1989, Department of Statistics 1990.
+|† Abridged life table, 1986-88 (provisional).
+|\+ Figures unavailable.
 
-     Source: Demographic Trends 1989, Department of Statistics 1990.
+     #### Table 8: Deaths From Leading External Causes by Sex, 1985
 
-     $\dag$ Abridged life table, 1986-88 (provisional).
-
-     \+ Figures unavailable.
-
-     ::: {#tab:deaths-1985}
-                                                   Male   Female  Relative risk for males
-       ----------------------------------------- ------ -------- -------------------------
-       Motor vehicle accidents                      516      231            2.2
-       Accidental drownings                         115       18            6.4
-       Accidental poisonings                         11        5            2.2
-       Accidental falls                             117      202            0.6
-       Suicide and self-inflicted injury            255       83            3.1
-       Homicide                                      40       26            1.5
-       All accidents, poisonings, and violence     1270      655            1.9
-
-       : Deaths From Leading External Causes by Sex, 1985
-     :::
-
-     Includes causes other than those shown in table.
-
-     Source: [New Zealand Official Year Book 1988-89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html)
+|                                        |Male   |Female|Relative risk for males|
+| ---------------------------------------|  ----:| ----:| ---------------------:|
+| Motor vehicle accidents                |    516|   231|                    2.2|
+|Accidental drownings                    |    115|    18|                    6.4|
+|Accidental poisonings                   |     11|     5|                    2.2|
+|Accidental falls                        |    117|   202|                    0.6|
+|Suicide and self-inflicted injury       |    255|    83|                    3.1|
+| Homicide                               |     40|    26|                    1.5|
+| All accidents, poisonings, and violence^*^|1270|   655|                    1.9|
+|\* Includes causes other than those shown in table.
+| Source: [New Zealand Official Year Book 1988-89](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1988-89/NZOYB_1988-89.html)
 
 167. Men's lower life expectancy is partially due to their higher rates of preventable diseases and accidents. The report obscures this issue by omitting sex-disaggregated data on fatal non-transport work-related accidents[^208] and deaths due to unintentional injuries:
 
@@ -903,22 +882,20 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 178. The report contains a section on women's health, which includes information on cervical and breast cancer, but has no section on men's health.[^232] The report mentions that men consume 77% of alcohol, but it does not provide sex-disaggregated statistics for alcohol-related harm. However, in 1995, "\[s\]eventy-four percent of self-reported problems resulting from alcohol consumption \[were\] from men."[^233] Similarly, the paragraph on unintentional injuries does not include sex-disaggregated statistics. The Official New Zealand Year Book contained sex-disaggregated data for injury deaths in 1996 (see table 9).
 
-     ::: {#tab:deaths-1996}
-                                             Male   Female  Relative risk for males
-       ----------------------------------- ------ -------- -------------------------
-       Motor vehicle accidents                381      156            2.4
-       Accidental drownings                    40       20            2.0
-       Accidental poisonings                   16       10            1.6
-       Accidental falls                       121      146            0.8
-       Suicide and self-inflicted injury      428      112            3.8
-       Homicide                                45       24            1.9
-       All other external causes              178       58            3.1
-       Total external causes                 1209      526            2.3
 
-       : Deaths From Leading External Causes, 1996
-     :::
+#### Table 9: Deaths From Leading External Causes, 1996
 
-     Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
+|                                 |Male|Female|Relative risk for males|
+| --------------------------------| --:| ----:| ----------------------|
+|Motor vehicle accidents          | 381|   156|                    2.4|
+|Accidental drownings             |  40|    20|                    2.0|
+|Accidental poisonings            |  16|    10|                    1.6|
+|Accidental falls                 | 121|   146|                    0.8|
+|Suicide and self-inflicted injury| 428|   112|                    3.8|
+|Homicide                         |  45|    24|                    1.9|
+|All other external causes        | 178|    58|                    3.1|
+|Total external causes            |1209|   526|                    2.3|
+|Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
 
      <figure id="fig:edu_87-97">
      <p>Source: Gender Differences in Achievement And Participation in the Compulsory School Sector:
