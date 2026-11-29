@@ -1735,27 +1735,20 @@ Contact: `iain.m.fergusson@gmail.com`
 
 
 
-  CPAG                      Child Poverty Action Group Inc (CPAG) v The Attorney-General \[2013\] NZCA 402
-
-  Adoption Action           Adoption Action Inc v Attorney-General \[2016\] NZHRRT 9
-
-  Atkinson                  Ministry Of Health v Atkinson & Ors \[2012\] NZCA 184
-
-  Hansen                    Hansen v R \[2007\] NZSC 7
-
-  Defence Force             Chief Of Defence Force & Ors v Four Members Of The Armed Forces \[2025\] NZSC 34
-
-  McAlister                 McAlister v Air New Zealand Limited \[2009\] NZSC 78
-
-  Make It 16                Make It 16 Incorporated v Attorney-General \[2022\] NZSC 134
-
-  Moonen                    Moonen v Film and Literature Board of Review \[1999\] NZCA 329
-
-  Moncrief-Spittle          Malcolm Bruce Moncrief-Spittle v Regional Facilities Auckland Ltd \[2022\] NZSC 138
-
-  New Health                New Health New Zealand Incorporated v South Taranaki District Council \[2018\] NZSC 59
-
-  Smith v Air New Zealand   Valerie Joan Smith v Air New Zealand Ltd \[2011\] NZCA 20
+  
+| Short name                 | Full name                                                                            |
+|----------------------------|--------------------------------------------------------------------------------------|
+| CPAG                       | Child Poverty Action Group Inc (CPAG) v The Attorney-General [2013] NZCA 402         |
+| Adoption Action            | Adoption Action Inc v Attorney-General [2016] NZHRRT 9                               |
+| Atkinson                   | Ministry Of Health v Atkinson & Ors [2012] NZCA 184                                  |
+| Hansen                     | Hansen v R [2007] NZSC 7                                                             |
+| Defence Force              | Chief Of Defence Force & Ors v Four Members Of The Armed Forces [2025] NZSC 34       |
+| McAlister                  | McAlister v Air New Zealand Limited [2009] NZSC 78                                   |
+| Make It 16                 | Make It 16 Incorporated v Attorney-General [2022] NZSC 134                           |
+| Moonen                     | Moonen v Film and Literature Board of Review [1999] NZCA 329                         |
+| Moncrief-Spittle           | Malcolm Bruce Moncrief-Spittle v Regional Facilities Auckland Ltd [2022] NZSC 138    |
+| New Health                 | New Health New Zealand Incorporated v South Taranaki District Council [2018] NZSC 59 |
+| Smith v Air New Zealand    | Valerie Joan Smith v Air New Zealand Ltd [2011] NZCA 20                              |
   ------------------------- ----------------------------------------------------------------------------------------
 
 
