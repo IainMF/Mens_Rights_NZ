@@ -11,3 +11,6 @@
   },
   "showSidebar": true
 }
+{
+  "markdownRenderer": "md"
+}
