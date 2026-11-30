@@ -302,7 +302,7 @@ Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 #### Table 1: Deaths from external causes, 1978
 
 |                                           | Male | Female | m/f |
-| ----------------------------------------- | ---- | ------ | --- |
+| ----------------------------------------- | ----:| ------:| ---:|
 | Motor Vehicle Accidents                   | 481  | 207    | 2.3 |
 | Accidental Drownings                      | 135  | 26     | 5.2 |
 | Accidental Poisonings                     | 33   | 15     | 2.2 |
@@ -362,7 +362,7 @@ Source: [New Zealand Official Year Book 1980](https://www3.stats.govt.nz/New_Zea
 #### Table 2: Deaths From Leading External Causes by Sex, 1985
 
 |                                            | Male | Female | m/f |
-| ------------------------------------------ | ---- | ------ | --- |
+| ------------------------------------------ | ----:| ------:| ---:|
 | Motor vehicle accidents                    | 516  | 231    | 2.2 |
 | Accidental poisonings                      | 11   | 5      | 2.2 |
 | Accidental drownings                       | 115  | 18     | 6.4 |
@@ -562,7 +562,7 @@ Source: Ministry of Health. 2006. *New Zealand Suicide Trends: Mortality 1921–
 #### Table 4: Consistency 2000
 
 | Act                                               | Discrimination                                                                                                                                                                                                                                                                                                                                               |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|:------------------------------------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Equal Pay Act 1972                                | This Act measures female against male pay rates. It does not provide for the reverse ...this difference is a conflict \[with the HRA\] by omission.                                                                                                                                                                                                          |
 | Parental Leave and Employment Protection Act 1987 | The provision of 2 weeks of paternity leave for men is significantly less than the 14 weeks provided for women ...\[The\] Commission has submitted that the Bill be amended so that the primary caregiver is entitled to the longer leave period in his ...own right, without discrimination as to sex.                                                      |
 | Adoption Act 1955                                 | The Commission's determination is that this provision constitutes sex discrimination because an unrelated male applicant wishing to adopt a female child is treated less favourably than a female applicant.                                                                                                                                                 |
@@ -579,18 +579,19 @@ Source: Ministry of Health. 2006. *New Zealand Suicide Trends: Mortality 1921–
 
 128. There were several issues affecting men's right to life omitted from the report, such as life expectancy, preventable deaths and suicide (see table 5). Data showed males had a shorter life expectancy than females: "According to the 1995–97 life tables a newborn Māori girl can expect to live 71.6 years, and a newborn Māori boy can expect to live 67.2 years, a difference of 4.4 years. For the non-Māori, life expectancy at birth was 80.6 years for females and 75.3 years for males, a difference of 5.3 years."[^161] The difference between a non-Māori female and a Māori male is 13 years. Furthermore, regarding mortality, "\[m\]ales accounted for 69.7 percent of deaths from external causes in 1996. *Males aged 15–24 years had the highest number of deaths \[from external causes\] for any particular age group*, with motor vehicle crashes being the most common cause of death, followed by suicide."[^162] "The youth (15–24 years) \[rate\] increased throughout the late 1980s to a peak in 1991–1993 of 6.6 male deaths for every female death"[^163] In 1996, there were 5.8 male suicides for every female suicide in the 25–34 age group, and 6.8 male suicides for every female suicide in the 55–64 age group (see figure 6).
 
-   #### Table 5:  Deaths From Leading External Causes by Sex, 1996
-   |            | Male |  Female  |  m/f|
-   |---------------------------------|---:|---:|----:|
-   |Motor vehicle accidents          | 381| 156| 2.44|
-   |Accidental drownings             |  40|  20| 2.00|
-   |Accidental poisonings            |  16|  10| 1.60|
-   |Accidental falls                 | 121| 146| 0.83|
-   |Suicide and self-inflicted injury| 428| 112| 3.82|
-   |Homicide                         |  45|  24| 1.88|
-   |All other external causes        | 178|  58| 3.07|
-   |Total external causes            |1209| 526| 2.30|
-   |Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)|
+#### Table 5:  Deaths From Leading External Causes by Sex, 1996
+
+|            | Male |  Female  |  m/f|
+|---------------------------------|---:|---:|----:|
+|Motor vehicle accidents          | 381| 156| 2.44|
+|Accidental drownings             |  40|  20| 2.00|
+|Accidental poisonings            |  16|  10| 1.60|
+|Accidental falls                 | 121| 146| 0.83|
+|Suicide and self-inflicted injury| 428| 112| 3.82|
+|Homicide                         |  45|  24| 1.88|
+|All other external causes        | 178|  58| 3.07|
+|Total external causes            |1209| 526| 2.30|
+|Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)|
 
 
 #### Figure 6: Suicide deaths by age, 1996
@@ -740,12 +741,13 @@ Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zea
 160. Paragraphs 207–217 of the report cover Māori and Pasifika over-representation in prison.[^199] There is no mention that it is Māori and Pasifika men, not women, who are over-represented in prison (see table 6).
 
 #### Table 6: Prison over-representation, 2013
-   |                              |Male European|Male Māori|Female European|Female Māori| 
-   | ---------------------------- |------------:|---------:| -------------:| ----------:|
-   |Percent of sentenced prisoners|         33% |       58%|             3%|          6%|
-   |Percent of general population |          36%|        7%|            38%|          8%|
-   |Over-representation           |        0.93x|     8.04x|          0.08x|       0.82x|
-   |Source: Stats NZ – Annual Sentenced Prisoner Population & Census 2013
+|                                | Male European | Male Māori | Female European | Female Māori |     |
+| ------------------------------ | ------------: | ---------: | --------------: | -----------: | --- |
+|                                |               |            |                 |              |     |
+| Percent of sentenced prisoners |           33% |        58% |              3% |           6% |     |
+| Percent of general population  |           36% |         7% |             38% |           8% |     |
+| Over-representation            |         0.93x |      8.04x |           0.08x |        0.82x |     |
+|Source: Stats NZ – Annual Sentenced Prisoner Population & Census 2013
    |Figures indicative only
 
 ### Equal rights between men and women — Article 3
