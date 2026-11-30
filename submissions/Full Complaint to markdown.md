@@ -442,8 +442,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 110. The Accident Rehabilitation and Compensation Insurance Corporation was aware of the discrimination against men in the provision of ACC and asked for an amendment to the Crimes Act so that male victims of female-perpetrated abuse could receive ACC. Below is a 1998 letter to Male Survivors of Sexual Abuse from the Sensitive Claims Unit at ACC, which explains the situation.
 
-     > ------------------------------------------------------------------------
-     >
+   >
      >
      > 19 September 1998
      >
@@ -475,7 +474,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
      >
      > *Emphasis added*
      >
-     > ------------------------------------------------------------------------
+     
     
 
 111. The report omitted several unequal laws mentioned in the analysis of the first report. Male-assaults-female is not mentioned in the report even though the Crimes Bill 1989, (152-1) proposed removing 'male-assaults-female' from the criminal law, and the Crimes Consultative Committee did not object.[^137] Other omissions include: infanticide (which imposes more severe penalties on men), adoption laws placing more restrictions on men wishing to adopt female children, and fewer social security benefits for men.
@@ -674,12 +673,11 @@ Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zea
 
 144. In 1999, the Ministry released an analysis of sentencing in New Zealand that found that males receive harsher treatment than females in the justice system:
 
-------------------------------------------------------------------------
+
    > **11.3.4 Effects of gender**
    >
    > Gender "is not in and of itself a justification for discriminating between offenders". Yet, the results of the multivariate modelling show that females are more likely than males to receive community service, community programme or no sentence and less likely to receive a prison sentence, periodic detention or a monetary penalty. Thus, gender differences in sentencing persist even after taking account of differences in the type and seriousness of the offence committed (e.g. the average seriousness of offences committed by women is lower than for men) and in the extent of previous offending (e.g. women have fewer previous convictions on average; section 3.1). Indeed, gender is the amongst the most significant variables influencing the probability of receiving a community service sentence or a monetary penalty.[^186]
   
-   ------------------------------------------------------------------------
 
    Arbitrary factors like gender affecting sentencing decisions violates Article 9 of the ICCPR. Nevertheless, this demonstrable disparity for men was omitted from the report.
 
