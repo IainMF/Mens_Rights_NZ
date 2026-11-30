@@ -886,7 +886,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 #### Table 9: Deaths From Leading External Causes, 1996
 
 |                                 |Male|Female|Relative risk for males|
-| --------------------------------| --:| ----:| ----------------------|
+| --------------------------------| --:| ----:| ---------------------:|
 |Motor vehicle accidents          | 381|   156|                    2.4|
 |Accidental drownings             |  40|    20|                    2.0|
 |Accidental poisonings            |  16|    10|                    1.6|
@@ -969,19 +969,18 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed. For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see table 10).
 
-     ::: {#tab:Independent_Life_Expectancy_2006}
-                                  Males   Females
-       ––––––––––––- –––- ––––-
-       Non-Maori                  68.8     70.4
-       Maori                       62      64.2
-       Difference from maximum           
-       Non-Maori                   1.6       0
-       Maori                       8.4      6.2
-
-       : Independent Life Expectancy, 2006
-     :::
-
-     Source: Ministry of Health and Statistics New Zealand (2009). Longer life, better health? Trends in health expectancy in New Zealand 1996–2006. Wellington: Statistics New Zealand
+#### Table 10: Independent Life Expectancy, 2006
+|                            |Males|Females|
+|----------------------------|----:|------:|
+| Non-Maori                  | 68.8|   70.4|
+| Maori                      |   62|   64.2|
+| **Difference from maximum**|          
+|Non-Maori                   |  1.6|      0|
+|Maori                       |  8.4|    6.2|
+|Source: Ministry of Health and Statistics New Zealand (2009). 
+|Longer life, better health? 
+|Trends in health expectancy in New Zealand 1996–2006. Wellington
+| Statistics New Zealand
 
 189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure 10 combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
 
