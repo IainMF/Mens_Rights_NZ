@@ -285,7 +285,7 @@ date: 2026-11-25
 80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure 1 illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure 2). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table 1 and figure 3 for more information about preventable deaths including homicide rates.
 #### Figure 1: Life expectancy 1952–2019
 
-![Images/life expectancy 52-2019.svg](Images/life expectancy 52-2019.svg)
+![Images/life expectancy 52-2019.svg](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/life%20expectancy%2052-2019.svg)
 
 Source: https://www.stats.govt.nz/topics/life-expectancy/
 #### Figure 2: All Cause mortality, 1948–2022
