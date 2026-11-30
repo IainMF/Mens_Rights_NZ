@@ -285,17 +285,17 @@ date: 2026-11-25
 80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure 1 illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure 2). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table 1 and figure 3 for more information about preventable deaths including homicide rates.
 #### Figure 1: Life expectancy 1952–2019
 
-![Images/life expectancy 52-2019.svg](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/life%20expectancy%2052-2019.svg)
+![Figure 1: Life expectancy 1952–2019](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/life%20expectancy%2052-2019.svg)
 
 Source: https://www.stats.govt.nz/topics/life-expectancy/
 #### Figure 2: All Cause mortality, 1948–2022
 
-![[Images/All Causes.svg]]
+![Figure 2:All Cause mortality, 1948–2022](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/All%20Causes.svg)
 
 Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 
 #### Figure 3: Assault mortality rate 1962–2005
-![[Images/Assault 50-21 dot test.svg]]
+![Figure 3: Assault mortality rate 1962–2005](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Assault%2050-21%20dot%20test.svg)
 
 Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 #### Table 1: Deaths from external causes, 1978
@@ -497,13 +497,13 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 #### Figure 4: Suicide rate 1950–2021
  
-![[Images/Suicide 50-21-clean.svg]]
+![Figure 4: Suicide rate 1950–2021](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Suicide%2050-21-clean.svg)
 
 Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 
 #### Figure 5:  Youth suicide deaths (15-24 years) 1983–2003
 
-![[Images/Suicide 15-24 years2.svg]]
+![Figure 5:  Youth suicide deaths (15-24 years) 1983–2003](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Suicide%2015-24%20years2.svg)
 
 Source: Ministry of Health. 2006. *New Zealand Suicide Trends: Mortality 1921–2003, hospitalisations for intentional self-harm 1978–2004. Monitoring Report No 10.* Wellington: Ministry of Health.
 
@@ -593,7 +593,7 @@ Source: Ministry of Health. 2006. *New Zealand Suicide Trends: Mortality 1921–
 
 #### Figure 6: Suicide deaths by age, 1996
 
-![[Images/Suicide 1996.svg]]
+![Figure 6: Suicide deaths by age, 1996](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Suicide%201996.svg)
 
 Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
 
@@ -900,7 +900,7 @@ Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zea
 
 #### Figure 7: School leavers highest qualification 1987-1997
 
-![[submissions/Images/Highest qualification 87-97.svg]]
+![Figure 7: School leavers highest qualification 1987-1997](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Highest%20qualification%2087-97.svg)
 
  Source: Gender Differences in Achievement And Participation in the Compulsory School Sector: A review of information held by the Ministry of Education 1986–1997
 
@@ -958,13 +958,14 @@ Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zea
 187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] Figure 8 and 9 also underscore the disparity in fatal and serious workplace injuries.
 
 #### Figure 8: Fatal work injuries
-![[Images/Fatal work injuries.svg]]
+
+![Images/Fatal work injuries.svg](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Fatal%20work%20injuries.svg)
 
  Source: Stats NZ – Aotearoa data explorer
 
 #### Figure 9: Serious non-fatal work injuries
 
-![[Images/Serious work injuries.svg]]
+![Images/Serious work injuries.svg](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Serious%20work%20injuries.svg)
 
 Source: Stats NZ – Aotearoa data explorer
 
@@ -987,7 +988,7 @@ Source: Stats NZ – Aotearoa data explorer
 
 #### Figure 10: All-cause mortality rates combined chart
 
-![[Images/Mortality ICECSR 3rd report edit.svg]]
+![Figure 10: All-cause mortality rates combined chart](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/Mortality%20ICECSR%203rd%20report%20edit.svg)
 
 Source: Third ICESCR report pages 74 and 75
 
