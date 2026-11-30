@@ -290,7 +290,7 @@ date: 2026-11-25
 Source: https://www.stats.govt.nz/topics/life-expectancy/
 #### Figure 2: All Cause mortality, 1948–2022
 
-![Figure 2:All Cause mortality, 1948–2022](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/All%20Causes.svg)
+![Figure 2:All Cause mortality, 1948–2022](https://github.com/IainMF/Mens_Rights_NZ/blob/main/submissions/Images/All%20Causes2.svg)
 
 Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 
