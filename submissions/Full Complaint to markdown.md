@@ -155,8 +155,8 @@ date: 2026-11-25
 
 -   Provide an accurate picture that enables a comprehensive understanding of the implementation of Covenant rights;[^47]
 -   Include facts to show the actual implementation and both de jure and the de facto enjoyment of Covenant rights;[^48]
-- -   Describe progress made and the factors and difficulties in implementing the obligations under the Covenant;[^49]
-- - Include changes or proposed changes to laws and practices affecting the enjoyment of Covenant rights; [^50]
+-  Describe progress made and the factors and difficulties in implementing the obligations under the Covenant;[^49]
+-  Include changes or proposed changes to laws and practices affecting the enjoyment of Covenant rights; [^50]
 -   Provide all data disaggregated by sex/gender, including analysis of this information that is relevant to the implementation of treaty obligations;[^51]
 -   Take into account Treaty Bodies' General Comments;[^52]
 -   Address the issue of equal enjoyment of Covenant rights by men and women.[^53]
