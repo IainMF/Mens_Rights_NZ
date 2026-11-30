@@ -9,9 +9,6 @@
       }
     ]
   },
-  "showSidebar": true
-
-{
+  "showSidebar": true,
   "markdownRenderer": "md"
-}
 }
