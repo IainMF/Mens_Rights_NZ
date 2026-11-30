@@ -948,11 +948,11 @@ Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zea
 
 185. In 2000, the Committee on Economic, Social and Cultural Rights released General Comment 14 on the right to the highest attainable standard of health. The Comment was written to "\[assist\] States parties' implementation of the Covenant and the fulfilment of their reporting obligations".[^242] Paragraphs 18–20 emphasise New Zealand's obligations for equality and non-discrimination in health-related matters for women and men. Paragraph 20 highlights the importance of identifying and remedying health inequalities between women and men:
 
-   ––––––––––––––––––––––––––––––––––––
+
   > **Gender perspective**
    >
-   > The Committee recommends that States integrate a gender perspective in their health-related policies, planning, programmes and research in order to promote better health for both women and men. A gender-based approach recognizes that biological and sociocultural factors play a significant role in influencing the health of men and women. The disaggregation of health and socio-economic data according to sex is essential for identifying and remedying inequalities in health.[^243]
- ––––––––––––––––––––––––––––––––––––
+   > The Committee recommends that States integrate a gender perspective in their health-related policies, planning, programmes and research in order to promote better health for both women and men. A gender-based approach recognizes that biological and sociocultural factors play a significant role in influencing the health of men and women. The disaggregation of health and socio-economic data according to sex is essential for identifying and remedying inequalities in health.[^243] 
+   
 
 ### Issues affecting men and boys
 
@@ -1006,14 +1006,12 @@ Source: Third ICESCR report pages 74 and 75
 
 
 
-  >––––––––––––––––––––––––––––––––––––
      > **9. Vulnerable and disadvantaged groups**
      >
      > **(a) Young women**
      >
      > Young women are, on average, achieving higher qualification levels in secondary education than young men. In 2006, 64.5 percent of all female school leavers had qualifications higher than NCEA level one, compared with 55.8 percent of all male school leavers. Young women are more likely to hold a tertiary qualification than young men. In 2004, 22.8 percent of women in the 25 to 34 age group held a tertiary qualification (bachelor degree or higher) compared with 20 percent of men. The Ministry of Education is undertaking work to redress this imbalance and lower levels of achievement of boys and young men and has established a reference group, Boys' Educational Achievement Reference Group.[^251]
   >
-   > ––––––––––––––––––––––––––––––––––––
 
 
 192. The section on social security[^252] omits the findings of the Human Rights Commission that several social security laws discriminate against men.[^253]
@@ -1051,17 +1049,17 @@ Source: Third ICESCR report pages 74 and 75
 201. The Ministry's fourth ICESCR report used the simplified reporting procedure. It covers the period from January 2011 to May 2017.
 
 202. The List of Issues for the fourth ICESCR report requested information about obstacles to gender equality:
-	   > –––––––––––––––––––––––––––––––––––-
+	  
 	   > **Article 3 –- Equal rights of men and women**
 	   >
 	   > Please indicate whether the implementation of the Gender Equality Declaration has helped to accelerate women's access to decision-making positions in the public and private sectors. Please provide an assessment of the remaining obstacles to the achievement of gender equality.[^269]
 	   > 
-	   > ––––––––––––––––––––––––––––––––––––
+	   
 
 203. During consultations on New Zealand's draft report, I provided feedback addressing this part of the LOIPR. I argued that gender inequalities affecting men and boys should be included in order to fully respond to the LOIPR:
 
 
-     > ––––––––––––––––––––––––––––––––––––
+     
      >
      > **Response to the draft Implementation of the International Covenant on Economic, Social and Cultural Rights**
      >
@@ -1125,7 +1123,7 @@ Source: Third ICESCR report pages 74 and 75
      > A positive note on equality for boys. Since the 1st of January 2017 both boys and girls are eligible for free Human papillomavirus (HPV) vaccinations. Girls have had them since 2008.
      >
      >
-     > ––––––––––––––––––––––––––––––––––––
+     
 
 
 204. Despite providing details on the inequalities facing men and the LOIPR explicitly requesting information on obstacles to gender equality, these issues were are not included in the report.
@@ -1200,29 +1198,28 @@ Source: Third ICESCR report pages 74 and 75
 
 217. The monitoring and reporting process has led to changes in the realisation of human rights. Table 12 lists some of the changes resulting from engagement with the Human Rights Committee. Indeed, the Ministry emphasises that the monitoring and reporting process should lead to substantive changes: "Implementation is just as important as the reporting and examination steps of the cycle. This is the step where we consider and implement recommendations and make substantive changes that impact the human rights of New Zealanders."[^300]
 
-     ::: {#tab:changes_from_reporting}
-       Report              Paragraph  
-       ––––––––– –––––- –––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––-
-       2nd ICCPR report       24      Repeal of the Public Safety Conservation Act 1932, after concerns raised by the Committee about emergency powers
-                              33      Review of legislation to enable ratification of UNCAT
-                              34      Establishment of police complaints authority after concerns raised about police use of force.
-                            38–39    Concerns raised about compulsory mental health treatment are likely to be addressed by the Mental Health Bill
-                              43      Appointment of the Penal System Review Committee following initial reports of the Penal Institutions Act 1954
-       3rd ICCPR report       28      New Zealand Law Commission has undertaken a review Terrorism (Emergency Powers) Act 1987
-                              31      Answer to the Committee's question confirming death penalty has been abolished.
-                              37      Crimes of Torture Act 1989 brings NZ law into conformity with UNCAT
-                              49      Concerns raised by the Committee were addressed by the Mental Health (Compulsory Assessment and Treatment) Act 1992
-       4th ICCPR Report     24–26    Addressed the Committee's concerns about BORA not having superior status in law.
-                              53      The report took into consideration the Committee's comments.
-                              54      Acknowledged that the Committee's concerns about a number of issues would be addressed in the report
-                              185     Concerns raised by the Committee about religious hatred were investigated
-                              215     Responded to concerns about the Child Support Act 1991
-                              265     Responded to Committee's concerns about Māori Health
-       5th ICCPR report       31      Responded to the Committee's concerns about Security Council resolution 1373
-                              259     The New Zealand Defence Force has conducted a comprehensive review of the military justice system to ensure that it complied with Article 14.
 
+#### Table 12: Changes resulting from the reporting process.
 
-
+| Report           | Paragraph | Changes                                                                                                                                       |
+| ---------------- | --------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2nd ICCPR report |        24 | Repeal of the Public Safety Conservation Act 1932, after concerns raised by the Committee about emergency powers                              |
+|                  |        33 | Review of legislation to enable ratification of UNCAT                                                                                         |
+|                  |        34 | Establishment of police complaints authority after concerns raised about police use of force.                                                 |
+|                  |     38–39 | Concerns raised about compulsory mental health treatment are likely to be addressed by the Mental Health Bill                                 |
+|                  |        43 | Appointment of the Penal System Review Committee following initial reports of the Penal Institutions Act 1954                                 |
+| 3rd ICCPR report |        28 | New Zealand Law Commission has undertaken a review Terrorism (Emergency Powers) Act 1987                                                      |
+|                  |        31 | Answer to the Committee's question confirming death penalty has been abolished.                                                               |
+|                  |        37 | Crimes of Torture Act 1989 brings NZ law into conformity with UNCAT                                                                           |
+|                  |        49 | Concerns raised by the Committee were addressed by the Mental Health (Compulsory Assessment and Treatment) Act 1992                           |
+| 4th ICCPR Report |     24–26 | Addressed the Committee's concerns about BORA not having superior status in law.                                                              |
+|                  |        53 | The report took into consideration the Committee's comments.                                                                                  |
+|                  |        54 | Acknowledged that the Committee's concerns about a number of issues would be addressed in the report                                          |
+|                  |       185 | Concerns raised by the Committee about religious hatred were investigated                                                                     |
+|                  |       215 | Responded to concerns about the Child Support Act 1991                                                                                        |
+|                  |       265 | Responded to Committee's concerns about Māori Health                                                                                          |
+| 5th ICCPR report |        31 | Responded to the Committee's concerns about Security Council resolution 1373                                                                  |
+|                  |       259 | The New Zealand Defence Force has conducted a comprehensive review of the military justice system to ensure that it complied with Article 14. |
 
 ### Deepens our understanding of the human rights situation & our obligations
 
