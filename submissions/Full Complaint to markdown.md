@@ -2245,15 +2245,15 @@ Source: Third ICESCR report pages 74 and 75
 
 [^278]: From 28 to 31.
 
-[^279]: <https://humanrights.govt.nz>
+[^279]: https://humanrights.govt.nz
 
 [^280]: Cabinet Paper – [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 29.
 
 [^281]: Cabinet Paper – [*Establishment of a Human Rights 'National Mechanism'*](https://www.mfat.govt.nz/assets/OIA/OIA-2021-22/ERS-21-MIN-0047-Establishment-of-a-Human-Rights-National-Mechanism.pdf), at 31.
 
-[^282]: <https://humanrights.govt.nz/categories/5>
+[^282]: https://humanrights.govt.nz/categories/5
 
-[^283]: <https://humanrights.govt.nz/categories/4>
+[^283]: https://humanrights.govt.nz/categories/4
 
 [^284]: [*National Mechanisms for Reporting and Follow-up: a Practical Guide to Effective State Engagement With International Human Rights Mechanisms*](https://www.ohchr.org/en/publications/policy-and-methodological-publications/national-mechanisms-reporting-and-follow), United Nations, 2016, (text in brackets omitted), **Emphasis in original**
 
