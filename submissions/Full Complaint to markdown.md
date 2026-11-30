@@ -263,13 +263,10 @@ date: 2026-11-25
 
 72. Laws that impose more severe penalties violate Article 26.[^89] This is apparent in s 194 of the Crimes Act 1961 which includes the offence of 'male-assaults-female'. It covers assaults that are equivalent to the gender-neutral 'common assault' in s 196. Crucially, however, male-assaults-female has a longer maximum sentence (two years versus one year). Male-assaults-female is mentioned,[^90] but only to note that it is included among laws that have stricter bail conditions. The discriminatory nature of the law (and the bail conditions) is not mentioned in the report.
 
-73. Section 178 of the Crimes Act 1961 allows mothers who suffer from mental illness and kill their children to be charged with infanticide. In contrast, men in a similar position must be charged with murder,[^91]
-    which has a twenty-year maximum sentence compared to infanticide's three years.
-    While infanticide is mentioned in the report as an example of laws protecting the right to life,[^92] the report fails mention that infanticide discriminates against men.
+73. Section 178 of the Crimes Act 1961 allows mothers who suffer from mental illness and kill their children to be charged with infanticide. In contrast, men in a similar position must be charged with murder,[^91] which has a twenty-year maximum sentence compared to infanticide's three years. While infanticide is mentioned in the report as an example of laws protecting the right to life,[^92] the report fails mention that infanticide discriminates against men.
 ### Adoption law has extra restrictions on adoptive fathers
 
-74. The Adoption Act 1955 has additional restrictions for men wanting to adopt a female child.[^93] This discrimination against men is not mentioned in the report. Subsequently the Human Rights Commission identified s 4(2) as discrimination against men in 1998 and in 2013.[^94]
-    Ultimately, in 2016, the Human Rights Review Tribunal declared s 4(2) to be inconsistent with the right to be free from discrimination on the basis of sex.[^95]
+74. The Adoption Act 1955 has additional restrictions for men wanting to adopt a female child.[^93] This discrimination against men is not mentioned in the report. Subsequently the Human Rights Commission identified s 4(2) as discrimination against men in 1998 and in 2013.[^94] Ultimately, in 2016, the Human Rights Review Tribunal declared s 4(2) to be inconsistent with the right to be free from discrimination on the basis of sex.[^95]
 ### Fewer social security benefits for men 
 
 75. In 1982, men had fewer social security benefits available to them—a violation of ICCPR Article 26.[^96] This discrimination, however, is omitted from the Ministry's report despite being known at the time. A 1984 New Zealand Government report gives details of the discrimination: "*There are some areas where women have more rights than men in the present social security legislation.* A 'male breadwinner' assumption remains in the Social Security Act, 1964, in Sections 21 and 27C. Men who are widowers do not qualify for a widow's benefit under Section 21, but may, if they have one or more dependent children, qualify for the domestic purposes benefit under Section 27B. They cannot, however, qualify for a domestic purposes benefit under the 'woman alone' provisions."[^97]
@@ -286,22 +283,21 @@ date: 2026-11-25
 ### Right to life — Article 6
 
 80. The Ministry's Article 6 reporting failed to include men's unequal enjoyment of their right to life. In 1975–77, men's life expectancy at birth was 6.5 years shorter than women's (69.4 versus 75.9).[^99] Figure 1 illustrates life expectancy trends.  Additionally, in 1979, there were 122 male deaths for every 100 female deaths,[^99] and men's relative risk of death was rising (see figure 2). This was due, in part, to males having twice as many deaths from external (preventable) causes. See table 1 and figure 3 for more information about preventable deaths including homicide rates.
+#### Figure 1: Life expectancy 1952–2019
 
-    <figure id="fig:life_expectancy_52-19">
-    <p>Source: <a href="https://www.stats.govt.nz/topics/life-expectancy/" class="uri">https://www.stats.govt.nz/topics/life-expectancy/</a></p>
-    <figcaption>Life expectancy 1952–2019</figcaption>
-    </figure>
+![[Images/life expectancy 52-2019.svg]]
 
-    <figure id="fig:all_cause_48-22">
+Source: https://www.stats.govt.nz/topics/life-expectancy/
+#### Figure 2: All Cause mortality, 1948–2022
 
-    <figcaption>All Cause mortality, 1948–2022</figcaption>
-    </figure>
+![[Images/All Causes.svg]]
 
-    <figure id="fig:assault_50-21">
-    <p><span> Source: <a href="https://tewhatuora.shinyapps.io/mortality-web-tool/" class="uri">https://tewhatuora.shinyapps.io/mortality-web-tool/</a></span></p>
-    <figcaption>Assault mortality rate 1962–2005</figcaption>
-    </figure>
+Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 
+#### Figure 3: Assault mortality rate 1962–2005
+![[Images/Assault 50-21 dot test.svg]]
+
+Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 #### Table 1: Deaths from external causes, 1978
 
 |                                           | Male | Female | m/f |
@@ -409,7 +405,8 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 102. Three General Comments from the Human Rights Committee are relevant to the third report. General Comments 17 (rights of the child) and 18 (non-discrimination) were released in 1989, and General Comment 20 (prohibition of torture) was released in 1992. These General Comments establish the Committee's expectation that the Ministry report on discrimination faced by men and boys.
 
 103. General Comment 18 affirms men's right to non-discrimination and to equal enjoyment of their rights under Article 3. "Indeed, the principle of non discrimination is so basic that article 3 obligates each State party to ensure the equal right of men and women to the enjoyment of the rights set forth in the Covenant."[^131] Furthermore, the Committee emphasises the importance of reporting issues of equality and non-discrimination:
-     "When reporting on articles 2(1), 3 and 26 of the Covenant ...the Committee wishes to know if there remain any problems of discrimination in fact, which may be practised either by public authorities, by the community, or by private persons or bodies."[^132] The Comment continues by defining discrimination as: "\[A\]ny distinction, exclusion, restriction or preference which is based on any ground such as race, colour, sex, \[etc.\] and which has the purpose or effect of nullifying or impairing the recognition, enjoyment or exercise by all persons, on an equal footing, of all rights and freedoms."[^133]
+
+> "When reporting on articles 2(1), 3 and 26 of the Covenant ...the Committee wishes to know if there remain any problems of discrimination in fact, which may be practised either by public authorities, by the community, or by private persons or bodies."[^132] The Comment continues by defining discrimination as: "\[A\]ny distinction, exclusion, restriction or preference which is based on any ground such as race, colour, sex, \[etc.\] and which has the purpose or effect of nullifying or impairing the recognition, enjoyment or exercise by all persons, on an equal footing, of all rights and freedoms."[^133]
 
 104. Additionally, General Comment 18 confirms that New Zealand's legislation must not discriminate against men. Article 26 "prohibits discrimination in law or in fact in any field regulated and protected by public authorities. Article 26 is therefore concerned with the obligations imposed on States parties in regard to their legislation and the application thereof. Thus, when legislation is adopted by a State party, it must comply with the requirement of article 26 that its content should not be discriminatory."[^134]
 
@@ -498,15 +495,17 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 117. Two significant issues regarding men's right to life were not included in the report. First, the male suicide rate increased from twice the female rate in 1972 to 4.3 times the female rate in 1992 (see figure 4). Alarmingly, the suicide rate among young men (aged 15–24) jumped in the late 1980s and early 1990s.[^143] By 1993, among 15–24 year-olds, the number of male suicides was 6.9 times that of females (see figure 5). Second, by 1992, the male homicide rate had risen from being roughly equal to the female rate to being more than double (see figure 3).
 
-     <figure id="fig:suicide_rate_50-21">
+#### Figure 4: Suicide rate 1950–2021
+ 
+![[Images/Suicide 50-21-clean.svg]]
 
-     <figcaption>Suicide rate 1950–2021</figcaption>
-     </figure>
+Source: https://tewhatuora.shinyapps.io/mortality-web-tool/
 
-     <figure id="fig:youth_suicide_83-03">
-     <p>Source: Ministry of Health. 2006. <em>New Zealand Suicide Trends: Mortality 1921–2003, hospitalisations for intentional self-harm 1978–2004. Monitoring Report No 10.</em> Wellington: Ministry of Health.</p>
-     <figcaption>Youth suicide deaths (15-24 years) 1983–2003</figcaption>
-     </figure>
+#### Figure 5:  Youth suicide deaths (15-24 years) 1983–2003
+
+![[Images/Suicide 15-24 years2.svg]]
+
+Source: Ministry of Health. 2006. *New Zealand Suicide Trends: Mortality 1921–2003, hospitalisations for intentional self-harm 1978–2004. Monitoring Report No 10.* Wellington: Ministry of Health.
 
 118. Life expectancy is included in the report, but men's shorter life expectancy compared to women is not identified as an unequal enjoyment of rights:
 
@@ -591,12 +590,14 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
    |Total external causes            |1209| 526| 2.30|
    |Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)|
 
-     <figure id="fig:Suicide_1996">
-     <p>Source: <a href="https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html">New Zealand Official Year Book 2000.</a></p>
-     <figcaption>Suicide deaths by age, 1996</figcaption>
-     </figure>
 
-129. 
+#### Figure 6: Suicide deaths by age, 1996
+
+![[Images/Suicide 1996.svg]]
+
+Source: [New Zealand Official Year Book 2000](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
+
+129.  (Unintentional blank paragraph. Retained to keep numbering consistent with PDF version)
 ### Freedom from torture and ill-treatment — Article 7
 
 130. The Crimes Amendment Act 1995 made female, but not male, genital mutilation illegal in New Zealand. The report explains:
@@ -897,11 +898,11 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 |Total external causes            |1209|   526|                    2.3|
 |Source: [New Zealand Official Year Book 2000.](https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/2000/NZOYB_2000.html)
 
-     <figure id="fig:edu_87-97">
-     <p>Source: Gender Differences in Achievement And Participation in the Compulsory School Sector:
-     A review of information held by the Ministry of Education 1986–1997</p>
-     <figcaption>School leavers highest qualification 1987-1997</figcaption>
-     </figure>
+#### Figure 7: School leavers highest qualification 1987-1997
+
+![[submissions/Images/Highest qualification 87-97.svg]]
+
+ Source: Gender Differences in Achievement And Participation in the Compulsory School Sector: A review of information held by the Ministry of Education 1986–1997
 
 179. The report recognises that boys were falling behind girls in educational attainment, but discusses this only in the context of girls' educational success, not as an issue for boys.
 
@@ -956,16 +957,16 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 187. Men's over-representation in work-related injuries and accidents was omitted from the section on work-related deaths and occupational accidents.[^247] The New Zealand Official Year Book 2010 covers the disparity: "In 2008, \[ACC\] entitlement claims by males (22,500) far outnumbered those by females (7,700)."[^248] Figure 8 and 9 also underscore the disparity in fatal and serious workplace injuries.
 
-     <figure id="fig:fatal_work_injuries">
-     <p><span>
-     Source: Stats NZ – Aotearoa data explorer</span></p>
-     <figcaption>Fatal work injuries</figcaption>
-     </figure>
+#### Figure 8: Fatal work injuries
+![[Images/Fatal work injuries.svg]]
 
-     <figure id="fig:serious_injuries">
-     <p><span>Source: Stats NZ – Aotearoa data explorer</span></p>
-     <figcaption>Serious non-fatal work injuries</figcaption>
-     </figure>
+ Source: Stats NZ – Aotearoa data explorer
+
+#### Figure 9: Serious non-fatal work injuries
+
+![[Images/Serious work injuries.svg]]
+
+Source: Stats NZ – Aotearoa data explorer
 
 188. While, men's shorter life expectancy is mentioned and charted, the report applies a double standard to life expectancy analysis. The difference between males and females are treated as normal rather than as an inequality to be addressed. For example, the report compares independent life expectancy between Māori and non-Māori females, and between Māori and non-Māori males, concluding that Māori females exhibit the greatest inequality.[^249] However an analysis of 2006 data indicates that Māori males are the most disadvantaged. Comparing all four groups with the maximum value (non-Māori females) reveals a significant inequality of 8.4 years for Māori males (see table 10).
 
@@ -984,11 +985,11 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 189. Although the report includes sex-disaggregated charts of all-cause mortality, a direct comparison of men's and women's mortality is difficult because the data is presented in separate charts. Furthermore, while the report discusses the differences between Māori and non-Māori, it fails to mention men's higher all-cause mortality rate. Figure 10 combines the male and female all-cause mortality data and reveals the disadvantage faced by men.
 
-     <figure id="fig:combined_all_cause">
-     <p><span>
-     Source: Third ICESCR report pages 74 and 75</span></p>
-     <figcaption>All-cause mortality rates combined chart</figcaption>
-     </figure>
+#### Figure 10: All-cause mortality rates combined chart
+
+![[Images/Mortality ICECSR 3rd report edit.svg]]
+
+Source: Third ICESCR report pages 74 and 75
 
 190. While males' higher suicide rate was included in the report, it minimises the disparity. The report implies that male suicide deaths are less important than female self-harm hospitalisations:
 
@@ -1126,25 +1127,23 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 205. While the report does include sex-disaggregated data for educational attainment showing a disparity affecting boys, this is limited to children from disadvantaged and marginalised households.[^276] Discussion of Māori education does not include sex-disaggregated data,[^277] obscuring the disparity for Māori boys. Table 11 shows the disparity for boys in school leavers highest qualifications in 2015.
 
-     ::: {#tab:highest_qual_215}
-                              Female   Male
-       ––––––––––- –––– –––
-       University Entrance     48%     35%
-       NCEA 3+                 61%     46%
-       NCEA 2+                 83%     77%
-       NCEA 1+                 91%     87%
-       Staying to age 17       88%     82%
+#### Table 11: School leavers highest qualification, 2015
 
-       : School leavers highest qualification, 2015
-     :::
-
-     Source: Education Counts
+|                          | Female | Male |
+| :----------------------- | -----: | ---: |
+| University Entrance      |    48% |  35% |
+| NCEA 3+                  |    61% |  46% |
+| NCEA 2+                  |    83% |  77% |
+| NCEA 1+                  |    91% |  87% |
+| Staying to age 17        |    88% |  82% |
+| Source: Education Counts |        |      |
+  
 
 206. Men were also omitted from the report's discussion of the Human Rights Review Tribunal's declaration of discrimination in the Adoption Act 1955.[^278] The Tribunal determined that the Act discriminates against men, de facto and same-sex couples, disabled people, and young adults. However, the report discusses only discrimination related to marital status, and de facto and same-sex couples.
 
 ## Current monitoring 
 
-207.    The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."[^279]  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
+207. The Ministry administers the Human Rights Monitor website on behalf of the agencies forming New Zealand's *National Mechanism for Implementation, Reporting and Follow-Up*.[^279] The website "records recommendations made to New Zealand from United Nations' human rights mechanisms and the actions being taken by the Government in response."[^279]  The purpose of the website is to "make the reporting and implementation system more efficient, promote transparency and accountability, and demonstrate how New Zealand can lead international best practice." [^280] Additionally, the monitoring website helps "promote transparency on human rights in New Zealand and enhance\[s\] accountability of Government agencies by making information more accessible to civil society and the general public." [^281]
 
 208. The monitoring website allows sorting recommendations by various categories such as "Affected persons" [^282] and "Human rights issues".[^283] Examples of affected persons include: children and young people; Māori; persons deprived of their liberty; persons with disabilities; and women and girls. Examples of human rights issues include: equality and non-discrimination; human rights and criminal justice; indigenous rights and rights of ethnic minorities; right to a remedy; rights of persons with disabilities; and rights of women and girls.
 
@@ -1476,7 +1475,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 ### Word limit
 
-280. []A word limit is not a sufficiently important reason to omit men's issues from the process of monitoring and reporting. Although respecting word limits is important, because United Nations treaty bodies may reject reports that exceed them, a word limit only requires that *some things* are left out, not that *men's issues* are left out. In *Hansen* Anderson J states: "The essential question in any particular case is whether *the* limitation is demonstrably justified, not whether *some* limitation is justified."[^379] Thus, a word limit neither prevents the Ministry from including men's issues nor justifies their omission.
+280. A word limit is not a sufficiently important reason to omit men's issues from the process of monitoring and reporting. Although respecting word limits is important, because United Nations treaty bodies may reject reports that exceed them, a word limit only requires that *some things* are left out, not that *men's issues* are left out. In *Hansen* Anderson J states: "The essential question in any particular case is whether *the* limitation is demonstrably justified, not whether *some* limitation is justified."[^379] Thus, a word limit neither prevents the Ministry from including men's issues nor justifies their omission.
 
 281. Even if a word limit were a sufficiently important reason to omit men's issues from reports, it is not a sufficiently important reason to omit them from the monitoring process. The Ministry's monitoring system must capture men's human rights issues to consider them for inclusion in reports.
 
@@ -1492,7 +1491,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 285. If the Ministry demonstrates that the limit is sufficiently important, then the next test is whether the limit is "'rationally connected' to the objective and is not arbitrary, unfair or based on irrational considerations."[^381] The "ultimate goal of reporting is to improve the situation of right-holders at \[the\] national level".[^382] [^383] The Ministry's omission of men's human rights issues is not rationally connected to this objective, because it does not improve the human rights situation for men. On the contrary, the omission allows human rights violations to continue.
 
-286. The Ministry identified secondary purposes for monitoring and reporting: []
+286. The Ministry identified secondary purposes for monitoring and reporting: 
 
      > ––––––––––––––––––––––––––––––––––––
      >
@@ -1598,8 +1597,6 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 ### Example policy
 
-   ––––––––––––––––––––––––––––––––––––
-
    **Policy to include men's human rights in monitoring and reporting:**
 
    1.  Preparation: Prior to monitoring and reporting, staff should ensure that men's and boys' human rights issues are captured and included in the process. Monitoring human rights must be gender-sensitive and capable of detecting issues that uniquely or predominately affect men and boys. Staff should:
@@ -1648,7 +1645,6 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
    4.  Maintaining institutional knowledge: Institutional knowledge of men's human rights should be maintained in an easily searchable and accessible database of men's human rights issues. This is essential for monitoring progressive realisation of rights.
 
-   ––––––––––––––––––––––––––––––––––––
 
 ## Website
 
@@ -1675,22 +1671,20 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 # Court Cases
 
 
-
+| Short name              | Full name                                                                             |
+| ----------------------- | ------------------------------------------------------------------------------------- |
+| CPAG                    | Child Poverty Action Group Inc (CPAG) v The Attorney-General \[2013] NZCA 402  2      |
+| Adoption Action         | Adoption Action Inc v Attorney-General \[2016] NZHRRT 9                               |
+| Atkinson                | Ministry Of Health v Atkinson & Ors \[2012] NZCA 184                                  |
+| Hansen                  | Hansen v R \[2007] NZSC 7                                                             |
+| Defence Force           | Chief Of Defence Force & Ors v Four Members Of The Armed Forces \[2025] NZSC 34       |
+| McAlister               | McAlister v Air New Zealand Limited \[2009] NZSC 78                                   |
+| Make It 16              | Make It 16 Incorporated v Attorney-General \[2022] NZSC 134                           |
+| Moonen                  | Moonen v Film and Literature Board of Review \[1999] NZCA 329                         |
+| Moncrief-Spittle        | Malcolm Bruce Moncrief-Spittle v Regional Facilities Auckland Ltd \2022] NZSC 138     |
+| New Health              | New Health New Zealand Incorporated v South Taranaki District Council \[2018] NZSC 59 |
+| Smith v Air New Zealand | Valerie Joan Smith v Air New Zealand Ltd \[2011] NZCA 20                              |
   
-| Short name                 | Full name                                                                            |
-|––––––––––––––|–––––––––––––––––––––––––––––––––––––––––––|
-| CPAG                       | Child Poverty Action Group Inc (CPAG) v The Attorney-General [2013] NZCA 402         |
-| Adoption Action            | Adoption Action Inc v Attorney-General [2016] NZHRRT 9                               |
-| Atkinson                   | Ministry Of Health v Atkinson & Ors [2012] NZCA 184                                  |
-| Hansen                     | Hansen v R [2007] NZSC 7                                                             |
-| Defence Force              | Chief Of Defence Force & Ors v Four Members Of The Armed Forces [2025] NZSC 34       |
-| McAlister                  | McAlister v Air New Zealand Limited [2009] NZSC 78                                   |
-| Make It 16                 | Make It 16 Incorporated v Attorney-General [2022] NZSC 134                           |
-| Moonen                     | Moonen v Film and Literature Board of Review [1999] NZCA 329                         |
-| Moncrief-Spittle           | Malcolm Bruce Moncrief-Spittle v Regional Facilities Auckland Ltd [2022] NZSC 138    |
-| New Health                 | New Health New Zealand Incorporated v South Taranaki District Council [2018] NZSC 59 |
-| Smith v Air New Zealand    | Valerie Joan Smith v Air New Zealand Ltd [2011] NZCA 20                              |
-  ––––––––––––- ––––––––––––––––––––––––––––––––––––––––––––
 
 
 
@@ -2336,11 +2330,11 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 [^321]: Feess. *People Judge Discrimination Against Women More Harshly Than Discrimination Against Men–Does Statistical Fairness Discrimination Explain Why?* Frontiers in psychology, 12:675776, 2021.
 
-[^322]: Alcañiz-Colomer. *Gendered social perceptions of 'The Poor': differences in individualistic attributions, stereotypes, and attitudes toward social protection policies.* Sex Roles, 89(7):377–393, 2023.[]{#fn:Alcaniz-Colomer_2023 label="fn:Alcaniz-Colomer_2023"}
+[^322]: Alcañiz-Colomer. *Gendered social perceptions of 'The Poor': differences in individualistic attributions, stereotypes, and attitudes toward social protection policies.* Sex Roles, 89(7):377–393, 2023.
 
 [^323]: Dennis. *Women are victims, men make choices: The invisibility of men and boys in the global sex trade.* Gender Issues, 25:11–25, 2008.
 
-[^324]: Block. *Do people care if men don't care about caring? The asymmetry in support for changing gender roles.* Journal of Experimental Social Psychology, 83:112–131, 2019.[]{#fn:Block_2019 label="fn:Block_2019"}
+[^324]: Block. *Do people care if men don't care about caring? The asymmetry in support for changing gender roles.* Journal of Experimental Social Psychology, 83:112–131, 2019.
 
 [^325]: Sinclair. *Reactions to affirmative action policies in hiring: Effects of framing and beneficiary gender.* Analyses of Social Issues and Public Policy, 21(1):660–678, 2021
 
@@ -2374,7 +2368,7 @@ Source: [New Zealand Official Year Book 1988–89](https://www3.stats.govt.nz/Ne
 
 [^340]: Kreft . *Imperfect Victims? Civilian Men, Vulnerability, and Policy Preferences.* American Political Science Review, 118:274 – 290, 2023.
 
-[^341]: New Zealand Herald, 18 Jun, 2003, [Sex offence law changes.](https://www.nzherald.co.nz/nz/sex-offence-law-changes/OEW7QHAHWAQZGSDJVDPLJQNH7I/)[]{#fn:Sex_offence_law_changes label="fn:Sex_offence_law_changes"}
+[^341]: New Zealand Herald, 18 Jun, 2003, [Sex offence law changes.](https://www.nzherald.co.nz/nz/sex-offence-law-changes/OEW7QHAHWAQZGSDJVDPLJQNH7I/)
 
 [^342]: The Sydney Morning Herald, June 18, 2003, [Coach banned for sex with boy, 13.](https://www.smh.com.au/sport/coach-banned-for-sex-with-boy-13-20030618-gdgy6i.html)
 
